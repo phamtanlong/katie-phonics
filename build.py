@@ -21,6 +21,8 @@ import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import tts
+
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 BUILD = ROOT / "build"
@@ -475,6 +477,27 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
     body = re.sub(r'<span class="chip"><small>(\d+)</small>(.*?)</span>',
                   lambda m: f'<a class="chip" href="#trang-{lesson_page[int(m.group(1))]}"><small>{m.group(1)}</small>'
                             f'{m.group(2)}</a>', body)
+    # phát âm: ô từ và câu "Đọc thử" có file âm thanh → thẻ <a class="say" data-say=…> bấm để nghe
+    def say_row(m: re.Match) -> str:
+        text = plain(m.group(2))
+        if not tts.has_audio(text):
+            return m.group(0)
+        return f'<a class="row say" role="button" tabindex="0" data-say="{tts.slug(text)}">{m.group(1)}</a>'
+
+    def say_sent(m: re.Match) -> str:
+        text = plain(re.sub(r'<span class="lbl">.*?</span>', "", m.group(1)))
+        if not tts.has_audio(text):
+            return m.group(0)
+        return f'<a class="en say" role="button" tabindex="0" data-say="{tts.slug(text)}">{m.group(1)}</a>'
+
+    body = re.sub(r'<div class="row">(<span class="emo">.*?</span><div class="w">(.*?)</div>'
+                  r'<div class="ipa">.*?</div><div class="mean">.*?</div>)</div>', say_row, body)
+    body = re.sub(r'<div class="en">(.*?)</div>', say_sent, body)
+    voice = ""
+    if 'class="row say"' in body:
+        voice = ('<select id="voice" aria-label="Giọng đọc" title="Giọng đọc (giọng Mỹ)">'
+                 + "".join(f'<option value="{k}">🔊 {lbl}</option>' for k, lbl in tts.VOICE_LABELS.items())
+                 + "</select>")
     leaves = re.findall(r'<section class="page .*?</section>', body, re.S)
     assert len(leaves) == len(pages)
     leaves_html = "".join(f'<div class="leaf">{lf}</div>' for lf in leaves)
@@ -501,7 +524,10 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
 <header class="bar">
   <a class="home" href="./" title="Trang chủ">🏠<span> {SITE}</span></a>
   <div class="vtitle"><b>{E(vol['label'])}</b><span> · {E(vol['subtitle'])}</span></div>
+  <button class="mnav" id="mprev" aria-label="Trang trước">◀</button>
   <select id="jump" aria-label="Chuyển đến bài">{''.join(opts)}</select>
+  <button class="mnav" id="mnext" aria-label="Trang sau">▶</button>
+  {voice}
 </header>
 <main id="stage"><div id="book">{leaves_html}</div></main>
 <nav class="ctrl">
@@ -553,6 +579,8 @@ def write_site(ed: dict, built: list[tuple[dict, list[str], list]]) -> None:
         shutil.rmtree(DOCS)
     assets = DOCS / "assets"
     shutil.copytree(ROOT / "fonts", assets / "fonts")
+    if tts.AUDIO.exists():
+        shutil.copytree(tts.AUDIO, DOCS / "audio", ignore=shutil.ignore_patterns("*.part", ".DS_Store"))
     for c in ed["css"]:
         shutil.copy(ROOT / c, assets / c)
     for f in WEB_SRC.iterdir():
@@ -639,6 +667,8 @@ def main() -> int:
                         f"--print-to-pdf={pdf}", hp.as_uri()])
                 print(f"  → {pdf.relative_to(ROOT)}")
         if ed.get("web") and not check_only and ok:
+            new = tts.generate([it for p in all_parts for it in p.items if isinstance(it, Lesson)])
+            print(f"  Phát âm: {new} file mới")
             write_site(ed, web_built)
             print(f"  → {DOCS.relative_to(ROOT)}/ (GitHub Pages)")
     if ok:  # dữ liệu hợp lệ mới kiểm tra emoji
