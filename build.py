@@ -467,7 +467,7 @@ PDF_TAG = "ban-in"
 PDF_URL = f"https://github.com/{REPO}/releases/download/{PDF_TAG}"
 # Đếm lượt truy cập bằng GoatCounter (miễn phí, không cookie): đăng ký https://www.goatcounter.com/signup
 # rồi điền mã (phần trước .goatcounter.com), dựng lại web. Để trống = không gắn.
-GOATCOUNTER = ""
+GOATCOUNTER = "katie-phonics"
 ANALYTICS = (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async '
              'src="https://gc.zgo.at/count.js"></script>') if GOATCOUNTER else ""
 
