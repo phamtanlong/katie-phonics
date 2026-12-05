@@ -106,27 +106,56 @@
     else if (e.key === 'End') pf.flip(n - 1);
   });
 
-  // ── phát âm: bấm vào ô từ / câu "Đọc thử" có data-say ──
-  const voice = document.getElementById('voice');
-  if (voice) {
-    const saved = localStorage.getItem('kp-voice');
-    if (saved && [...voice.options].some((o) => o.value === saved)) voice.value = saved;
-    voice.addEventListener('change', () => localStorage.setItem('kp-voice', voice.value));
-  }
-  const player = new Audio();
+  // ── phát âm (giọng Jenny): bấm vào ô từ / câu "Đọc thử" có data-say ──
+  // Dùng Web Audio thay cho <audio>: Safari không phát được <audio> lấy từ bộ nhớ offline (service worker).
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (navigator.audioSession) navigator.audioSession.type = 'playback'; // iOS 17+: vẫn kêu khi gạt chế độ im lặng
+  let ctx = null;
+  let src = null;
   let playing = null;
+  const buffers = new Map();
+  const load = (slug) => {
+    if (!buffers.has(slug)) {
+      buffers.set(slug, fetch(`audio/${slug}.mp3`)
+        .then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(r.status)))
+        .then((b) => new Promise((ok, no) => ctx.decodeAudioData(b, ok, no))));
+    }
+    return buffers.get(slug);
+  };
   const stop = () => {
+    if (src) {
+      src.onended = null;
+      try { src.stop(); } catch { /* đã dừng */ }
+      src = null;
+    }
     playing?.classList.remove('playing');
     playing = null;
   };
   const say = (el) => {
+    if (!ctx) {
+      ctx = new AC();
+      const blank = ctx.createBufferSource(); // mở khoá âm thanh ngay trong lần chạm đầu (iOS)
+      blank.buffer = ctx.createBuffer(1, 1, 22050);
+      blank.connect(ctx.destination);
+      blank.start(0);
+    }
+    if (ctx.state !== 'running') ctx.resume();
     stop();
     playing = el;
     el.classList.add('playing');
-    player.src = `audio/${voice ? voice.value : 'ava'}/${el.dataset.say}.mp3`;
-    player.play().catch(stop);
+    const slug = el.dataset.say;
+    load(slug).then((buf) => {
+      if (playing !== el) return;
+      src = ctx.createBufferSource();
+      src.buffer = buf;
+      src.connect(ctx.destination);
+      src.onended = () => playing === el && stop();
+      src.start(0);
+    }).catch(() => {
+      buffers.delete(slug);
+      if (playing === el) stop();
+    });
   };
-  player.addEventListener('ended', stop);
   // trang có thể là bản sao do page-flip tạo ra, nên bắt sự kiện ở document
   document.addEventListener('click', (e) => {
     const el = e.target.closest('.say');

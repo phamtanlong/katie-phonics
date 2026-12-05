@@ -1,0 +1,22 @@
+{
+ "name": "Katie Phonics – Đánh vần tiếng Anh",
+ "short_name": "Katie Phonics",
+ "lang": "vi",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fffaf2",
+ "theme_color": "#f08a24",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

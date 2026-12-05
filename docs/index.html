@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Katie Phonics – Đánh vần tiếng Anh, mỗi trang một âm</title>
 <meta name="description" content="Sách Phonics đánh vần tiếng Anh cho trẻ em Việt Nam: 161 bài, mỗi trang một âm, phiên âm IPA, lật trang như sách thật.">
-<link rel="icon" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f08a24"><link rel="apple-touch-icon" href="assets/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Katie Phonics">
 <link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/viewer.css"></head>
 <body class="home-page">
 <header class="hero">
@@ -44,7 +44,16 @@
   <span class="vmeta">Bài 147–161 · 28 trang</span>
 </a></main>
 <footer class="foot">
-  <p>Mẹo: bấm vào mép trang hoặc dùng phím ← → để lật; vuốt trên điện thoại. Mục lục trong sách bấm được.</p>
+  <p>Mẹo: bấm vào mép trang hoặc dùng phím ← → để lật; vuốt trên điện thoại. Bấm vào ô từ 🔊 để nghe đọc.</p>
+  <p id="offline" class="offline"></p>
   <p>Biên soạn theo phương pháp Progressive Phonics.</p>
 </footer>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+<script>
+const st = document.getElementById('offline');
+if ('serviceWorker' in navigator) {
+  st.textContent = '⏳ Đang tải sách về máy để dùng không cần mạng…';
+  navigator.serviceWorker.ready.then(() => { st.textContent = '✅ Đã tải xong – mở được cả khi không có mạng. Thêm vào màn hình chính để dùng như ứng dụng.'; });
+}
+</script>
 </body></html>

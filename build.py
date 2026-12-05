@@ -493,11 +493,7 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
     body = re.sub(r'<div class="row">(<span class="emo">.*?</span><div class="w">(.*?)</div>'
                   r'<div class="ipa">.*?</div><div class="mean">.*?</div>)</div>', say_row, body)
     body = re.sub(r'<div class="en">(.*?)</div>', say_sent, body)
-    voice = ""
-    if 'class="row say"' in body:
-        voice = ('<select id="voice" aria-label="Giọng đọc" title="Giọng đọc (giọng Mỹ)">'
-                 + "".join(f'<option value="{k}">🔊 {lbl}</option>' for k, lbl in tts.VOICE_LABELS.items())
-                 + "</select>")
+    has_audio = 'class="row say"' in body
     leaves = re.findall(r'<section class="page .*?</section>', body, re.S)
     assert len(leaves) == len(pages)
     leaves_html = "".join(f'<div class="leaf">{lf}</div>' for lf in leaves)
@@ -519,15 +515,14 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(vol['label'])} · {E(vol['subtitle'])} – {SITE}</title>
 <meta name="description" content="Đánh vần tiếng Anh (Phonics) – {E(vol['label'])}: {E(vol['subtitle'])}. Mỗi trang một âm, nhiều ví dụ.">
-<link rel="icon" href="assets/favicon.svg">{css}</head>
-<body class="{ed['body']} viewer c-{vol['color']}">
+<link rel="icon" href="assets/favicon.svg">{PWA_HEAD}{css}</head>
+<body class="{ed['body']} viewer c-{vol['color']}"{' data-audio="1"' if has_audio else ''}>
 <header class="bar">
   <a class="home" href="./" title="Trang chủ">🏠<span> {SITE}</span></a>
   <div class="vtitle"><b>{E(vol['label'])}</b><span> · {E(vol['subtitle'])}</span></div>
   <button class="mnav" id="mprev" aria-label="Trang trước">◀</button>
   <select id="jump" aria-label="Chuyển đến bài">{''.join(opts)}</select>
   <button class="mnav" id="mnext" aria-label="Trang sau">▶</button>
-  {voice}
 </header>
 <main id="stage"><div id="book">{leaves_html}</div></main>
 <nav class="ctrl">
@@ -537,8 +532,9 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
   <button id="next" title="Trang sau (→)" aria-label="Trang sau">▶</button>
   {next_l}
 </nav>
-<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script src="assets/page-flip.browser.js"></script>
 <script src="assets/viewer.js"></script>
+{SW_REG}
 </body></html>"""
 
 
@@ -555,7 +551,7 @@ def web_index(ed: dict, cards: list[dict]) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{SITE} – Đánh vần tiếng Anh, mỗi trang một âm</title>
 <meta name="description" content="Sách Phonics đánh vần tiếng Anh cho trẻ em Việt Nam: 161 bài, mỗi trang một âm, phiên âm IPA, lật trang như sách thật.">
-<link rel="icon" href="assets/favicon.svg">
+<link rel="icon" href="assets/favicon.svg">{PWA_HEAD}
 <link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/viewer.css"></head>
 <body class="home-page">
 <header class="hero">
@@ -566,10 +562,50 @@ def web_index(ed: dict, cards: list[dict]) -> str:
 </header>
 <main class="vols">{items}</main>
 <footer class="foot">
-  <p>Mẹo: bấm vào mép trang hoặc dùng phím ← → để lật; vuốt trên điện thoại. Mục lục trong sách bấm được.</p>
+  <p>Mẹo: bấm vào mép trang hoặc dùng phím ← → để lật; vuốt trên điện thoại. Bấm vào ô từ 🔊 để nghe đọc.</p>
+  <p id="offline" class="offline"></p>
   <p>Biên soạn theo phương pháp Progressive Phonics.</p>
 </footer>
+{SW_REG}
+<script>
+const st = document.getElementById('offline');
+if ('serviceWorker' in navigator) {{
+  st.textContent = '⏳ Đang tải sách về máy để dùng không cần mạng…';
+  navigator.serviceWorker.ready.then(() => {{ st.textContent = '✅ Đã tải xong – mở được cả khi không có mạng. Thêm vào màn hình chính để dùng như ứng dụng.'; }});
+}}
+</script>
 </body></html>"""
+
+
+PWA_HEAD = ('<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#f08a24">'
+            '<link rel="apple-touch-icon" href="assets/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">'
+            f'<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="{SITE}">')
+SW_REG = "<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>"
+
+
+def write_pwa() -> None:
+    """manifest + service worker tải sẵn mọi file của trang → dùng được khi không có mạng."""
+    import hashlib
+    import json
+
+    manifest = {
+        "name": f"{SITE} – Đánh vần tiếng Anh", "short_name": SITE, "lang": "vi",
+        "start_url": "./", "scope": "./", "display": "standalone",
+        "background_color": "#fffaf2", "theme_color": "#f08a24",
+        "icons": [{"src": f"assets/icon-{s}.png", "sizes": f"{s}x{s}", "type": "image/png"} for s in (192, 512)],
+    }
+    (DOCS / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmpl = DOCS / "assets" / "sw.template.js"
+    sw = tmpl.read_text(encoding="utf-8")
+    tmpl.unlink()
+    files = sorted(p for p in DOCS.rglob("*") if p.is_file() and p.name not in {".nojekyll", ".DS_Store", "sw.js"})
+    h = hashlib.sha1()
+    for p in files:
+        h.update(p.relative_to(DOCS).as_posix().encode())
+        h.update(p.read_bytes())
+    urls = ["./", *(p.relative_to(DOCS).as_posix() for p in files)]
+    sw = sw.replace("__VERSION__", h.hexdigest()[:12]).replace("__FILES__", json.dumps(urls))
+    (DOCS / "sw.js").write_text(sw, encoding="utf-8")
 
 
 def write_site(ed: dict, built: list[tuple[dict, list[str], list]]) -> None:
@@ -594,6 +630,7 @@ def write_site(ed: dict, built: list[tuple[dict, list[str], list]]) -> None:
         first_lesson = next(it for p in vol["_parts"] for it in p.items if isinstance(it, Lesson))
         cards.append({**vol, "first": nums[0], "last": nums[-1], "pages": len(pages), "emoji": first_lesson.emoji})
     (DOCS / "index.html").write_text(web_index(ed, cards), encoding="utf-8")
+    write_pwa()
 
 
 def chrome(args: list[str]) -> str:
