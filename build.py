@@ -462,9 +462,10 @@ DOCS = ROOT / "docs"
 WEB_SRC = ROOT / "web"
 SITE = "Katie Phonics"
 REPO = "phamtanlong/katie-phonics"
+REPO_URL = f"https://github.com/{REPO}"
 # PDF bản in để trên GitHub Releases (không làm phình repo): python3 build.py phathanh
 PDF_TAG = "ban-in"
-PDF_URL = f"https://github.com/{REPO}/releases/download/{PDF_TAG}"
+PDF_URL = f"{REPO_URL}/releases/download/{PDF_TAG}"
 # Đếm lượt truy cập bằng GoatCounter (miễn phí, không cookie): đăng ký https://www.goatcounter.com/signup
 # rồi điền mã (phần trước .goatcounter.com), dựng lại web. Để trống = không gắn.
 GOATCOUNTER = "katie-phonics"
@@ -589,7 +590,7 @@ def web_index(ed: dict, cards: list[dict]) -> str:
 <footer class="foot">
   <p>Mẹo: bấm vào mép trang hoặc dùng phím ← → để lật; vuốt trên điện thoại. Bấm vào ô từ 🔊 để nghe đọc.</p>
   <p id="offline" class="offline"></p>
-  <p>Biên soạn theo phương pháp Progressive Phonics.</p>
+  <p>Biên soạn theo phương pháp Progressive Phonics · Mã nguồn trên <a href="{REPO_URL}">GitHub</a>.</p>
 </footer>
 {SW_REG}{ANALYTICS}
 <script>
