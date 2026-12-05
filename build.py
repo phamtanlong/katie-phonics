@@ -9,6 +9,7 @@ Bốn phiên bản dùng chung dữ liệu:
 
 Cách dùng:  python3 build.py            # dựng mọi phiên bản
             python3 build.py 2mat web   # chỉ một/vài phiên bản: mau | in | 2mat | web
+            python3 build.py phathanh   # đưa PDF in 2 mặt (out/) lên GitHub Releases cho trang chủ
             python3 build.py --check    # chỉ kiểm tra dữ liệu + tràn trang, không xuất PDF
 """
 from __future__ import annotations
@@ -460,6 +461,15 @@ document.fonts.ready.then(()=>{{
 DOCS = ROOT / "docs"
 WEB_SRC = ROOT / "web"
 SITE = "Katie Phonics"
+REPO = "phamtanlong/katie-phonics"
+# PDF bản in để trên GitHub Releases (không làm phình repo): python3 build.py phathanh
+PDF_TAG = "ban-in"
+PDF_URL = f"https://github.com/{REPO}/releases/download/{PDF_TAG}"
+# Đếm lượt truy cập bằng GoatCounter (miễn phí, không cookie): đăng ký https://www.goatcounter.com/signup
+# rồi điền mã (phần trước .goatcounter.com), dựng lại web. Để trống = không gắn.
+GOATCOUNTER = ""
+ANALYTICS = (f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async '
+             'src="https://gc.zgo.at/count.js"></script>') if GOATCOUNTER else ""
 
 
 def plain(s: str) -> str:
@@ -518,7 +528,7 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
 <link rel="icon" href="assets/favicon.svg">{PWA_HEAD}{css}</head>
 <body class="{ed['body']} viewer c-{vol['color']}"{' data-audio="1"' if has_audio else ''}>
 <header class="bar">
-  <a class="home" href="./" title="Trang chủ">🏠<span> {SITE}</span></a>
+  <a class="home" href="./" title="Trang chủ">&lt; Home</a>
   <div class="vtitle"><b>{E(vol['label'])}</b><span> · {E(vol['subtitle'])}</span></div>
   <button class="mnav" id="mprev" aria-label="Trang trước">◀</button>
   <select id="jump" aria-label="Chuyển đến bài">{''.join(opts)}</select>
@@ -534,11 +544,13 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
 </nav>
 <script src="assets/page-flip.browser.js"></script>
 <script src="assets/viewer.js"></script>
-{SW_REG}
+{SW_REG}{ANALYTICS}
 </body></html>"""
 
 
 def web_index(ed: dict, cards: list[dict]) -> str:
+    import pymupdf
+
     items = "".join(
         f"""<a class="vcard c-{c['color']}" href="tap-{i + 1}.html">
   <span class="vemo">{c['emoji']}</span>
@@ -546,6 +558,13 @@ def web_index(ed: dict, cards: list[dict]) -> str:
   <span class="vsub">{E(c['subtitle'])}</span>
   <span class="vmeta">Bài {c['first']}–{c['last']} · {c['pages']} trang</span>
 </a>""" for i, c in enumerate(cards))
+    pdfs = []
+    for c in cards:
+        fn = f"{c['name']}{EDITIONS['2mat']['suffix']}.pdf"
+        p = OUT / fn
+        meta = (f"{pymupdf.open(p).page_count // 2} tờ · {p.stat().st_size / 1e6:.1f} MB" if p.exists() else "")
+        pdfs.append(f'<a class="pdf c-{c["color"]}" href="{PDF_URL}/{fn}">📄 <b>{E(c["label"])}</b>'
+                    f'<span>{E(c["subtitle"])}</span><small>{meta}</small></a>')
     return f"""<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -561,12 +580,18 @@ def web_index(ed: dict, cards: list[dict]) -> str:
   Chọn một tập để mở sách, rồi lật từng trang như sách thật.</p>
 </header>
 <main class="vols">{items}</main>
+<section class="prints">
+  <h2>📄 Bản in (PDF)</h2>
+  <p>Khổ A5, <b>in 2 mặt</b> (lật theo cạnh dài), lề gáy đối xứng; chỉ emoji và chữ cần nhớ có màu để tiết kiệm mực.
+  Mỗi tập tối đa 26 tờ, bấm ghim ở gáy là thành sách.</p>
+  <div class="pdfs">{''.join(pdfs)}</div>
+</section>
 <footer class="foot">
   <p>Mẹo: bấm vào mép trang hoặc dùng phím ← → để lật; vuốt trên điện thoại. Bấm vào ô từ 🔊 để nghe đọc.</p>
   <p id="offline" class="offline"></p>
   <p>Biên soạn theo phương pháp Progressive Phonics.</p>
 </footer>
-{SW_REG}
+{SW_REG}{ANALYTICS}
 <script>
 const st = document.getElementById('offline');
 if ('serviceWorker' in navigator) {{
@@ -665,7 +690,25 @@ def dropped_emoji() -> list[str]:
     return bad
 
 
+def publish_pdfs() -> int:
+    """Đưa PDF bản in 2 mặt lên GitHub Releases (tag cố định → đường dẫn trên trang chủ không đổi)."""
+    files = [OUT / f"{v['name']}{EDITIONS['2mat']['suffix']}.pdf" for v in TAP]
+    missing = [f.name for f in files if not f.exists()]
+    if missing:
+        print("Thiếu PDF, hãy chạy python3 build.py 2mat trước:", *missing)
+        return 1
+    gh = ["gh", "--repo", REPO, "release"]
+    if subprocess.run([*gh, "view", PDF_TAG], capture_output=True).returncode:
+        subprocess.run([*gh, "create", PDF_TAG, "--title", "Bản in PDF (A5, in 2 mặt)",
+                        "--notes", "6 tập Katie Phonics khổ A5, in 2 mặt, lề gáy đối xứng."], check=True)
+    subprocess.run([*gh, "upload", PDF_TAG, *map(str, files), "--clobber"], check=True)
+    print(f"Đã đưa {len(files)} PDF lên {PDF_URL}/")
+    return 0
+
+
 def main() -> int:
+    if "phathanh" in sys.argv:
+        return publish_pdfs()
     check_only = "--check" in sys.argv
     eds = [a for a in sys.argv[1:] if a in EDITIONS] or list(EDITIONS)
     BUILD.mkdir(exist_ok=True)
