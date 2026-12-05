@@ -1,0 +1,57 @@
+/* Bản in tiết kiệm mực — nạp SAU style.css + style_lon.css, dùng với body.ed-in.
+   Chỉ emoji và chữ tô đỏ (.hl) có màu; không nền, không mảng màu; lề trái 17 mm để đóng gáy. */
+
+body.ed-in { --ink: #1a1a1a; --soft: #555; --line: #9a9a9a; }
+body.ed-in .page {
+  --c: var(--soft); --d: var(--ink); --l: transparent; --bg: #fff;
+  background: #fff; background-image: none;
+}
+body.ed-in .ipa, body.ed-in .tipa { color: #444; }
+body.ed-in .ttl .g .hl, body.ed-in .chip .hl { color: inherit; }
+
+/* khung trang: một viền mảnh, lề trái rộng */
+body.ed-in .card {
+  inset: 7mm 7mm 12mm 17mm; border-radius: 5mm; padding: 3.5mm 5mm 3.5mm;
+  box-shadow: none; outline: none; border: 0.3mm solid var(--line);
+}
+body.ed-in .bai { background: none; color: var(--ink); border: 0.35mm solid var(--ink); }
+body.ed-in .pname { color: var(--soft); opacity: 1; }
+body.ed-in .pno {
+  left: calc(17mm + (148mm - 24mm) / 2); bottom: 2.5mm;
+  background: none; color: var(--ink); border: 0.3mm solid var(--line);
+}
+
+/* trang bài học */
+body.ed-in .memo { background: none; border: 0.3mm solid var(--line); }
+body.ed-in .pill { background: none; color: var(--ink); border: 0.35mm solid var(--ink); }
+body.ed-in .row .w { color: var(--ink); }
+body.ed-in .tip { background: none; border: 0; border-left: 0.8mm solid var(--line); border-radius: 0; }
+body.ed-in .read { background: none; border: 0.3mm solid var(--line); border-radius: 2.5mm; }
+body.ed-in .read .lbl, body.ed-in .read .tw { color: var(--ink); }
+body.ed-in .read .vi { color: var(--soft); }
+
+/* trang quy tắc */
+body.ed-in .bul::before { color: var(--soft); }
+body.ed-in .ex { background: none; border: 0.3mm dashed var(--line); }
+
+/* bìa phần */
+body.ed-in .pc { padding-left: 22mm; padding-right: 10mm; }
+body.ed-in .pc-n { background: none; color: var(--ink); border: 0.4mm solid var(--ink); }
+body.ed-in .chip { border: 0.3mm solid var(--line); }
+body.ed-in .chip small { color: var(--soft); }
+
+/* mục lục */
+body.ed-in .toc-row .dots { border-bottom-color: var(--line); }
+
+/* bìa sách: nét viền, không mảng màu */
+body.ed-in .coverp { background: #fff; background-image: none; }
+body.ed-in .cover { padding-left: 10mm; }
+body.ed-in .cloud {
+  background: none; color: var(--ink);
+  box-shadow: none; border: 0.6mm solid var(--ink); outline: 0.4mm dashed var(--line); outline-offset: -3.5mm;
+}
+body.ed-in .ct1 { text-shadow: none; }
+body.ed-in .ct3 { border: 0.4mm solid var(--ink); color: var(--ink); }
+body.ed-in .csub { color: var(--ink); }
+body.ed-in .cstats span { border-color: var(--line); color: var(--ink); }
+body.ed-in .dl { color: #c8c8c8 !important; }

@@ -1,0 +1,73 @@
+/* Chữ lớn + 6 từ thành 6 "tranh" — nạp SAU style.css, dùng với body.ed-lon.
+   Chỉ đổi cỡ chữ và bố cục, không đổi màu (màu do style.css hoặc style_in.css quyết định). */
+
+body.ed-lon { --k: 1.15; --line: #c8c8c8; }
+
+/* khung trang */
+body.ed-lon .bai { font-size: 11pt; padding: 0 3mm; }
+body.ed-lon .pname { font-size: 9.5pt; }
+body.ed-lon .pno { font-size: 10.5pt; }
+
+/* trang bài học */
+body.ed-lon .ttl { --k: 1.06; margin: 0 0 0.6mm; }
+body.ed-lon .memo-l { font-size: 12pt; margin-bottom: 0.4mm; }
+body.ed-lon .memo { grid-template-columns: 31mm 1fr 19mm; gap: 2mm; padding: 1.2mm 2.5mm; border-radius: 3mm; }
+body.ed-lon .nick { font-size: 10.5pt; }
+body.ed-lon .m2 .h { font-size: 12pt; }
+body.ed-lon .m2 .how { font-size: 10.3pt; line-height: 1.3; }
+body.ed-lon .m3 { font-size: 36pt; }
+
+/* 6 từ thành 6 "tranh": 2 cột × 3 hàng, emoji thật to; phiên âm + nghĩa chung một dòng nếu đủ chỗ */
+body.ed-lon .words {
+  margin-top: 1.6mm; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 1.3mm;
+}
+body.ed-lon .row {
+  height: auto; display: flex; flex-wrap: wrap; align-content: center; align-items: baseline; justify-content: center;
+  column-gap: 2mm; text-align: center;
+  border: 0.3mm dashed var(--line); border-radius: 3mm; padding: 0.6mm 1.5mm;
+}
+body.ed-lon .row:last-child { border-bottom: 0.3mm dashed var(--line); }
+body.ed-lon .row .emo { flex-basis: 100%; font-size: 40pt; line-height: 1.05; }
+body.ed-lon .row .w { flex-basis: 100%; font-size: 22pt; line-height: 1; padding-top: 0.6mm; max-width: 100%; }
+body.ed-lon .row .ipa { font-size: 11.5pt; line-height: 1.25; }
+body.ed-lon .row .mean { font-size: 11.5pt; line-height: 1.25; }
+
+body.ed-lon .extra { gap: 1.2mm; padding-top: 1.6mm; }
+body.ed-lon .tip { font-size: 10.3pt; padding: 0.4mm 2mm; }
+body.ed-lon .read { padding: 1mm 2.4mm; }
+body.ed-lon .read .en { font-size: 13.5pt; }
+body.ed-lon .read .lbl { font-size: 10pt; }
+body.ed-lon .read .vi { font-size: 10pt; }
+
+/* trang quy tắc, hướng dẫn */
+body.ed-lon .rtitle { font-size: 22pt; }
+body.ed-lon .rule .rtitle { font-size: 24pt; }
+body.ed-lon .rbody { font-size: 12.2pt; line-height: 1.45; }
+body.ed-lon .guide .rbody { font-size: 11.4pt; gap: 1.6mm; }
+body.ed-lon .ex { font-size: 18pt; }
+
+/* bìa phần */
+body.ed-lon .pc-n { font-size: 17pt; }
+body.ed-lon .pc-name { font-size: 32pt; }
+body.ed-lon .pc-sub { font-size: 13pt; }
+body.ed-lon .chip { font-size: 15pt; }
+body.ed-lon .chip small { font-size: 8pt; }
+
+/* phụ lục */
+body.ed-lon .trow { grid-template-columns: 42mm 24mm 1fr; min-height: 10.2mm; }
+body.ed-lon .tw1 { font-size: 15pt; }
+body.ed-lon .trow .ipa { font-size: 10.5pt; }
+body.ed-lon .trow .mean { font-size: 10.5pt; }
+
+/* mục lục */
+body.ed-lon .toc-part { font-size: 12.5pt; height: 7mm; line-height: 7mm; }
+body.ed-lon .toc-row { height: 7mm; font-size: 11.5pt; }
+body.ed-lon .toc-row .ipa { font-size: 10pt; }
+
+/* bìa sách */
+body.ed-lon .cloud { width: 112mm; }
+body.ed-lon .ct1 { font-size: 33pt; }
+body.ed-lon .ct2 { font-size: 11pt; }
+body.ed-lon .csub { font-size: 15pt; }
+body.ed-lon .cemo { font-size: 34pt; }
+body.ed-lon .cstats span { font-size: 10.5pt; }

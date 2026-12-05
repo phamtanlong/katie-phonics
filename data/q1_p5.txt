@@ -1,0 +1,142 @@
+@part 5 | Cụm phụ âm cuối từ | Hai phụ âm cùng "nói" ở cuối từ | purple
+
+@rule Quy tắc: Cụm phụ âm cuối từ
+Nhiều từ kết thúc bằng HAI phụ âm. Cả hai đều phải được đọc, nối liền nhau: hand = h-a-n-d.
+
+Người Việt hay "nuốt" âm cuối, nói hand thành "hen". Hãy đọc thật rõ phụ âm cuối cùng!
+* Từ một âm tiết, sau nguyên âm ngắn, các chữ f, l, s, z ở cuối thường được viết đôi: ff, ll, ss, zz.
+* Hai chữ giống nhau chỉ đọc MỘT âm.
+= h – a – [n] – [d] → ha[nd]
+= j – u – [m] – [p] → ju[mp]
+= b-e-l-l → be[ll]
+@end
+
+## nd | /nd/ | Âm nờ-đờ | Đọc "n" ở mũi rồi bật nhẹ "đ" cuối, đừng bỏ âm "đ". | ✋
+- ✋ | ha[nd] | /hænd/ | bàn tay
+- 🏖️ | sa[nd] | /sænd/ | cát
+- 🦆 | po[nd] | /pɒnd/ | cái ao
+- 🧍 | sta[nd] | /stænd/ | đứng
+- 🔚 | e[nd] | /end/ | kết thúc
+- 📨 | se[nd] | /send/ | gửi
+! Đọc hết "đ" cuối: hand khác han, send khác sen.
+> I {stand} in the {sand} by the {pond}. = Tôi đứng trên cát cạnh ao.
+
+## nt | /nt/ | Âm nờ-thờ | Đọc "n" rồi chạm lưỡi bật nhẹ "t" cuối, không rung cổ. | ⛺
+- 🐜 | a[nt] | /ænt/ | con kiến
+- ⛺ | te[nt] | /tent/ | cái lều
+- 🌱 | pla[nt] | /plɑːnt/ | cái cây
+- 🌿 | mi[nt] | /mɪnt/ | bạc hà
+- 🚶 | we[nt] | /went/ | đã đi
+- 🥄 | be[nt] | /bent/ | bị cong
+! nd rung cổ, nt không rung: tend /tend/ khác tent /tent/.
+> The {ant} {went} into the {tent}. = Con kiến đã đi vào lều.
+
+## mp | /mp/ | Âm mờ-phờ | Ngậm môi "m" rồi bật môi nhẹ "p" ở cuối. | 💡
+- 💡 | la[mp] | /læmp/ | cái đèn
+- 🦘 | ju[mp] | /dʒʌmp/ | nhảy
+- 🤕 | bu[mp] | /bʌmp/ | cục u
+- 📮 | sta[mp] | /stæmp/ | con tem
+- 🏆 | cha[mp] | /tʃæmp/ | nhà vô địch
+- 🐷 | plu[mp] | /plʌmp/ | mũm mĩm
+! Môi phải mở ra bật "p" ở cuối, đừng ngậm môi luôn.
+> The {plump} pig can {jump} on the {lamp}. = Chú lợn mũm mĩm nhảy lên cái đèn.
+
+## st | /st/ | Âm sờ-thờ | Rít "s" như rắn rồi chạm lưỡi bật "t". | 🥇
+- 🥇 | be[st] | /best/ | tốt nhất
+- 🦺 | ve[st] | /vest/ | áo gi lê
+- 🪺 | ne[st] | /nest/ | cái tổ
+- 😴 | re[st] | /rest/ | nghỉ ngơi
+- 🧭 | we[st] | /west/ | hướng tây
+- 🔍 | lo[st] | /lɒst/ | bị lạc
+! Không chêm "ơ" vào giữa: nest là /nest/, không phải "nét-sơ-tơ".
+> The {best} {nest} is in the {west}. = Cái tổ tốt nhất ở phía tây.
+
+## sk | /sk/ | Âm sờ-khờ | Rít "s" rồi bật "k" ở cuống lưỡi như ho khẽ. | 🪑
+- ⚠️ | ri[sk] | /rɪsk/ | rủi ro
+- 🪑 | de[sk] | /desk/ | bàn học
+- 🥚 | whi[sk] | /wɪsk/ | cây đánh trứng
+- 🐘 | tu[sk] | /tʌsk/ | ngà voi
+- 🌆 | du[sk] | /dʌsk/ | hoàng hôn
+- 💿 | di[sk] | /dɪsk/ | đĩa tròn
+! Đọc đủ "s" rồi "k": desk, tusk. Đừng đọc thành "đét".
+> The {whisk} is on the {desk} at {dusk}. = Cây đánh trứng nằm trên bàn lúc chiều tà.
+
+## ft | /ft/ | Âm phờ-thờ | Răng trên chạm môi dưới thổi "f", rồi bật "t". | 🧸
+- ⬅️ | le[ft] | /left/ | bên trái
+- 🏋️ | li[ft] | /lɪft/ | nâng lên
+- 🧸 | so[ft] | /sɒft/ | mềm
+- 🎁 | gi[ft] | /ɡɪft/ | món quà
+- 🐦 | swi[ft] | /swɪft/ | chim yến
+- 🌊 | dri[ft] | /drɪft/ | trôi dạt
+! Giữ "f" thổi hơi rồi mới bật "t": left, soft.
+> {Lift} the {soft} {gift} on the {left}. = Nhấc món quà mềm ở bên trái lên.
+
+## lt | /lt/ | Âm lờ-thờ | Lưỡi chạm lợi trên kéo "l", giữ nguyên rồi bật "t". | 🧈
+- 🥋 | be[lt] | /belt/ | thắt lưng
+- 🫠 | me[lt] | /melt/ | tan chảy
+- 🛏️ | qui[lt] | /kwɪlt/ | chăn bông
+- 🤚 | fe[lt] | /felt/ | đã cảm thấy
+- 🏴 | ki[lt] | /kɪlt/ | váy Scotland
+- 🏗️ | bui[lt] | /bɪlt/ | đã xây
+! Đọc rõ "t" cuối: belt khác bell, felt khác fell.
+> The ice will {melt}. I {felt} hot. = Đá sẽ tan. Tôi thấy nóng.
+
+## lk · ld | /lk/ · /ld/ | Âm lờ-khờ, lờ-đờ | Kéo "l" rồi bật "k" (không rung) hoặc "đ" (rung cổ). | 🥛
+- 🥛 | mi[lk] | /mɪlk/ | sữa
+- 🧣 | si[lk] | /sɪlk/ | lụa
+- 😒 | su[lk] | /sʌlk/ | hờn dỗi
+- 🤲 | he[ld] | /held/ | đã cầm
+- 🦌 | e[lk] | /elk/ | nai sừng tấm
+- 🔥 | we[ld] | /weld/ | hàn kim loại
+! Ở milk, silk, held phải đọc rõ cả "l" lẫn âm cuối.
+> She {held} a cup of {milk}. = Cô ấy cầm một cốc sữa.
+
+## lf · lp | /lf/ · /lp/ | Âm lờ-phờ | Kéo "l" rồi thổi "f" hoặc bật môi "p". | 🆘
+- 📚 | she[lf] | /ʃelf/ | cái kệ
+- 🙋 | itse[lf] | /ɪtˈself/ | chính nó
+- 🧝 | e[lf] | /elf/ | chú lùn
+- 🆘 | he[lp] | /help/ | giúp đỡ
+- 🐶 | ye[lp] | /jelp/ | kêu ăng ẳng
+- 🥤 | gu[lp] | /ɡʌlp/ | nuốt ực
+! Đọc rõ "l" rồi mới đến âm cuối: shelf, help, không đọc "sép", "hép".
+> The pup can {yelp} for {help}. = Chú cún kêu ăng ẳng xin giúp.
+
+## nch | /ntʃ/ | Âm nờ-chờ | Đọc "n" rồi chu môi bật "ch" như hắt xì. | 🍱
+- 🍱 | lu[nch] | /lʌntʃ/ | bữa trưa
+- 👊 | pu[nch] | /pʌntʃ/ | cú đấm
+- 🤏 | pi[nch] | /pɪntʃ/ | véo
+- 🍌 | bu[nch] | /bʌntʃ/ | chùm, nải
+- 😋 | mu[nch] | /mʌntʃ/ | nhai rộp rộp
+- 🪑 | be[nch] | /bentʃ/ | ghế dài
+! Đọc rõ cả "n" lẫn "ch": lunch, không phải "lút".
+> I {munch} a {bunch} of grapes at {lunch}. = Bữa trưa tôi nhai một chùm nho.
+
+## ll | /l/ | Âm lờ đôi | Hai chữ l chỉ đọc một "l": lưỡi chạm lợi trên, giữ lại ở cuối. | 🔔
+- 🔔 | be[ll] | /bel/ | cái chuông
+- 💊 | pi[ll] | /pɪl/ | viên thuốc
+- 👃 | sme[ll] | /smel/ | ngửi
+- 🗣️ | te[ll] | /tel/ | kể
+- 🤒 | i[ll] | /ɪl/ | bị ốm
+- 🪣 | we[ll] | /wel/ | cái giếng
+! Nhân đôi l sau nguyên âm ngắn ở từ một âm tiết: tell, will, still. Ngoại lệ: pal.
+> {Tell} me if you {still} feel {ill}. = Nói tôi biết nếu bạn vẫn còn ốm.
+
+## ss | /s/ | Âm rắn kêu đôi | Hai chữ s chỉ đọc một "s": rít hơi "sss" ở cuối. | 👗
+- 👗 | dre[ss] | /dres/ | váy đầm
+- 💋 | ki[ss] | /kɪs/ | hôn
+- 😫 | fu[ss] | /fʌs/ | làm ầm ĩ
+- ➖ | le[ss] | /les/ | ít hơn
+- 🧹 | me[ss] | /mes/ | bừa bộn
+- 🎯 | mi[ss] | /mɪs/ | trượt
+! Nhân đôi s sau nguyên âm ngắn: less, fuss. Ngoại lệ: bus, yes, gas.
+> Do not make a {mess} or a {fuss}. = Đừng bày bừa hay làm ầm ĩ.
+
+## ff · zz | /f/ · /z/ | Thổi nến, ong bay | ff thổi "fff" không rung; zz rung cổ "zzz" như ong bay. | 🐝
+- 📴 | o[ff] | /ɒf/ | tắt
+- 🌬️ | pu[ff] | /pʌf/ | thổi phù
+- 📦 | stu[ff] | /stʌf/ | đồ đạc
+- 😤 | hu[ff] | /hʌf/ | thở phì phò
+- 🐝 | bu[zz] | /bʌz/ | kêu vo ve
+- 🧶 | fu[zz] | /fʌz/ | lông tơ
+! Nhân đôi f, z sau nguyên âm ngắn ở từ một âm tiết. Ngoại lệ: if, of (/ɒv/), quiz.
+> The wolf will {huff} and {puff}. The bee will {buzz}. = Sói thở phì phò. Ong kêu vo ve.

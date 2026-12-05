@@ -1,0 +1,254 @@
+@part 8 | Nguyên âm "uốn lưỡi" | oy, oi, ow, ou, aw, au, ew | teal
+
+@rule Quy tắc: Nguyên âm "uốn lưỡi"
+Khi đứng giữa hoặc cuối từ, chữ w (và y) có thể làm nguyên âm. Ghép với nguyên âm khác, chúng tạo âm mới, miệng phải "uốn" từ âm này lướt sang âm kia.
+* oy thường ở cuối từ, oi ở giữa từ: cùng đọc /ɔɪ/.
+* ou thường đọc giống ow /aʊ/.
+* ow có HAI cách đọc: /aʊ/ (cow) hoặc /əʊ/ (snow). Gặp từ lạ, hãy thử cả hai xem cách nào thành từ quen.
+* aw, au đọc /ɔː/; ew đọc /uː/.
+= h[ow] n[ow] br[ow]n c[ow]
+= b[oy] → t[oy] · c[oi]n → [oi]l
+= c[ow] /aʊ/ · sn[ow] /əʊ/
+@end
+
+## oy | /ɔɪ/ | Âm oi | Tròn môi đọc "o" rồi lướt nhanh sang "i": "oi". oy thường đứng cuối từ. | 🧸
+- 👦 | b[oy] | /bɔɪ/ | cậu bé
+- 🧸 | t[oy] | /tɔɪ/ | đồ chơi
+- 😊 | j[oy] | /dʒɔɪ/ | niềm vui
+- 👑 | r[oy]al | /ˈrɔɪəl/ | hoàng gia
+- 🤩 | enj[oy] | /ɪnˈdʒɔɪ/ | thưởng thức
+- 🦪 | [oy]ster | /ˈɔɪstə(r)/ | con hàu
+! oy hay ở cuối từ (boy), đôi khi ở đầu hoặc giữa (oyster, royal); oi ở đầu hoặc giữa từ (oil, coin).
+> The {boy} has a new {toy}. = Cậu bé có một món đồ chơi mới.
+
+## oi | /ɔɪ/ | Âm oi | Giống oy: tròn môi "o" rồi lướt sang "i". oi đứng ở đầu hoặc giữa từ. | 🪙
+- 🛢️ | [oi]l | /ɔɪl/ | dầu
+- 🐷 | [oi]nk | /ɔɪŋk/ | tiếng lợn kêu
+- 🪙 | c[oi]n | /kɔɪn/ | đồng xu
+- ♨️ | b[oi]l | /bɔɪl/ | đun sôi
+- 👫 | j[oi]n | /dʒɔɪn/ | tham gia
+- 👉 | p[oi]nt | /pɔɪnt/ | chỉ tay
+! oi ở đầu (oil) hoặc giữa từ (coin); oy ở cuối từ (boy).
+> {Boil} the egg in a pot of water. = Luộc quả trứng trong nồi nước.
+
+## ow | /aʊ/ | Âm ao (kêu đau) | Há miệng "a" rồi chu môi lướt sang "u" như kêu "Ao! đau quá". | 🐄
+- 🦉 | [ow]l | /aʊl/ | con cú
+- 🤡 | cl[ow]n | /klaʊn/ | chú hề
+- 🏘️ | t[ow]n | /taʊn/ | thị trấn
+- 🟤 | br[ow]n | /braʊn/ | màu nâu
+- 🐄 | c[ow] | /kaʊ/ | con bò cái
+- 🤩 | w[ow] | /waʊ/ | ồ, tuyệt quá
+! ow có hai cách đọc: /aʊ/ như cow hoặc /əʊ/ như snow. Không chắc thì thử cả hai.
+> How now, {brown} {cow}? = Thế nào rồi, bò nâu?
+
+## ou | /aʊ/ | Âm ao (kêu đau) | Đọc như ow trong cow: "a" lướt sang "u" – "ao". | 🏠
+- 🤕 | [ou]ch | /aʊtʃ/ | ối, đau
+- 🏃 | [ou]t | /aʊt/ | ra ngoài
+- 🏠 | h[ou]se | /haʊs/ | ngôi nhà
+- 🐭 | m[ou]se | /maʊs/ | con chuột
+- ☁️ | cl[ou]d | /klaʊd/ | đám mây
+- 👄 | m[ou]th | /maʊθ/ | cái miệng
+! ou phá luật: you, soup, group đọc /uː/; touch đọc /ʌ/.
+> A {mouse} ran {out} of the {house}. = Một con chuột chạy ra khỏi nhà.
+
+## ow | /əʊ/ | Âm âu (tên chữ O) | Đọc "ơ" rồi chu môi lướt sang "u": "âu", giống tên chữ O. | ❄️
+- 🥣 | b[ow]l | /bəʊl/ | cái bát
+- 🎳 | b[ow]ling | /ˈbəʊlɪŋ/ | bowling
+- ❄️ | sn[ow] | /snəʊ/ | tuyết
+- 🎀 | b[ow] | /bəʊ/ | cái nơ
+- 🪟 | wind[ow] | /ˈwɪndəʊ/ | cửa sổ
+- 🟡 | yell[ow] | /ˈjeləʊ/ | màu vàng
+! Cùng chữ bow: /bəʊ/ là cái nơ, /baʊ/ là cúi chào.
+> {Snow} fell on the {window}. = Tuyết rơi trên cửa sổ.
+
+## aw | /ɔː/ | Âm o dài | Tròn môi, đọc "o" kéo dài: "ooo". | 🐾
+- 👍 | [aw]esome | /ˈɔːsəm/ | tuyệt vời
+- 🦅 | h[aw]k | /hɔːk/ | chim ưng
+- 🥱 | y[aw]n | /jɔːn/ | ngáp
+- 🐾 | p[aw] | /pɔː/ | bàn chân thú
+- 🪚 | s[aw] | /sɔː/ | cái cưa
+- ✏️ | dr[aw] | /drɔː/ | vẽ
+! aw và au cùng đọc /ɔː/.
+> The cat had a {yawn} on the {lawn}. = Con mèo ngáp trên bãi cỏ.
+
+## au | /ɔː/ | Âm o dài | Giống aw: tròn môi, "o" kéo dài. au thường ở đầu hoặc giữa từ. | 🍂
+- 🥫 | s[au]ce | /sɔːs/ | nước sốt
+- ⏸️ | p[au]se | /pɔːz/ | tạm dừng
+- 🍂 | [au]tumn | /ˈɔːtəm/ | mùa thu
+- 📅 | [Au]gust | /ˈɔːɡəst/ | tháng Tám
+- 🚀 | l[au]nch | /lɔːntʃ/ | phóng
+- 👨‍🚀 | astron[au]t | /ˈæstrənɔːt/ | phi hành gia
+! because là ngoại lệ: Anh–Anh đọc /bɪˈkɒz/, gần âm o ngắn.
+> In {autumn}, we eat pasta with {sauce}. = Mùa thu, chúng tôi ăn mì với nước sốt.
+
+## ew | /uː/ | Âm u dài | Chu môi tròn, kéo dài "uuu". Sau một số phụ âm đọc "iu": new, few. | 🍲
+- 🦎 | n[ew]t | /njuːt/ | con sa giông
+- 💎 | j[ew]el | /ˈdʒuːəl/ | đồ trang sức
+- 🆕 | n[ew] | /njuː/ | mới
+- 🍲 | st[ew] | /stjuː/ | món hầm
+- 😋 | ch[ew] | /tʃuː/ | nhai
+- 🔢 | f[ew] | /fjuː/ | một vài
+! Sau n, st, f thường đọc /juː/ (new, few); sau ch, bl, thr đọc /uː/ (chew, blew).
+> The {newt} ate a {few} bites of {stew}. = Con sa giông ăn vài miếng món hầm.
+
+@part 9 | Nguyên âm + R | Chữ R là "ông chủ" của nguyên âm | orange
+
+@rule Quy tắc: Nguyên âm + R
+Khi R đứng SAU nguyên âm, R "đè bẹp" nguyên âm, làm nó đổi âm: cat → car.
+* er, ir, ur cùng đọc một âm /ɜː/.
+* Thêm E câm sau R, nguyên âm gọi tên mình: car → care, fir → fire, cub → cure. Ngoại lệ: are, were, there.
+* Giọng Anh–Anh không đọc R ở cuối từ; (r) trong phiên âm chỉ đọc khi từ sau bắt đầu bằng nguyên âm.
+= c[a]t → c[ar]
+= h[er] · b[ir]d · t[ur]n
+= c[ar] → c[are] · f[ir] → f[ire]
+@end
+
+## ar | /ɑː/ | Âm a dài | Há to như khi bác sĩ khám họng: "aaa". | 🚗
+- 💪 | [ar]m | /ɑːm/ | cánh tay
+- 🎨 | [ar]t | /ɑːt/ | mỹ thuật
+- 🦈 | sh[ar]k | /ʃɑːk/ | cá mập
+- 🏞️ | p[ar]k | /pɑːk/ | công viên
+- 🚗 | c[ar] | /kɑː(r)/ | xe ô tô
+- ⭐ | st[ar] | /stɑː(r)/ | ngôi sao
+! ar giống tiếng bác sĩ bảo "Aaa!". R đè bẹp a: cat /æ/ → car /ɑː/.
+> A {shark} swam {far} under the {stars}. = Con cá mập bơi xa dưới những vì sao.
+
+## or | /ɔː/ | Âm o dài | Tròn môi, "o" kéo dài. Lưỡi không cong. | 🌽
+- 🐋 | [or]ca | /ˈɔːkə/ | cá voi sát thủ
+- 🌽 | c[or]n | /kɔːn/ | ngô
+- 🍴 | f[or]k | /fɔːk/ | cái nĩa
+- 🐴 | h[or]se | /hɔːs/ | con ngựa
+- ⛈️ | st[or]m | /stɔːm/ | cơn bão
+- 🎁 | f[or] | /fɔː(r)/ | cho, dành cho
+! word, work, world: or sau w đọc /ɜː/.
+> The {horse} ate {corn} in the {storm}. = Con ngựa ăn ngô trong cơn bão.
+
+## er | /ɜː/ | Âm ơ dài | "ơ" kéo dài, lưỡi nằm giữa miệng, môi thả lỏng. | 👩
+- 👩 | h[er] | /hɜː(r)/ | cô ấy
+- 🌿 | f[er]n | /fɜːn/ | cây dương xỉ
+- 🌱 | h[er]b | /hɜːb/ | rau thơm
+- 🪶 | p[er]ch | /pɜːtʃ/ | chỗ đậu
+- 🔢 | t[er]m | /tɜːm/ | học kỳ
+- 🍽️ | s[er]ve | /sɜːv/ | phục vụ
+! Cuối từ nhiều âm tiết, er đọc nhẹ /ə/: tiger, sister (xem Phần 11).
+> The bird sat on {her} {perch}. = Con chim đậu trên chỗ đậu của nó.
+
+## ir | /ɜː/ | Âm ơ dài | Giống er: "ơ" kéo dài, lưỡi giữa miệng. | 🐦
+- 🐦 | b[ir]d | /bɜːd/ | con chim
+- 👧 | g[ir]l | /ɡɜːl/ | cô bé
+- 👕 | sh[ir]t | /ʃɜːt/ | áo sơ mi
+- 👗 | sk[ir]t | /skɜːt/ | chân váy
+- 🥄 | st[ir] | /stɜː(r)/ | khuấy
+- 🌲 | f[ir] | /fɜː(r)/ | cây linh sam
+! er, ir, ur đọc giống nhau – phải nhớ mặt chữ của từ.
+> The {girl} in the red {skirt} saw a {bird}. = Cô bé mặc váy đỏ thấy một con chim.
+
+## ur | /ɜː/ | Âm ơ dài | Giống er và ir: "ơ" kéo dài. | 👩‍⚕️
+- 🏺 | [ur]n | /ɜːn/ | cái bình
+- 👩‍⚕️ | n[ur]se | /nɜːs/ | y tá
+- 👛 | p[ur]se | /pɜːs/ | cái ví
+- 🔄 | t[ur]n | /tɜːn/ | xoay
+- 🤕 | h[ur]t | /hɜːt/ | đau
+- 🦊 | f[ur] | /fɜː(r)/ | bộ lông thú
+! Thêm từ ur: burp /bɜːp/ – ợ hơi, church /tʃɜːtʃ/ – nhà thờ.
+> The {nurse} said, "Did you {hurt} your arm?" = Cô y tá hỏi: "Cháu bị đau tay à?"
+
+## are | /eə/ | Âm e-ơ | Đọc "e" rồi lướt sang "ơ". E câm làm a gọi tên, R kéo thành "e-ơ". | 🐰
+- 🐰 | h[are] | /heə(r)/ | con thỏ rừng
+- 😱 | sc[are] | /skeə(r)/ | làm sợ
+- 🤲 | sh[are] | /ʃeə(r)/ | chia sẻ
+- 👀 | st[are] | /steə(r)/ | nhìn chằm chằm
+- ⬛ | squ[are] | /skweə(r)/ | hình vuông
+- 🤗 | c[are] | /keə(r)/ | chăm sóc
+! car + e → care. Ngoại lệ: are đọc /ɑː(r)/.
+> Please {share} your toys and {care} for them. = Hãy chia sẻ đồ chơi và giữ gìn chúng.
+
+## air | /eə/ | Âm e-ơ | Giống are: "e" lướt sang "ơ". | 🪑
+- 🌬️ | [air] | /eə(r)/ | không khí
+- ✈️ | [air]port | /ˈeəpɔːt/ | sân bay
+- 🧚 | f[air]y | /ˈfeəri/ | nàng tiên
+- 💇 | h[air] | /heə(r)/ | tóc
+- 🪑 | ch[air] | /tʃeə(r)/ | cái ghế
+- 🧦 | p[air] | /peə(r)/ | một đôi
+! air và are đọc như nhau: stairs (cầu thang) – stares (nhìn chằm chằm).
+> She sat on a {chair} to brush her {hair}. = Cô ấy ngồi trên ghế chải tóc.
+
+## ear | /eə/ | Âm e-ơ | "e" lướt sang "ơ", giống air. Chỉ vài từ đọc như vậy. | 🐻
+- 🐻 | b[ear] | /beə(r)/ | con gấu
+- 🍐 | p[ear] | /peə(r)/ | quả lê
+- 👗 | w[ear] | /weə(r)/ | mặc
+- 📄 | t[ear] | /teə(r)/ | xé rách
+- 🧸 | teddy b[ear] | /ˈtedi beə(r)/ | gấu bông
+- 🗡️ | sw[ear] | /sweə(r)/ | thề
+! tear có 2 nghĩa: /teə(r)/ xé rách, /tɪə(r)/ giọt nước mắt.
+> The {bear} likes to eat a {pear}. = Con gấu thích ăn quả lê.
+
+## ire | /aɪə/ | Âm ai-ơ | Đọc "ai" (tên chữ I) rồi lướt sang "ơ": "ai-ơ". | 🔥
+- 🔥 | f[ire] | /ˈfaɪə(r)/ | lửa
+- 🚙 | t[ire] | /ˈtaɪə(r)/ | lốp xe
+- 🔌 | w[ire] | /ˈwaɪə(r)/ | dây điện
+- 💼 | h[ire] | /ˈhaɪə(r)/ | thuê
+- 😍 | adm[ire] | /ədˈmaɪə(r)/ | ngưỡng mộ
+- 🌍 | ent[ire] | /ɪnˈtaɪə(r)/ | toàn bộ
+! fir (cây thông) + e → fire (lửa): E câm làm i gọi tên.
+> Sit by the {fire} and {admire} the snow. = Ngồi bên lửa và ngắm tuyết.
+
+## ure | /jʊə/ | Âm (i)u-ơ | Đọc "iu" (tên chữ U) rồi lướt sang "ơ": "iu-ơ". | 💊
+- 💊 | c[ure] | /kjʊə(r)/ | chữa khỏi
+- 💧 | p[ure] | /pjʊə(r)/ | tinh khiết
+- 🔒 | sec[ure] | /sɪˈkjʊə(r)/ | an toàn
+- 💩 | man[ure] | /məˈnjʊə(r)/ | phân bón
+- 🏋️ | end[ure] | /ɪnˈdjʊə(r)/ | chịu đựng
+- 🌫️ | obsc[ure] | /əbˈskjʊə(r)/ | mờ mịt
+! cub + e → cure. Phá luật: sure đọc /ʃɔː(r)/.
+> This water is {pure} and clean. = Nước này tinh khiết và sạch.
+
+## ore | /ɔː/ | Âm o dài | Tròn môi, "o" kéo dài. oar, oor, our cũng có thể đọc như vậy. | 🏪
+- ➕ | m[ore] | /mɔː(r)/ | nhiều hơn
+- 🏪 | st[ore] | /stɔː(r)/ | cửa hàng
+- 😴 | sn[ore] | /snɔː(r)/ | ngáy
+- 🦁 | r[oar] | /rɔː(r)/ | gầm
+- 🚪 | d[oor] | /dɔː(r)/ | cánh cửa
+- 4️⃣ | f[our] | /fɔː(r)/ | số bốn
+! Cũng đọc /ɔː/: floor, poor, pour, your, soar.
+> The lion gave a {roar} at the {door}. = Con sư tử gầm lên ở cửa.
+
+## eer | /ɪə/ | Âm i-ơ | Đọc "i" rồi lướt sang "ơ": "i-ơ". | 🦌
+- 🦌 | d[eer] | /dɪə(r)/ | con hươu
+- 📣 | ch[eer] | /tʃɪə(r)/ | cổ vũ
+- 👷 | engin[eer] | /ˌendʒɪˈnɪə(r)/ | kỹ sư
+- 🚗 | st[eer] | /stɪə(r)/ | lái xe
+- 👀 | p[eer] | /pɪə(r)/ | nhìn kỹ
+- 🛷 | reind[eer] | /ˈreɪndɪə(r)/ | tuần lộc
+! deer (con hươu) và dear (thân mến) đọc giống nhau.
+> We {cheer} for the little {deer}. = Chúng tôi cổ vũ chú hươu nhỏ.
+
+## ear | /ɪə/ | Âm i-ơ | Giống eer: "i" lướt sang "ơ". Đây là cách đọc ear phổ biến nhất. | 👂
+- 👂 | [ear] | /ɪə(r)/ | cái tai
+- 💎 | [ear]ring | /ˈɪərɪŋ/ | hoa tai
+- 🧔 | b[ear]d | /bɪəd/ | râu
+- 🎧 | h[ear] | /hɪə(r)/ | nghe
+- 📅 | y[ear] | /jɪə(r)/ | năm
+- 📍 | n[ear] | /nɪə(r)/ | gần
+! ear có 3 cách đọc: /ɪə/ (ear), /eə/ (bear), /ɜː/ (learn). Thử từng cách.
+> I can {hear} a bird {near} my {ear}. = Tôi nghe tiếng chim gần tai.
+
+## ear | /ɜː/ | Âm ơ dài | "ơ" kéo dài như er, ir, ur. | 🌍
+- 🌍 | [ear]th | /ɜːθ/ | trái đất
+- 🌅 | [ear]ly | /ˈɜːli/ | sớm
+- 📚 | l[ear]n | /lɜːn/ | học
+- 👂 | h[ear]d | /hɜːd/ | đã nghe
+- ⚪ | p[ear]l | /pɜːl/ | ngọc trai
+- 🔍 | s[ear]ch | /sɜːtʃ/ | tìm kiếm
+! hear /hɪə/ nhưng heard /hɜːd/ – đọc khác nhau dù chỉ thêm d.
+> I get up {early} to {learn}. = Tôi dậy sớm để học bài.
+
+## our | /aʊə/ | Âm ao-ơ | Đọc "ao" rồi lướt sang "ơ": "ao-ơ". | ⏰
+- 👨‍👩‍👧 | [our] | /ˈaʊə(r)/ | của chúng ta
+- ⏰ | h[our] | /ˈaʊə(r)/ | giờ
+- 🍋 | s[our] | /ˈsaʊə(r)/ | chua
+- 🌾 | fl[our] | /ˈflaʊə(r)/ | bột mì
+- 🧽 | sc[our] | /ˈskaʊə(r)/ | cọ rửa
+- 🦁 | dev[our] | /dɪˈvaʊə(r)/ | ăn ngấu nghiến
+! hour có h câm, đọc giống our. flour (bột) đọc giống flower (hoa).
+> The lemon is {sour}. = Quả chanh rất chua.

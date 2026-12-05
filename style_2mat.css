@@ -1,0 +1,12 @@
+/* Bản in 2 mặt — nạp SAU style.css + style_in.css.
+   Trang lẻ (mặt phải khi mở sách) giữ lề gáy bên trái như style_in.css;
+   trang chẵn (.verso, mặt trái) lật gương: lề gáy 17 mm bên phải. */
+
+body.ed-2mat .verso .card { inset: 7mm 17mm 12mm 7mm; }
+body.ed-2mat .verso .pno { left: calc(7mm + (148mm - 24mm) / 2); }
+body.ed-2mat .verso .pc { padding-left: 10mm; padding-right: 22mm; }
+body.ed-2mat .verso .cover { padding-left: 0; padding-right: 10mm; }
+
+/* trang lót "Ghi chú" cuối tập */
+.notes .lines { flex: 1; margin: 0 2mm 4mm; display: flex; flex-direction: column; }
+.notes .ln { flex: 1; border-bottom: 0.3mm solid #b5b5b5; }

@@ -1,0 +1,264 @@
+@part 1 | 26 chữ cái | Mỗi chữ cái có một tên và một âm | green
+
+@rule Tên chữ và âm của chữ
+Mỗi chữ cái có một TÊN và một ÂM. Chữ A có tên là "ây", nhưng trong từ apple nó phát ra âm /æ/.
+
+Khi đọc từ, ta dùng ÂM chứ không dùng TÊN. Ghép các âm từ trái sang phải là đọc được từ.
+* Nguyên âm: a, e, i, o, u
+* Phụ âm: các chữ cái còn lại
+Mỗi trang dưới đây là một chữ cái: hãy nói âm của chữ, rồi đọc các từ có âm đó – ở đầu, giữa hoặc cuối từ.
+= A → tên "ây", âm /æ/ → [a]pple
+= [c] – [a] – [t] → cat
+@end
+
+## Aa | /æ/ | Âm a bẹt | Há miệng, kéo khoé môi sang hai bên, đọc lai giữa "a" và "e". | 🍎
+- 🍎 | [a]pple | /ˈæpl/ | quả táo
+- 🐜 | [a]nt | /ænt/ | con kiến
+- 🐊 | [a]lligator | /ˈælɪɡeɪtə(r)/ | cá sấu
+- ⚓ | [a]nchor | /ˈæŋkə(r)/ | cái mỏ neo
+- 🐱 | c[a]t | /kæt/ | con mèo
+- 🎩 | h[a]t | /hæt/ | cái mũ
+! Tên chữ A là "ây", nhưng âm của nó trong apple, ant là /æ/.
+> An {ant} is on the {apple}. = Một con kiến ở trên quả táo.
+
+## Bb | /b/ | Âm bờ bật môi | Mím môi rồi bật ra, cổ rung: "bờ". | 🛏️
+- 🛏️ | [b]ed | /bed/ | cái giường
+- ⚽ | [b]all | /bɔːl/ | quả bóng
+- 🚌 | [b]us | /bʌs/ | xe buýt
+- 🐝 | [b]ee | /biː/ | con ong
+- 🥬 | ca[bb]age | /ˈkæbɪdʒ/ | bắp cải
+- 🦀 | cra[b] | /kræb/ | con cua
+! Chữ "bed" trông như cái giường: b là đầu giường bên trái, d là chân giường bên phải.
+> Ben has a {big} {ball} on his {bed}. = Ben có quả bóng to trên giường.
+
+## Cc | /k/ | Âm ho | Như ho khẽ "khụ": cuống lưỡi chặn rồi bật, không rung cổ. | 🐱
+- 🐱 | [c]at | /kæt/ | con mèo
+- 🥤 | [c]up | /kʌp/ | cái cốc
+- 🐄 | [c]ow | /kaʊ/ | con bò
+- 🧥 | [c]oat | /kəʊt/ | áo khoác
+- 🥓 | ba[c]on | /ˈbeɪkən/ | thịt xông khói
+- 🧺 | picni[c] | /ˈpɪknɪk/ | buổi dã ngoại
+! Chữ c và chữ k cùng phát ra âm /k/: cat, kite. Âm /k/ là tiếng "click" ở cuối miệng, không rung cổ.
+> The {cat} is in the {car}. = Con mèo ở trong xe ô tô.
+
+## Dd | /d/ | Âm đờ | Đầu lưỡi chạm sau răng trên, bật ra, cổ rung: "đờ". | 🐶
+- 🐶 | [d]og | /dɒɡ/ | con chó
+- 🚪 | [d]oor | /dɔː(r)/ | cái cửa
+- 🦆 | [d]uck | /dʌk/ | con vịt
+- 🦕 | [d]inosaur | /ˈdaɪnəsɔː(r)/ | khủng long
+- 🕷️ | spi[d]er | /ˈspaɪdə(r)/ | con nhện
+- 🐦 | bir[d] | /bɜːd/ | con chim
+! Đừng nhầm b và d: viết "bed" thành cái giường, d là chân giường bên phải, bụng quay về bên trái.
+> Dan the {deer} can {dance}. = Hươu Dan biết nhảy múa.
+
+## Ee | /e/ | Âm e ngắn | Như "e" tiếng Việt, gọn, dứt khoát. | 🥚
+- 🥚 | [e]gg | /eɡ/ | quả trứng
+- 🐘 | [e]lephant | /ˈelɪfənt/ | con voi
+- 💪 | [e]lbow | /ˈelbəʊ/ | khuỷu tay
+- ✉️ | [e]nvelope | /ˈenvələʊp/ | phong bì
+- 🔟 | t[e]n | /ten/ | số mười
+- 🪺 | n[e]st | /nest/ | cái tổ
+! Tên chữ E là "i", nhưng âm của nó trong egg, Ed là /e/.
+> Ed the {elephant} has an {egg}. = Voi Ed có một quả trứng.
+
+## Ff | /f/ | Âm thổi nến | Răng trên chạm môi dưới, thổi hơi "fff". | 🐟
+- 🐟 | [f]ish | /fɪʃ/ | con cá
+- 🦊 | [f]ox | /fɒks/ | con cáo
+- 🐸 | [f]rog | /frɒɡ/ | con ếch
+- 🪭 | [f]an | /fæn/ | cái quạt
+- 🛋️ | so[f]a | /ˈsəʊfə/ | ghế sofa
+- 🍃 | lea[f] | /liːf/ | chiếc lá
+> The {fox} and the {frog} are {fun}. = Con cáo và con ếch thật vui.
+
+## Gg | /ɡ/ | Âm gờ cổ họng | Như /k/ nhưng có rung cổ: "gờ". | 🐐
+- 🐐 | [g]oat | /ɡəʊt/ | con dê
+- 👧 | [g]irl | /ɡɜːl/ | bé gái
+- 🎁 | [g]ift | /ɡɪft/ | món quà
+- 🎸 | [g]uitar | /ɡɪˈtɑː(r)/ | đàn ghi-ta
+- 🐉 | dra[g]on | /ˈdræɡən/ | con rồng
+- 👜 | ba[g] | /bæɡ/ | cái túi
+> The {girl} has a {gift}. = Cô bé có một món quà.
+
+## Hh | /h/ | Âm hà hơi | Hà hơi như lau kính "hhh". | 🦛
+- 🎩 | [h]at | /hæt/ | cái mũ
+- 🐴 | [h]orse | /hɔːs/ | con ngựa
+- 🦛 | [h]ippo | /ˈhɪpəʊ/ | hà mã
+- 🏠 | [h]ouse | /haʊs/ | ngôi nhà
+- 🐔 | [h]en | /hen/ | gà mái
+- ✋ | [h]and | /hænd/ | bàn tay
+> Han the {hippo} has a {hat}. = Hà mã Han có một cái mũ.
+
+## Ii | /ɪ/ | Âm i ngắn | "i" thật ngắn, môi thả lỏng. | 🐛
+- 🐛 | [i]nsect | /ˈɪnsekt/ | côn trùng
+- 🛖 | [i]gloo | /ˈɪɡluː/ | nhà tuyết
+- 🖋️ | [i]nk | /ɪŋk/ | mực
+- 🦎 | [i]guana | /ɪˈɡwɑːnə/ | kỳ nhông
+- 📌 | p[i]n | /pɪn/ | cái ghim
+- 👄 | l[i]p | /lɪp/ | môi
+! Tên chữ I là "ai", nhưng âm của nó trong in, ink là /ɪ/.
+> The {insect} is {in} the {igloo}. = Con côn trùng ở trong nhà tuyết.
+
+## Jj | /dʒ/ | Âm giờ rung | Môi hơi chu, "giờ" rung cổ. | 🧃
+- 🍓 | [j]am | /dʒæm/ | mứt
+- ✈️ | [j]et | /dʒet/ | máy bay phản lực
+- 🫖 | [j]ug | /dʒʌɡ/ | cái bình
+- 🧃 | [j]uice | /dʒuːs/ | nước ép
+- 🪼 | [j]ellyfish | /ˈdʒelifɪʃ/ | con sứa
+- 🦘 | [j]ump | /dʒʌmp/ | nhảy
+> {Jack} can {jump} on the {jet}. = Jack có thể nhảy lên máy bay.
+
+## Kk | /k/ | Âm ho | Cuống lưỡi chặn rồi bật hơi, không rung cổ, giống âm của chữ c. | 🪁
+- 🪁 | [k]ite | /kaɪt/ | con diều
+- 🔑 | [k]ey | /kiː/ | chìa khoá
+- 🤴 | [k]ing | /kɪŋ/ | nhà vua
+- 🦘 | [k]angaroo | /ˌkæŋɡəˈruː/ | chuột túi
+- 🦃 | tur[k]ey | /ˈtɜːki/ | gà tây
+- 📖 | boo[k] | /bʊk/ | quyển sách
+! Chữ k và chữ c cùng đọc là /k/. Trước e, i thường dùng k: kid, kite, key.
+> The {king} has a {kite}. = Nhà vua có một con diều.
+
+## Ll | /l/ | Âm lờ | Đầu lưỡi chạm lợi trên, "lờ". | 🦁
+- 🦁 | [l]ion | /ˈlaɪən/ | sư tử
+- 🪔 | [l]amp | /læmp/ | cái đèn
+- 🍋 | [l]emon | /ˈlemən/ | quả chanh
+- 🦵 | [l]eg | /leɡ/ | cái chân
+- 🎈 | ba[ll]oon | /bəˈluːn/ | bóng bay
+- 🦉 | ow[l] | /aʊl/ | con cú
+! l cuối từ đọc nhẹ, đầu lưỡi vẫn chạm lợi trên: owl, ball.
+> Len the {lion} has a {lamp}. = Sư tử Len có một cái đèn.
+
+## Mm | /m/ | Âm măm măm | Ngậm môi "mmm" như khen ngon. | 🐒
+- 🐒 | [m]onkey | /ˈmʌŋki/ | con khỉ
+- 🌙 | [m]oon | /muːn/ | mặt trăng
+- 🐭 | [m]ouse | /maʊs/ | con chuột
+- 🥛 | [m]ilk | /mɪlk/ | sữa
+- 🐪 | ca[m]el | /ˈkæml/ | con lạc đà
+- 🥁 | dru[m] | /drʌm/ | cái trống
+> Mac the {mouse} has {milk} in a {mug}. = Chuột Mac có sữa trong cái ca.
+
+## Nn | /n/ | Âm mũi nờ | Lưỡi chạm lợi trên, hơi ra mũi "nnn". | 👃
+- 👃 | [n]ose | /nəʊz/ | cái mũi
+- 💅 | [n]ail | /neɪl/ | móng tay
+- 🪡 | [n]eedle | /ˈniːdl/ | cây kim
+- 👩‍⚕️ | [n]urse | /nɜːs/ | y tá
+- 🍌 | ba[n]ana | /bəˈnɑːnə/ | quả chuối
+- 🥄 | spoo[n] | /spuːn/ | cái thìa
+> Nat has {nine} {noses}. = Nat có chín cái mũi.
+
+## Oo | /ɒ/ | Âm o ngắn | Tròn môi, "o" ngắn và dứt khoát. | 🐙
+- 🐙 | [o]ctopus | /ˈɒktəpəs/ | bạch tuộc
+- 🐂 | [o]x | /ɒks/ | con bò đực
+- 🦦 | [o]tter | /ˈɒtə(r)/ | rái cá
+- 🫒 | [o]live | /ˈɒlɪv/ | quả ô liu
+- 🍲 | p[o]t | /pɒt/ | cái nồi
+- 🕰️ | cl[o]ck | /klɒk/ | đồng hồ
+! Tên chữ O là "âu", nhưng âm của nó trong on, ox là /ɒ/.
+> The {octopus} is {on} the {ox}. = Con bạch tuộc ở trên con bò.
+
+## Pp | /p/ | Âm phù bật hơi | Mím môi bật mạnh luồng hơi, cổ không rung. | 🐷
+- 🐷 | [p]ig | /pɪɡ/ | con lợn
+- 🖊️ | [p]en | /pen/ | cây bút
+- 🍕 | [p]izza | /ˈpiːtsə/ | bánh pizza
+- 🐼 | [p]anda | /ˈpændə/ | gấu trúc
+- 🫖 | tea[p]ot | /ˈtiːpɒt/ | ấm trà
+- 🗺️ | ma[p] | /mæp/ | bản đồ
+! Đặt tờ giấy trước miệng: đọc /p/ đúng thì giấy bay, đọc /b/ thì giấy gần như không động.
+> The {pig} has a {pen}. = Con lợn có một cây bút.
+
+## Qq | /kw/ | Âm quờ | "k" rồi chu môi "w" liền nhau: "quờ". | 👸
+- 👸 | [qu]een | /kwiːn/ | nữ hoàng
+- 🛏️ | [qu]ilt | /kwɪlt/ | chăn bông
+- ❓ | [qu]iz | /kwɪz/ | câu đố
+- 🦆 | [qu]ack | /kwæk/ | tiếng vịt kêu
+- 🙋 | [qu]estion | /ˈkwestʃən/ | câu hỏi
+- ⚡ | [qu]ick | /kwɪk/ | nhanh
+! Chữ q luôn đi với chữ u: qu đọc là /kw/.
+> The {queen} has a {quilt}. = Nữ hoàng có một chiếc chăn bông.
+
+## Rr | /r/ | Âm cún gầm | Cong lưỡi, không chạm, "rrr" như cún gầm gừ. | 🐰
+- 🐰 | [r]abbit | /ˈræbɪt/ | con thỏ
+- 🔴 | [r]ed | /red/ | màu đỏ
+- 💍 | [r]ing | /rɪŋ/ | chiếc nhẫn
+- 🤖 | [r]obot | /ˈrəʊbɒt/ | người máy
+- 🥕 | ca[rr]ot | /ˈkærət/ | cà rốt
+- 🦜 | pa[rr]ot | /ˈpærət/ | con vẹt
+! Giọng Anh không đọc r ở cuối từ, nên âm /r/ nghe rõ ở đầu hoặc giữa từ: red, carrot.
+> The {rabbit} has a {red} {ring}. = Con thỏ có chiếc nhẫn đỏ.
+
+## Ss | /s/ | Âm rắn kêu | Rít hơi "sss" như con rắn. | 🐍
+- 🐍 | [s]nake | /sneɪk/ | con rắn
+- 6️⃣ | [s]ix | /sɪks/ | số sáu
+- 🧦 | [s]ock | /sɒk/ | chiếc tất
+- ☀️ | [s]un | /sʌn/ | mặt trời
+- 🧺 | ba[s]ket | /ˈbɑːskɪt/ | cái giỏ
+- 👗 | dre[ss] | /dres/ | váy đầm
+> Sam the {seal} has {six} {socks}. = Hải cẩu Sam có sáu chiếc tất.
+
+## Tt | /t/ | Âm thờ nhẹ | Đầu lưỡi chạm sau răng trên, bật hơi, không rung cổ. | 🐯
+- 🐯 | [t]iger | /ˈtaɪɡə(r)/ | con hổ
+- 🐢 | [t]urtle | /ˈtɜːtl/ | con rùa
+- 🪑 | [t]able | /ˈteɪbl/ | cái bàn
+- 🦷 | [t]eeth | /tiːθ/ | răng
+- 🥔 | po[t]ato | /pəˈteɪtəʊ/ | khoai tây
+- ⛵ | boa[t] | /bəʊt/ | con thuyền
+! Âm /t/: lưỡi đặt sau răng cửa trên, chỉ có hơi, không có "giọng" từ cổ.
+> The {tiger} has {ten} {toes}. = Con hổ có mười ngón chân.
+
+## Uu | /ʌ/ | Âm ă | Như "ă" trong "ăn", miệng mở vừa. | ☂️
+- ☂️ | [u]mbrella | /ʌmˈbrelə/ | cái ô
+- ⬆️ | [u]p | /ʌp/ | lên trên
+- ⬇️ | [u]nder | /ˈʌndə(r)/ | ở dưới
+- 👨 | [u]ncle | /ˈʌŋkl/ | chú, bác
+- 🐞 | b[u]g | /bʌɡ/ | con bọ
+- 🥜 | n[u]t | /nʌt/ | hạt
+! Tên chữ U là "iu", nhưng âm của nó trong up, umbrella là /ʌ/.
+> My {uncle} is {under} the {umbrella}. = Chú tôi ở dưới cái ô.
+
+## Vv | /v/ | Âm vờ rung môi | Răng trên chạm môi dưới, rung cổ "vvv". | 🚐
+- 🚐 | [v]an | /væn/ | xe tải nhỏ
+- 🏺 | [v]ase | /vɑːz/ | cái bình hoa
+- 🎻 | [v]iolin | /ˌvaɪəˈlɪn/ | đàn vi-ô-lông
+- 🦺 | [v]est | /vest/ | áo gi-lê
+- 7️⃣ | se[v]en | /ˈsevn/ | số bảy
+- 5️⃣ | fi[v]e | /faɪv/ | số năm
+! /f/ và /v/ cùng khẩu hình; /v/ có rung cổ, /f/ chỉ có hơi.
+> {Seven} {vans} carry {five} {violins}. = Bảy chiếc xe tải chở năm cây đàn vi-ô-lông.
+
+## Ww | /w/ | Âm chu môi | Chu môi tròn rồi mở nhanh: "uơ". | 🕸️
+- 🕸️ | [w]eb | /web/ | mạng nhện
+- ⌚ | [w]atch | /wɒtʃ/ | đồng hồ đeo tay
+- 🪟 | [w]indow | /ˈwɪndəʊ/ | cửa sổ
+- 🪱 | [w]orm | /wɜːm/ | con giun
+- 🐺 | [w]olf | /wʊlf/ | chó sói
+- 💦 | [w]et | /wet/ | ướt
+> The {worm} is {wet}. = Con giun bị ướt.
+
+## Xx | /ks/ | Âm kx | "k" rồi "s" liền nhau, thường gặp ở cuối từ. | 📦
+- 📦 | bo[x] | /bɒks/ | cái hộp
+- 🦊 | fo[x] | /fɒks/ | con cáo
+- 6️⃣ | si[x] | /sɪks/ | số sáu
+- 🐂 | o[x] | /ɒks/ | con bò đực
+- 🚕 | ta[x]i | /ˈtæksi/ | xe taxi
+- 🎷 | sa[x]ophone | /ˈsæksəfəʊn/ | kèn sắc-xô
+! x ở cuối (box) hoặc giữa từ (taxi) đọc là /ks/; hiếm khi đứng đầu từ.
+> The {fox} is in the {box}. = Con cáo ở trong cái hộp.
+
+## Yy | /j/ | Âm dờ | Như "d" miền Nam trong "da": yes. | 🪀
+- 🪀 | [y]o-yo | /ˈjəʊjəʊ/ | cái yo-yo
+- 🐃 | [y]ak | /jæk/ | bò Tây Tạng
+- 💛 | [y]ellow | /ˈjeləʊ/ | màu vàng
+- 🧶 | [y]arn | /jɑːn/ | sợi len
+- ✅ | [y]es | /jes/ | vâng, có
+- 🥛 | [y]oghurt | /ˈjɒɡət/ | sữa chua
+! Chữ y ở đầu từ đọc /j/; ở cuối từ y có thể đọc như nguyên âm (my, baby).
+> {Yes}, the {yak} has {yellow} {yarn}. = Vâng, con bò có sợi len vàng.
+
+## Zz | /z/ | Âm ong bay | "zzz" như ong bay, cổ rung. | 🦓
+- 🦓 | [z]ebra | /ˈzebrə/ | ngựa vằn
+- 🦁 | [z]oo | /zuː/ | sở thú
+- 🤐 | [z]ip | /zɪp/ | khoá kéo
+- 0️⃣ | [z]ero | /ˈzɪərəʊ/ | số không
+- 🦎 | li[z]ard | /ˈlɪzəd/ | thằn lằn
+- 🏆 | pri[z]e | /praɪz/ | giải thưởng
+! /s/ và /z/ cùng khẩu hình; /z/ có rung cổ như ong bay.
+> The {zebra} is at the {zoo}. = Con ngựa vằn ở sở thú.

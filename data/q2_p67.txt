@@ -1,0 +1,245 @@
+@part 6 | Chữ E câm thần kỳ | Nguyên âm "gọi tên mình" | pink
+
+@rule Quy tắc: Chữ E câm thần kỳ
+Khi chữ e đứng cuối từ, nó KHÔNG phát âm. Nhưng chữ E câm rất tinh nghịch: nó với tay qua MỘT phụ âm và "véo" nguyên âm đứng trước.
+
+Nguyên âm giật mình và gọi TÊN của mình: a đọc "ây", i đọc "ai", o đọc "âu", u đọc "iu", e đọc "i".
+* Chỉ có MỘT phụ âm ở giữa thì tay E mới với tới.
+* Có HAI phụ âm chắn giữa thì E không với tới: prince, since.
+= c[a]p → c[a]p[e]
+= k[i]t → k[i]t[e]
+= h[o]p → h[o]p[e]
+= c[u]b → c[u]b[e]
+@end
+
+## a_e | /eɪ/ | Âm ây (tên chữ A) | Đọc "ê" rồi lướt sang "i": "ây". Chữ e cuối im lặng. | 🎂
+- 🎂 | c[a]k[e] | /keɪk/ | bánh ngọt
+- 🐍 | sn[a]k[e] | /sneɪk/ | con rắn
+- 🍇 | gr[a]p[e] | /ɡreɪp/ | quả nho
+- 🦸 | c[a]p[e] | /keɪp/ | áo choàng
+- 🕳️ | c[a]v[e] | /keɪv/ | hang động
+- 🍽️ | pl[a]t[e] | /pleɪt/ | cái đĩa
+! cap → cape, mad → made, at → ate: thêm e câm, a đổi từ /æ/ sang tên chữ A "ây".
+> The {snake} {ate} the {cake} in the {cave}. = Con rắn ăn bánh trong hang.
+
+## i_e | /aɪ/ | Âm ai (tên chữ I) | Đọc "a" rồi lướt sang "i": "ai". Chữ e cuối im lặng. | 🪁
+- 🪁 | k[i]t[e] | /kaɪt/ | con diều
+- 🐭 | m[i]c[e] | /maɪs/ | những con chuột
+- 🧊 | [i]c[e] | /aɪs/ | nước đá
+- 🛝 | sl[i]d[e] | /slaɪd/ | cầu trượt
+- 😊 | sm[i]l[e] | /smaɪl/ | nụ cười
+- 5️⃣ | f[i]v[e] | /faɪv/ | số năm
+! kit → kite, pin → pine, rid → ride. Ngoại lệ: give, live đọc /ɪ/.
+> {Nine} {mice} {ride} down the {slide}. = Chín con chuột trượt xuống cầu trượt.
+
+## o_e | /əʊ/ | Âm âu (tên chữ O) | Đọc "ơ" rồi chu môi lướt sang "u": "âu". Chữ e cuối im lặng. | 🦴
+- 🦴 | b[o]n[e] | /bəʊn/ | khúc xương
+- 🏠 | h[o]m[e] | /həʊm/ | nhà
+- 🕳️ | h[o]l[e] | /həʊl/ | cái lỗ
+- 🌹 | r[o]s[e] | /rəʊz/ | hoa hồng
+- 👃 | n[o]s[e] | /nəʊz/ | cái mũi
+- 🙏 | h[o]p[e] | /həʊp/ | hy vọng
+! hop → hope, not → note. Ngoại lệ: come, some, love, done đọc /ʌ/.
+> The dog took the {bone} {home}. = Con chó mang khúc xương về nhà.
+
+## u_e | /juː/ | Âm iu (tên chữ U) | "i" lướt nhanh sang "u" dài: "iu". Chữ e cuối im lặng. | 🧊
+- 🧊 | c[u]b[e] | /kjuːb/ | khối lập phương
+- 🥰 | c[u]t[e] | /kjuːt/ | dễ thương
+- 🫏 | m[u]l[e] | /mjuːl/ | con la
+- 🐘 | h[u]g[e] | /hjuːdʒ/ | to lớn, khổng lồ
+- 🛠️ | [u]s[e] | /juːz/ | sử dụng
+- 🔇 | m[u]t[e] | /mjuːt/ | im lặng, tắt tiếng
+! cub → cube, cut → cute. Sau r, l thường đọc /uː/: rule /ruːl/, flute /fluːt/.
+> The {cute} {mule} is {huge}. = Con la dễ thương to lớn.
+
+## e_e | /iː/ | Âm i dài | Cười tươi, kéo dài "iii". Chữ e cuối im lặng. | 👦
+- 👦 | P[e]t[e] | /piːt/ | tên Pete
+- 👉 | th[e]s[e] | /ðiːz/ | những cái này
+- 👧 | [E]v[e] | /iːv/ | tên Eve
+- 🎬 | sc[e]n[e] | /siːn/ | cảnh phim
+- 🎨 | th[e]m[e] | /θiːm/ | chủ đề
+- 🧑 | St[e]v[e] | /stiːv/ | tên Steve
+! Mẫu e_e hiếm gặp; âm /iː/ thường viết ee hoặc ea. Ngoại lệ: there, where, were.
+> {Pete} and {Steve} like {these} cakes. = Pete và Steve thích những cái bánh này.
+
+@part 7 | Hai nguyên âm đi cùng nhau | Nguyên âm đầu "nói", nguyên âm sau im lặng | red
+
+@rule Quy tắc: Hai nguyên âm đi dạo
+"When two vowels go walking, the first one does the talking." Khi hai nguyên âm đi cùng nhau, nguyên âm ĐẦU gọi TÊN của mình, nguyên âm SAU im lặng.
+* Chữ y cũng làm nguyên âm: cuối từ ngắn đọc "ai" (my), cuối từ hai âm tiết đọc "i" (baby).
+* Chữ o, e đứng cuối từ ngắn thường gọi tên: go, me.
+* Có nhiều ngoại lệ: head, book. Cứ thử cách đọc rồi chọn từ đúng.
+= b[oa]t → "âu", a im lặng
+= r[ai]n → "ây", i im lặng
+= s[ea] → "i", a im lặng
+@end
+
+## ee | /iː/ | Âm i dài | Cười tươi, kéo dài "iii". Hai chữ e cùng đọc một âm. | 🐝
+- 🐟 | [ee]l | /iːl/ | con lươn
+- 🐑 | sh[ee]p | /ʃiːp/ | con cừu
+- 🦶 | f[ee]t | /fiːt/ | bàn chân
+- 💚 | gr[ee]n | /ɡriːn/ | màu xanh lá
+- 🐝 | b[ee] | /biː/ | con ong
+- 🌳 | tr[ee] | /triː/ | cái cây
+! ee hầu như luôn đọc /iː/. Trước r thì khác: deer, cheer đọc /ɪə/.
+> Three {sheep} {sleep} under a {green} {tree}. = Ba con cừu ngủ dưới cây xanh.
+
+## ea | /iː/ | Âm i dài | e gọi tên mình "i" kéo dài, chữ a im lặng. | 🍵
+- 🍔 | [ea]t | /iːt/ | ăn
+- 🦅 | [ea]gle | /ˈiːɡl/ | đại bàng
+- 🍦 | cr[ea]m | /kriːm/ | kem
+- 🌱 | b[ea]n | /biːn/ | hạt đậu
+- 🍵 | t[ea] | /tiː/ | trà
+- 🌊 | s[ea] | /siː/ | biển
+! ea có ba cách đọc: /iː/ (tea), /e/ (head), /eɪ/ (break, great, steak).
+> I {eat} {peas} and drink {tea}. = Tôi ăn đậu và uống trà.
+
+## e | /iː/ | Âm i dài | Chữ e đứng cuối từ ngắn gọi tên mình: "i" kéo dài. | 🙋
+- 🟰 | b[e] | /biː/ | thì, là
+- 👨 | h[e] | /hiː/ | anh ấy
+- 🙋 | m[e] | /miː/ | tôi
+- 👩 | sh[e] | /ʃiː/ | cô ấy
+- 👫 | w[e] | /wiː/ | chúng tôi
+- ⚖️ | [e]ven | /ˈiːvn/ | chẵn, thậm chí
+! Từ ngắn chỉ có một nguyên âm e ở cuối thì e đọc /iː/. Nhưng "the" thường đọc /ðə/.
+> {He} and {she} like {me}. = Anh ấy và cô ấy thích tôi.
+
+## ea | /e/ | Âm e ngắn | Như "e" tiếng Việt, gọn, dứt khoát. ea phá luật, đọc ngắn. | 🍞
+- 🍞 | br[ea]d | /bred/ | bánh mì
+- 🗣️ | h[ea]d | /hed/ | cái đầu
+- 🏋️ | h[ea]vy | /ˈhevi/ | nặng
+- ✅ | r[ea]dy | /ˈredi/ | sẵn sàng
+- 💀 | d[ea]d | /ded/ | chết
+- 💨 | br[ea]th | /breθ/ | hơi thở
+! Nếu đọc ea là /iː/ không ra từ quen, hãy thử /e/: bread. Ngoại lệ /eɪ/: break, great, steak.
+> I am {ready} to {spread} jam on {bread}. = Tôi sẵn sàng phết mứt lên bánh mì.
+
+## ai | /eɪ/ | Âm ây (tên chữ A) | a gọi tên mình "ây", chữ i im lặng. | 🐌
+- 🎯 | [ai]m | /eɪm/ | nhắm bắn
+- 🐌 | sn[ai]l | /sneɪl/ | con ốc sên
+- 🌧️ | r[ai]n | /reɪn/ | mưa
+- 🚂 | tr[ai]n | /treɪn/ | tàu hoả
+- 💅 | n[ai]l | /neɪl/ | móng tay
+- 🐕 | t[ai]l | /teɪl/ | cái đuôi
+! ai nằm ở đầu (aim) hoặc giữa từ (rain); ay nằm cuối từ (day). Ngoại lệ: said /sed/.
+> The {snail} waits in the {rain}. = Con ốc sên đợi trong mưa.
+
+## ay | /eɪ/ | Âm ây (tên chữ A) | a gọi tên mình "ây", chữ y im lặng. | ☀️
+- ☀️ | d[ay] | /deɪ/ | ngày
+- ⚽ | pl[ay] | /pleɪ/ | chơi
+- 🫖 | tr[ay] | /treɪ/ | cái khay
+- 🐘 | gr[ay] | /ɡreɪ/ | màu xám
+- 💰 | p[ay] | /peɪ/ | trả tiền
+- 🏠 | st[ay] | /steɪ/ | ở lại
+! ay thường đứng cuối từ: day, say, way, today.
+> {Today} we {play} all {day}. = Hôm nay chúng ta chơi cả ngày.
+
+## eigh | /eɪ/ | Âm ây (tên chữ A) | Đọc "ây"; gh câm, không phát âm. | 8️⃣
+- 8️⃣ | [eigh]t | /eɪt/ | số tám
+- ⚖️ | w[eigh] | /weɪ/ | cân
+- 🏋️ | w[eigh]t | /weɪt/ | cân nặng
+- 🏘️ | n[eigh]bour | /ˈneɪbə(r)/ | hàng xóm
+- 🐴 | n[eigh] | /neɪ/ | tiếng ngựa hí
+- 🛷 | sl[eigh] | /sleɪ/ | xe trượt tuyết
+! eight (số tám) đọc giống ate (đã ăn). Ngoại lệ: height đọc /haɪt/.
+> {Eight} kids ride a {sleigh}. = Tám đứa trẻ đi xe trượt tuyết.
+
+## oa | /əʊ/ | Âm âu (tên chữ O) | o gọi tên mình "âu", chữ a im lặng. | ⛵
+- 🌳 | [oa]k | /əʊk/ | cây sồi
+- 🌾 | [oa]ts | /əʊts/ | yến mạch
+- ⛵ | b[oa]t | /bəʊt/ | con thuyền
+- 🐐 | g[oa]t | /ɡəʊt/ | con dê
+- 🧥 | c[oa]t | /kəʊt/ | áo khoác
+- 🧼 | s[oa]p | /səʊp/ | xà phòng
+! oa hầu như luôn đọc /əʊ/; trước r thì đọc /ɔː/: roar, board.
+> The {goat} in a {coat} sits in a {boat}. = Con dê mặc áo khoác ngồi trên thuyền.
+
+## o | /əʊ/ | Âm âu (tên chữ O) | Chữ o cuối từ ngắn gọi tên mình: "âu". | 🚦
+- 🚦 | g[o] | /ɡəʊ/ | đi
+- 🙅 | n[o] | /nəʊ/ | không
+- 👉 | s[o] | /səʊ/ | vì vậy
+- 👋 | hell[o] | /həˈləʊ/ | xin chào
+- 🦶 | t[oe] | /təʊ/ | ngón chân
+- 🧑 | J[oe] | /dʒəʊ/ | tên Joe
+! o cuối từ thường đọc /əʊ/; oe cũng vậy. Ngoại lệ: do, to, who đọc /uː/.
+> {Hello}, {Joe}! Let us {go}. = Xin chào Joe! Chúng ta đi thôi.
+
+## ie | /aɪ/ | Âm ai (tên chữ I) | i gọi tên mình "ai", chữ e im lặng. | 🥧
+- 🥧 | p[ie] | /paɪ/ | bánh nướng
+- 👔 | t[ie] | /taɪ/ | cà vạt
+- 🤥 | l[ie] | /laɪ/ | nói dối
+- 🎲 | d[ie] | /daɪ/ | con xúc xắc
+- 🍟 | fr[ie]s | /fraɪz/ | khoai chiên
+- 😭 | cr[ie]d | /kraɪd/ | đã khóc
+! ie cuối từ ngắn đọc /aɪ/. Ngoại lệ: friend /e/, field /iː/.
+> Do not {lie} about the {pie}! = Đừng nói dối về cái bánh!
+
+## y | /aɪ/ | Âm ai (tên chữ I) | Chữ y cuối từ ngắn đọc như tên chữ I: "ai". | 🦋
+- 🪰 | fl[y] | /flaɪ/ | bay
+- 🌌 | sk[y] | /skaɪ/ | bầu trời
+- 😢 | cr[y] | /kraɪ/ | khóc
+- 🙋 | m[y] | /maɪ/ | của tôi
+- 🕵️ | sp[y] | /spaɪ/ | điệp viên
+- 💪 | tr[y] | /traɪ/ | thử
+! Từ một âm tiết kết thúc bằng y thì y đọc /aɪ/: by, cry, why.
+> {Why} do birds {fly} in the {sky}? = Vì sao chim bay trên bầu trời?
+
+## igh | /aɪ/ | Âm ai (tên chữ I) | Đọc "ai"; gh câm, không phát âm. | 🌙
+- 🌙 | n[igh]t | /naɪt/ | ban đêm
+- 💡 | l[igh]t | /laɪt/ | ánh sáng
+- ✅ | r[igh]t | /raɪt/ | đúng
+- ✨ | br[igh]t | /braɪt/ | sáng chói
+- ⛰️ | h[igh] | /haɪ/ | cao
+- 🦵 | th[igh] | /θaɪ/ | bắp đùi
+! i + gh câm = /aɪ/: giữa từ (night, light) hoặc cuối từ (high, thigh).
+> The {light} is {bright} at {night}. = Ánh đèn sáng chói vào ban đêm.
+
+## ue | /uː/ | Âm u dài | Chu môi tròn, kéo dài "uuu". Chữ e im lặng. | 💙
+- 💙 | bl[ue] | /bluː/ | màu xanh dương
+- 🔍 | cl[ue] | /kluː/ | manh mối
+- ✅ | tr[ue] | /truː/ | đúng, thật
+- 🧴 | gl[ue] | /ɡluː/ | keo dán
+- 👧 | S[ue] | /suː/ | tên Sue
+- 🧻 | tiss[ue] | /ˈtɪʃuː/ | khăn giấy
+! Sau l, r, s: ue đọc /uː/ (blue, true). Sau một số phụ âm khác đọc /juː/: value, rescue.
+> {Sue} found a {blue} {clue}. = Sue tìm thấy một manh mối màu xanh.
+
+## oo | /uː/ | Âm u dài | Chu môi tròn, kéo dài "uuu" như bò kêu "moo". | 🌕
+- 🌕 | m[oo]n | /muːn/ | mặt trăng
+- 🥄 | sp[oo]n | /spuːn/ | cái thìa
+- 🍲 | f[oo]d | /fuːd/ | thức ăn
+- 👢 | b[oo]t | /buːt/ | ủng
+- 🦓 | z[oo] | /zuː/ | sở thú
+- 🦘 | kangar[oo] | /ˌkæŋɡəˈruː/ | chuột túi
+! oo có hai cách đọc: dài /uː/ (moon) và ngắn /ʊ/ (book). Thử cả hai.
+> A {cool} {moon} over the {zoo}. = Vầng trăng mát dịu trên sở thú.
+
+## oo | /ʊ/ | Âm u ngắn | "u" ngắn, môi hơi tròn, thả lỏng. | 📖
+- 📖 | b[oo]k | /bʊk/ | quyển sách
+- 👨‍🍳 | c[oo]k | /kʊk/ | nấu ăn
+- 🦶 | f[oo]t | /fʊt/ | bàn chân
+- 👀 | l[oo]k | /lʊk/ | nhìn
+- 🪝 | h[oo]k | /hʊk/ | cái móc
+- 👍 | g[oo]d | /ɡʊd/ | tốt
+! Trước k thường đọc ngắn /ʊ/: book, look, cook. Ngoại lệ: blood, flood đọc /ʌ/.
+> {Look}! A {good} {book}. = Nhìn kìa! Một quyển sách hay.
+
+## y | /i/ | Âm i nhẹ cuối từ | "i" nhẹ, ngắn ở cuối từ hai âm tiết: happy. | 👶
+- 👶 | bab[y] | /ˈbeɪbi/ | em bé
+- 😄 | happ[y] | /ˈhæpi/ | vui vẻ
+- 🍬 | cand[y] | /ˈkændi/ | kẹo
+- 🐰 | bunn[y] | /ˈbʌni/ | con thỏ
+- 🐴 | pon[y] | /ˈpəʊni/ | ngựa con
+- 🐶 | pupp[y] | /ˈpʌpi/ | chó con
+! Một phụ âm giữa → nguyên âm đầu dài: baby. Hai phụ âm giữa → ngắn: happy.
+> The {happy} {baby} has a {bunny}. = Em bé vui vẻ có một con thỏ.
+
+## ey | /i/ | Âm i nhẹ cuối từ | "i" nhẹ cuối từ; key đọc "i" dài. Chữ y im lặng. | 🔑
+- 🔑 | k[ey] | /kiː/ | chìa khoá
+- 🐒 | monk[ey] | /ˈmʌŋki/ | con khỉ
+- 🍯 | hon[ey] | /ˈhʌni/ | mật ong
+- 💵 | mon[ey] | /ˈmʌni/ | tiền
+- 🫏 | donk[ey] | /ˈdɒŋki/ | con lừa
+- 🦃 | turk[ey] | /ˈtɜːki/ | gà tây
+! Ngoại lệ: they, grey, hey đọc /eɪ/.
+> The {monkey} has {honey} and a {key}. = Con khỉ có mật ong và chìa khoá.

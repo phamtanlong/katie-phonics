@@ -1,0 +1,66 @@
+/* Trang web: khung xem sách lật (body.viewer) và trang chủ (body.home-page). Nạp SAU style.css. */
+
+/* ── khung xem sách ── */
+html, body.viewer { height: 100%; }
+body.viewer {
+  margin: 0; height: 100dvh; display: flex; flex-direction: column; overflow: hidden;
+  background: var(--bg);
+  background-image: radial-gradient(circle at 6px 6px, rgba(255,255,255,.5) 2px, transparent 2.5px);
+  background-size: 26px 26px;
+}
+.bar, .ctrl {
+  flex: 0 0 auto; display: flex; align-items: center; gap: 10px; padding: 8px 14px;
+  background: rgba(255,255,255,.92); box-shadow: 0 1px 6px rgba(0,0,0,.12); z-index: 5;
+}
+.ctrl { justify-content: center; box-shadow: 0 -1px 6px rgba(0,0,0,.12); padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+.home { font-family: "Baloo"; font-weight: 800; font-size: 18px; color: var(--d); text-decoration: none; white-space: nowrap; }
+.vtitle { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: "Baloo"; font-size: 17px; color: #333; }
+.vtitle b { color: var(--d); }
+#jump { max-width: 42vw; font: 600 14px "Nunito", sans-serif; padding: 5px 8px; border-radius: 10px; border: 2px solid var(--c); background: #fff; color: #333; }
+#stage { flex: 1 1 auto; min-height: 0; padding: 14px; box-sizing: border-box; }
+#book { width: 100%; height: 100%; }
+#book .stf__wrapper { height: 100% !important; padding-bottom: 0 !important; }
+.leaf { background: #fff; overflow: hidden; }
+.leaf > .page {
+  position: absolute; left: 0; top: 0; margin: 0 !important; box-shadow: none !important;
+  transform-origin: 0 0; transform: scale(var(--s, 1));
+}
+.ctrl button {
+  width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
+  background: var(--c); color: #fff; font-size: 18px; box-shadow: 0 2px 4px rgba(0,0,0,.2);
+}
+.ctrl button:active { transform: translateY(1px); }
+#pg { min-width: 130px; text-align: center; font: 800 15px "Nunito", sans-serif; color: #333; }
+.ctrl .vol { min-width: 90px; font: 800 14px "Nunito", sans-serif; color: var(--d); text-decoration: none; text-align: center; }
+a.toc-row, a.chip { color: inherit; text-decoration: none; cursor: pointer; }
+a.toc-row:hover { background: var(--l); }
+a.chip:hover { background: var(--l); }
+@media (max-width: 640px) {
+  .home span, .vtitle span, .ctrl .vol { display: none; }
+  #stage { padding: 6px; }
+  #pg { min-width: 100px; font-size: 13px; }
+}
+
+/* ── trang chủ ── */
+body.home-page {
+  margin: 0; min-height: 100vh; font-family: "Nunito", sans-serif; color: #2b2b33;
+  background: #fffaf2;
+  background-image: radial-gradient(circle at 8px 8px, rgba(0,0,0,.05) 2px, transparent 2.5px);
+  background-size: 30px 30px;
+}
+.hero { text-align: center; padding: 48px 16px 20px; }
+.hemo { font-size: 44px; letter-spacing: 10px; }
+.hero h1 { font-family: "Baloo"; font-weight: 800; font-size: clamp(40px, 8vw, 68px); color: #f08a24; margin: 6px 0 4px; text-shadow: 0 3px 0 #fddcb8; }
+.lead { font-size: 18px; line-height: 1.6; max-width: 640px; margin: 0 auto; }
+.vols { max-width: 1040px; margin: 0 auto; padding: 20px 16px 10px; display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.vcard {
+  display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; text-decoration: none; color: #2b2b33;
+  background: var(--l); border: 3px solid var(--c); border-radius: 26px; padding: 22px 18px 20px;
+  box-shadow: 0 6px 0 var(--bg); transition: transform .15s;
+}
+.vcard:hover { transform: translateY(-4px) rotate(-.5deg); }
+.vemo { font-size: 58px; line-height: 1; }
+.vlabel { font-family: "Baloo"; font-weight: 800; font-size: 30px; color: var(--d); line-height: 1.1; }
+.vsub { font-weight: 800; font-size: 16px; line-height: 1.35; min-height: 2.7em; }
+.vmeta { font-size: 13px; color: #555; background: #fff; border-radius: 12px; padding: 2px 12px; }
+.foot { text-align: center; color: #666; font-size: 14px; padding: 18px 16px 40px; line-height: 1.6; }
