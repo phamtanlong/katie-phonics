@@ -17,6 +17,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🌞 | sun[sh]ine | /ˈsʌnʃaɪn/ | ánh nắng
 - 🐟 | fi[sh] | /fɪʃ/ | con cá
 - 🪥 | bru[sh] | /brʌʃ/ | bàn chải
++ 🐑 | [sh]eep | /ʃiːp/ | con cừu
++ 🦈 | [sh]ark | /ʃɑːk/ | cá mập
++ 👕 | [sh]irt | /ʃɜːt/ | áo sơ mi
++ 👟 | [sh]oe | /ʃuː/ | chiếc giày
++ 🐚 | [sh]ell | /ʃel/ | vỏ sò
++ 🚿 | [sh]ower | /ˈʃaʊə(r)/ | vòi sen
++ 🍽️ | di[sh] | /dɪʃ/ | cái đĩa
++ 🧺 | wa[sh] | /wɒʃ/ | giặt, rửa
 ! sh đứng được ở đầu (ship), giữa (mushroom) và cuối từ (fish). Đừng đọc thành "s" – phải chu môi!
 > The {fish} found a {mushroom} in the {shop}. = Con cá tìm thấy cây nấm trong cửa hàng.
 
@@ -27,6 +35,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🏹 | ar[ch]er | /ˈɑːtʃə(r)/ | cung thủ
 - 🍱 | lun[ch] | /lʌntʃ/ | bữa trưa
 - 🍑 | pea[ch] | /piːtʃ/ | quả đào
++ 🧀 | [ch]eese | /tʃiːz/ | phô mai
++ 🍒 | [ch]erry | /ˈtʃeri/ | quả anh đào
++ 🪑 | [ch]air | /tʃeə(r)/ | cái ghế
++ 🐔 | [ch]icken | /ˈtʃɪkɪn/ | con gà
++ 🧒 | [ch]ild | /tʃaɪld/ | đứa trẻ
++ 🏖️ | bea[ch] | /biːtʃ/ | bãi biển
++ 🌳 | bran[ch] | /brɑːntʃ/ | cành cây
++ 🥪 | sandwi[ch] | /ˈsænwɪtʃ/ | bánh kẹp
 ! ch của tiếng Anh bật mạnh hơn "ch" tiếng Việt, môi chu ra như sắp hắt xì.
 > The {teacher} had a {peach} for {lunch}. = Cô giáo ăn một quả đào vào bữa trưa.
 
@@ -37,6 +53,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🩹 | pa[tch] | /pætʃ/ | miếng vá
 - 🍳 | ki[tch]en | /ˈkɪtʃɪn/ | nhà bếp
 - 🍅 | ke[tch]up | /ˈketʃʌp/ | tương cà
++ 🐕 | fe[tch] | /fetʃ/ | đi lấy về
++ ⌚ | wa[tch] | /wɒtʃ/ | đồng hồ đeo tay
++ 🐣 | ha[tch] | /hætʃ/ | nở (trứng)
++ 🙆 | stre[tch] | /stretʃ/ | vươn vai
++ ✏️ | ske[tch] | /sketʃ/ | bản phác hoạ
++ 🦟 | i[tch] | /ɪtʃ/ | ngứa
++ 🐇 | hu[tch] | /hʌtʃ/ | chuồng thỏ
++ 🐈 | scra[tch] | /skrætʃ/ | gãi, cào
 ! tch đứng ngay sau nguyên âm ngắn, ở cuối từ (catch) hoặc giữa từ (kitchen). Chữ t không phát âm.
 > The {witch} can {catch} a {match}. = Bà phù thuỷ bắt được que diêm.
 
@@ -47,6 +71,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🎂 | bir[th]day | /ˈbɜːθdeɪ/ | sinh nhật
 - 🛁 | ba[th] | /bɑːθ/ | bồn tắm
 - ➗ | ma[th] | /mæθ/ | môn toán
++ 👍 | [th]umb | /θʌm/ | ngón tay cái
++ 🤔 | [th]ink | /θɪŋk/ | suy nghĩ
++ ⚡ | [th]under | /ˈθʌndə(r)/ | sấm
++ 🧵 | [th]read | /θred/ | sợi chỉ
++ 🦷 | too[th] | /tuːθ/ | cái răng
++ 👄 | mou[th] | /maʊθ/ | cái miệng
++ 🌍 | ear[th] | /ɜːθ/ | trái đất
++ 🧭 | nor[th] | /nɔːθ/ | hướng bắc
 ! Người Việt hay đọc th thành "th" hoặc "t". Nhớ: phải lè lưỡi ra giữa hai răng!
 > {Three} {thin} cakes for my {birthday}. = Ba chiếc bánh mỏng cho sinh nhật tôi.
 
@@ -57,6 +89,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🪶 | fea[th]er | /ˈfeðə(r)/ | lông vũ
 - 🧑‍🤝‍🧑 | wi[th] | /wɪð/ | cùng với
 - 🧼 | ba[th]e | /beɪð/ | tắm
++ 👨 | fa[th]er | /ˈfɑːðə(r)/ | bố
++ 🌦️ | wea[th]er | /ˈweðə(r)/ | thời tiết
++ 👥 | [th]ey | /ðeɪ/ | họ
++ 👇 | [th]ese | /ðiːz/ | những cái này
++ 👆 | [th]ose | /ðəʊz/ | những cái kia
++ 📍 | [th]ere | /ðeə(r)/ | ở đó
++ 👫 | toge[th]er | /təˈɡeðə(r)/ | cùng nhau
++ 🌬️ | brea[th]e | /briːð/ | hít thở
 ! Đặt tay lên cổ: /ð/ rung, /θ/ không rung. Các từ nhỏ hay dùng (the, this, that) đều là /ð/.
 > {This} is {the} cat {with} a hat. = Đây là con mèo đội mũ.
 
@@ -67,6 +107,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🪢 | [wh]ip | /wɪp/ | cái roi
 - ⏰ | [wh]en | /wen/ | khi nào
 - ❓ | [wh]y | /waɪ/ | tại sao
++ 🤔 | [wh]at | /wɒt/ | cái gì
++ 🗺️ | [wh]ere | /weə(r)/ | ở đâu
++ 🌾 | [wh]eat | /wiːt/ | lúa mì
++ 🤫 | [wh]isper | /ˈwɪspə(r)/ | thì thầm
++ 🐱 | [wh]isker | /ˈwɪskə(r)/ | râu mèo
++ 😗 | [wh]istle | /ˈwɪsl/ | huýt sáo
++ 🤷 | [wh]ich | /wɪtʃ/ | cái nào
++ 🥣 | [wh]isk | /wɪsk/ | cái phới
 ! Nhiều từ để hỏi bắt đầu bằng wh: what, when, why, where. Ngoại lệ: who, whole đọc /h/.
 > {Why} is the {whale} {white}? = Tại sao cá voi lại màu trắng?
 
@@ -77,6 +125,15 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🤒 | si[ck] | /sɪk/ | bị ốm
 - 🚀 | ro[ck]et | /ˈrɒkɪt/ | tên lửa
 - 🧥 | ja[ck]et | /ˈdʒækɪt/ | áo khoác
++ 🧦 | so[ck] | /sɒk/ | chiếc tất
++ 🔒 | lo[ck] | /lɒk/ | ổ khoá
++ 🪨 | ro[ck] | /rɒk/ | hòn đá
++ 🍀 | lu[ck] | /lʌk/ | may mắn
++ 👅 | li[ck] | /lɪk/ | liếm
++ ⚽ | ki[ck] | /kɪk/ | đá (bóng)
++ 🎟️ | ti[ck]et | /ˈtɪkɪt/ | tấm vé
++ 🪣 | bu[ck]et | /ˈbʌkɪt/ | cái xô
++ 🦗 | cri[ck]et | /ˈkrɪkɪt/ | con dế
 ! ck đứng ngay sau nguyên âm ngắn: ở cuối từ (duck) hoặc giữa từ (rocket). Không có từ nào bắt đầu bằng ck.
 > The {duck} is {sick} in the {truck}. = Con vịt bị ốm trong xe tải.
 
@@ -87,6 +144,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🎵 | so[ng] | /sɒŋ/ | bài hát
 - 🛝 | swi[ng] | /swɪŋ/ | cái xích đu
 - 👩‍🎤 | si[ng]er | /ˈsɪŋə(r)/ | ca sĩ
++ 🦅 | wi[ng] | /wɪŋ/ | đôi cánh
++ 📏 | lo[ng] | /lɒŋ/ | dài
++ 🌱 | spri[ng] | /sprɪŋ/ | mùa xuân
++ 🧵 | stri[ng] | /strɪŋ/ | sợi dây
++ 💪 | stro[ng] | /strɒŋ/ | khoẻ mạnh
++ ❌ | wro[ng] | /rɒŋ/ | sai
++ 🐝 | sti[ng] | /stɪŋ/ | đốt, chích
++ 🪝 | ha[ng] | /hæŋ/ | treo
 ! ng cuối hoặc giữa từ đều KHÔNG bật thêm "g": sing ≠ "sing-gơ", singer = /ˈsɪŋə/.
 > The {king} can {sing} a {long} {song}. = Nhà vua hát được một bài hát dài.
 
@@ -97,6 +162,14 @@ Bảng chữ cái không có chữ nào cho âm "suỵt" /ʃ/. Vì vậy ngườ
 - 🦨 | sku[nk] | /skʌŋk/ | chồn hôi
 - 🐒 | mo[nk]ey | /ˈmʌŋki/ | con khỉ
 - 🫏 | do[nk]ey | /ˈdɒŋki/ | con lừa
++ 🏦 | ba[nk] | /bæŋk/ | ngân hàng
++ 😉 | wi[nk] | /wɪŋk/ | nháy mắt
++ 🛏️ | bu[nk] | /bʌŋk/ | giường tầng
++ 🐿️ | chipmu[nk] | /ˈtʃɪpmʌŋk/ | sóc chuột
++ 🙏 | tha[nk] | /θæŋk/ | cảm ơn
++ 🐠 | ta[nk] | /tæŋk/ | bể cá
++ 🐘 | tru[nk] | /trʌŋk/ | vòi voi
++ ⛸️ | ri[nk] | /rɪŋk/ | sân trượt băng
 ! Trong nk, chữ n đọc như "ng" chứ không phải "n": think = th-i-ngk.
 > The {skunk} {drinks} {pink} {ink}. = Con chồn hôi uống mực hồng.
 
@@ -120,6 +193,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🪜 | [st]airs | /steəz/ | cầu thang
 - 🧍 | [st]and | /stænd/ | đứng
 - 👣 | [st]ep | /step/ | bước
++ ⭐ | [st]ar | /stɑː(r)/ | ngôi sao
++ 🪨 | [st]one | /stəʊn/ | hòn đá
++ 📚 | [st]ory | /ˈstɔːri/ | câu chuyện
++ 🏬 | [st]ore | /stɔː(r)/ | cửa hàng
++ ⛈️ | [st]orm | /stɔːm/ | cơn bão
++ 🍳 | [st]ove | /stəʊv/ | bếp lò
++ 🐦 | [st]ork | /stɔːk/ | con cò
++ 🧑‍🎓 | [st]udent | /ˈstjuːdnt/ | học sinh
 ! st có thể ở đầu từ (stop) và cả cuối từ (nest). Giữ "s" thật gọn rồi bật "t".
 > {Stan} {stops} on the {step}. = Stan dừng lại trên bậc thang.
 
@@ -130,6 +211,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🕷️ | [sp]ider | /ˈspaɪdə(r)/ | con nhện
 - 🥄 | [sp]oon | /spuːn/ | cái thìa
 - 🚀 | [sp]ace | /speɪs/ | vũ trụ
++ 🧽 | [sp]onge | /spʌndʒ/ | bọt biển
++ 🌶️ | [sp]icy | /ˈspaɪsi/ | cay
++ ✨ | [sp]arkle | /ˈspɑːkl/ | lấp lánh
++ 🗣️ | [sp]eak | /spiːk/ | nói
++ 💨 | [sp]eed | /spiːd/ | tốc độ
++ 🍝 | [sp]aghetti | /spəˈɡeti/ | mì Ý
++ 🥬 | [sp]inach | /ˈspɪnɪtʃ/ | rau chân vịt
++ 🏅 | [sp]ort | /spɔːt/ | thể thao
 ! Sau s, âm p bật nhẹ hơn bình thường – nghe gần giống "b". Đừng sửa thành "sờ-pin".
 > The {spider} can {spin} on the {spot}. = Con nhện quay tròn tại chỗ.
 
@@ -140,6 +229,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🤚 | [sl]ap | /slæp/ | tát
 - 🚪 | [sl]am | /slæm/ | đóng sầm
 - 🍌 | [sl]ip | /slɪp/ | trượt chân
++ 🛷 | [sl]ed | /sled/ | xe trượt tuyết
++ 🩴 | [sl]ipper | /ˈslɪpə(r)/ | dép lê
++ 🐢 | [sl]ow | /sləʊ/ | chậm
++ 🍰 | [sl]ice | /slaɪs/ | lát, miếng
++ 👕 | [sl]eeve | /sliːv/ | tay áo
++ 🦥 | [sl]oth | /sləʊθ/ | con lười
++ 😪 | [sl]eepy | /ˈsliːpi/ | buồn ngủ
++ ⛰️ | [sl]ope | /sləʊp/ | con dốc
 ! sl đọc liền: slip = "slíp", không phải "sờ-líp".
 > The {slug} {slips} on the {slide}. = Con sên trượt chân trên cầu trượt.
 
@@ -150,6 +247,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 👌 | [sn]ap | /snæp/ | búng tay
 - ✂️ | [sn]ip | /snɪp/ | cắt tỉa
 - 🛌 | [sn]ug | /snʌɡ/ | ấm áp
++ 🤧 | [sn]eeze | /sniːz/ | hắt hơi
++ 😴 | [sn]ore | /snɔː(r)/ | ngáy
++ 👃 | [sn]iff | /snɪf/ | hít ngửi
++ ⛄ | [sn]owman | /ˈsnəʊmæn/ | người tuyết
++ 🍪 | [sn]ack | /snæk/ | đồ ăn vặt
++ 👟 | [sn]eaker | /ˈsniːkə(r)/ | giày thể thao
++ 🐽 | [sn]out | /snaʊt/ | cái mõm
++ 🌨️ | [sn]owflake | /ˈsnəʊfleɪk/ | bông tuyết
 ! Nhiều từ sn liên quan tới mũi: sniff (hít), snore (ngáy), sneeze (hắt hơi).
 > The {snake} is {snug} in the {snow}. = Con rắn nằm ấm áp trong tuyết.
 
@@ -160,6 +265,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🖐️ | [sk]in | /skɪn/ | làn da
 - 🩹 | [sc]ab | /skæb/ | vảy vết thương
 - 🛴 | [sc]ooter | /ˈskuːtə(r)/ | xe trượt
++ ⛸️ | [sk]ate | /skeɪt/ | trượt băng
++ 👗 | [sk]irt | /skɜːt/ | chân váy
++ 🧣 | [sc]arf | /skɑːf/ | khăn quàng
++ ⚖️ | [sc]ale | /skeɪl/ | cái cân
++ 🦨 | [sk]unk | /skʌŋk/ | chồn hôi
++ 🥅 | [sc]ore | /skɔː(r)/ | ghi bàn
++ 🍨 | [sc]oop | /skuːp/ | muỗng xúc kem
++ 🏕️ | [sc]out | /skaʊt/ | hướng đạo sinh
 ! Trước e, i, y thường viết sk (skin, sky); trước a, o, u thường viết sc (scab, scarf).
 > I {skip} on my {skin} and get a {scab}. = Tôi nhảy chân sáo và bị trầy da.
 
@@ -170,6 +283,15 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🧹 | [sw]eep | /swiːp/ | quét
 - 👯 | [tw]in | /twɪn/ | sinh đôi
 - 🌿 | [tw]ig | /twɪɡ/ | cành con
++ 🧥 | [sw]eater | /ˈswetə(r)/ | áo len
++ 🍥 | [sw]irl | /swɜːl/ | xoáy tròn
++ 🔄 | [sw]ap | /swɒp/ | đổi chỗ
++ 💦 | [sw]eat | /swet/ | mồ hôi
++ 🌟 | [tw]inkle | /ˈtwɪŋkl/ | lấp lánh
++ 🕛 | [tw]elve | /twelv/ | số mười hai
++ 🔢 | [tw]enty | /ˈtwenti/ | số hai mươi
++ 🐦 | [tw]eet | /twiːt/ | chim hót
++ 🌀 | [tw]ist | /twɪst/ | vặn, xoắn
 ! Cẩn thận: trong two chữ w câm, đọc /tuː/. Các từ tw khác đều đọc w: twin, twelve, twig.
 > The {twins} {swim} with the {swan}. = Cặp sinh đôi bơi cùng thiên nga.
 
@@ -180,6 +302,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🌉 | [br]idge | /brɪdʒ/ | cây cầu
 - 👦 | [br]other | /ˈbrʌðə(r)/ | anh em trai
 - 🟤 | [br]own | /braʊn/ | màu nâu
++ 🥦 | [br]occoli | /ˈbrɒkəli/ | súp lơ xanh
++ 🧠 | [br]ain | /breɪn/ | bộ não
++ 🌬️ | [br]eeze | /briːz/ | gió nhẹ
++ 🥞 | [br]eakfast | /ˈbrekfəst/ | bữa sáng
++ 👰 | [br]ide | /braɪd/ | cô dâu
++ 🌿 | [br]anch | /brɑːntʃ/ | cành cây
++ 🦸 | [br]ave | /breɪv/ | dũng cảm
++ 🧹 | [br]oom | /bruːm/ | cái chổi
 ! r của tiếng Anh không rung đầu lưỡi như "r" miền Nam: cong lưỡi lên, không chạm vòm.
 > My {brother} has {brown} {bread}. = Anh tôi có bánh mì nâu.
 
@@ -190,6 +320,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🐊 | [cr]oc | /krɒk/ | cá sấu
 - 🖍️ | [cr]ayon | /ˈkreɪən/ | bút sáp
 - 🍦 | [cr]eam | /kriːm/ | kem
++ 🦗 | [cr]icket | /ˈkrɪkɪt/ | con dế
++ 🐦 | [cr]ow | /krəʊ/ | con quạ
++ 🏗️ | [cr]ane | /kreɪn/ | cần cẩu
++ 🍘 | [cr]acker | /ˈkrækə(r)/ | bánh quy giòn
++ 👶 | [cr]awl | /krɔːl/ | bò, trườn
++ ✖️ | [cr]oss | /krɒs/ | dấu chéo
++ 🍞 | [cr]umb | /krʌm/ | vụn bánh
++ 💎 | [cr]ystal | /ˈkrɪstl/ | pha lê
 ! cr đọc liền: crab = "kræb", không phải "cờ-ráp".
 > The {crab} has a {crown}. = Con cua đội vương miện.
 
@@ -200,6 +338,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 👗 | [dr]ess | /dres/ | váy
 - 🥤 | [dr]ink | /drɪŋk/ | uống
 - 🎨 | [dr]aw | /drɔː/ | vẽ
++ 💭 | [dr]eam | /driːm/ | giấc mơ
++ 🚕 | [dr]iver | /ˈdraɪvə(r)/ | tài xế
++ 🗄️ | [dr]awer | /drɔː(r)/ | ngăn kéo
++ 🚗 | [dr]ive | /draɪv/ | lái xe
++ 🌵 | [dr]y | /draɪ/ | khô
++ ⬇️ | [dr]op | /drɒp/ | đánh rơi
++ 🤤 | [dr]ool | /druːl/ | chảy dãi
++ 🔩 | [dr]ill | /drɪl/ | máy khoan
 ! Khi nói nhanh, dr nghe gần như "chr" có rung cổ – điều đó là bình thường.
 > The {dragon} can {drum} and {drink}. = Con rồng biết đánh trống và uống nước.
 
@@ -210,6 +356,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🍟 | [fr]ies | /fraɪz/ | khoai chiên
 - 🧊 | [fr]idge | /frɪdʒ/ | tủ lạnh
 - 🖼️ | [fr]ame | /freɪm/ | khung tranh
++ 🍳 | [fr]y | /fraɪ/ | chiên, rán
++ 🥶 | [fr]eeze | /friːz/ | đông lạnh
++ 😟 | [fr]own | /fraʊn/ | cau mày
++ 🥗 | [fr]esh | /freʃ/ | tươi
++ ⬆️ | [fr]ont | /frʌnt/ | phía trước
++ 📅 | [Fr]iday | /ˈfraɪdeɪ/ | thứ Sáu
++ 🥏 | [fr]isbee | /ˈfrɪzbi/ | đĩa ném
++ ❄️ | [fr]ost | /frɒst/ | sương giá
 ! f không phải "ph" tiếng Việt: răng trên phải chạm môi dưới. frog ≠ "phờ-rốc".
 > {Fred} the {frog} has a {friend}. = Ếch Fred có một người bạn.
 
@@ -220,6 +374,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 😁 | [gr]in | /ɡrɪn/ | cười toe
 - ✊ | [gr]ab | /ɡræb/ | chộp lấy
 - 👵 | [gr]an | /ɡræn/ | bà
++ 🌿 | [gr]ass | /ɡrɑːs/ | bãi cỏ
++ 👴 | [gr]andpa | /ˈɡrænpɑː/ | ông
++ 🍖 | [gr]ill | /ɡrɪl/ | nướng
++ 😠 | [gr]umpy | /ˈɡrʌmpi/ | cáu kỉnh
++ 🌱 | [gr]ow | /ɡrəʊ/ | lớn lên
++ 🐻 | [gr]owl | /ɡraʊl/ | gầm gừ
++ 🐘 | [gr]ey | /ɡreɪ/ | màu xám
++ 🟫 | [gr]ound | /ɡraʊnd/ | mặt đất
 ! gr đọc liền: grin = "grin", không phải "gờ-rin".
 > {Gran} {grabs} the {green} {grapes}. = Bà chộp lấy chùm nho xanh.
 
@@ -230,6 +392,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🏆 | [pr]ize | /praɪz/ | giải thưởng
 - 🙏 | [pr]ay | /preɪ/ | cầu nguyện
 - 👉 | [pr]od | /prɒd/ | chọc, thúc
++ 🦐 | [pr]awn | /prɔːn/ | con tôm
++ 🤴 | [pr]ince | /prɪns/ | hoàng tử
++ 🥨 | [pr]etzel | /ˈpretsl/ | bánh quy xoắn
++ 💐 | [pr]etty | /ˈprɪti/ | xinh đẹp
++ 😊 | [pr]oud | /praʊd/ | tự hào
++ 🏷️ | [pr]ice | /praɪs/ | giá tiền
++ 🔘 | [pr]ess | /pres/ | ấn, bấm
++ 🎹 | [pr]actise | /ˈpræktɪs/ | luyện tập
 ! p trong pr vẫn bật hơi mạnh: đặt tờ giấy trước miệng khi đọc "prize" sẽ thấy giấy lay.
 > The {princess} got a {prize}. = Công chúa nhận được một giải thưởng.
 
@@ -240,6 +410,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🪤 | [tr]ap | /træp/ | cái bẫy
 - 🧳 | [tr]ip | /trɪp/ | chuyến đi
 - ✂️ | [tr]im | /trɪm/ | tỉa
++ 🎺 | [tr]umpet | /ˈtrʌmpɪt/ | kèn trôm-pét
++ 🚜 | [tr]actor | /ˈtræktə(r)/ | máy kéo
++ 🏆 | [tr]ophy | /ˈtrəʊfi/ | chiếc cúp
++ 🍬 | [tr]eat | /triːt/ | món quà vặt
++ 🛤️ | [tr]ack | /træk/ | đường ray
++ 💰 | [tr]easure | /ˈtreʒə(r)/ | kho báu
++ 🔺 | [tr]iangle | /ˈtraɪæŋɡl/ | hình tam giác
++ 👖 | [tr]ousers | /ˈtraʊzəz/ | quần dài
 ! Không đọc tr như "tr" tiếng Việt; bật "t" rồi cong lưỡi "r": tree = /triː/.
 > The {train} goes on a {trip}. = Tàu hoả đi một chuyến đi.
 
@@ -250,6 +428,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🫧 | [bl]ow | /bləʊ/ | thổi
 - 🛏️ | [bl]anket | /ˈblæŋkɪt/ | cái chăn
 - 💧 | [bl]ob | /blɒb/ | giọt, vết
++ 🫐 | [bl]ueberry | /ˈbluːbəri/ | quả việt quất
++ 🌸 | [bl]ossom | /ˈblɒsəm/ | hoa nở
++ 😊 | [bl]ush | /blʌʃ/ | đỏ mặt
++ 😉 | [bl]ink | /blɪŋk/ | chớp mắt
++ 🥤 | [bl]ender | /ˈblendə(r)/ | máy xay
++ 🌨️ | [bl]izzard | /ˈblɪzəd/ | bão tuyết
++ 👱 | [bl]onde | /blɒnd/ | tóc vàng
++ 🐦 | [bl]ackbird | /ˈblækbɜːd/ | chim sáo đen
 ! bl đọc liền một hơi: black = "blæk", không phải "bờ-lắc".
 > The {black} cat is on the {blue} {blanket}. = Con mèo đen nằm trên tấm chăn xanh.
 
@@ -260,6 +446,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - ☁️ | [cl]oud | /klaʊd/ | đám mây
 - 🦪 | [cl]am | /klæm/ | con nghêu
 - 🏏 | [cl]ub | /klʌb/ | câu lạc bộ
++ 🦞 | [cl]aw | /klɔː/ | móng vuốt
++ 🍀 | [cl]over | /ˈkləʊvə(r)/ | cỏ ba lá
++ 🧗 | [cl]imb | /klaɪm/ | leo trèo
++ 🧼 | [cl]ean | /kliːn/ | sạch sẽ
++ 🏫 | [cl]ass | /klɑːs/ | lớp học
++ 👚 | [cl]othes | /kləʊðz/ | quần áo
++ 📎 | [cl]ip | /klɪp/ | cái kẹp
++ 🔐 | [cl]ose | /kləʊz/ | đóng lại
 ! cl đọc liền: clap = "klæp". Hãy vỗ tay mỗi khi đọc đúng!
 > The {clown} {claps} in the {club}. = Chú hề vỗ tay trong câu lạc bộ.
 
@@ -270,6 +464,14 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🩴 | [fl]ip | /flɪp/ | lật
 - 🦩 | [fl]amingo | /fləˈmɪŋɡəʊ/ | hồng hạc
 - 🫓 | [fl]at | /flæt/ | phẳng, dẹt
++ 📸 | [fl]ash | /flæʃ/ | đèn nháy
++ 🌾 | [fl]our | /ˈflaʊə(r)/ | bột mì
++ 🎶 | [fl]ute | /fluːt/ | cây sáo
++ 🤿 | [fl]ipper | /ˈflɪpə(r)/ | chân vịt bơi
++ 🏠 | [fl]oor | /flɔː(r)/ | sàn nhà
++ 🔥 | [fl]ame | /fleɪm/ | ngọn lửa
++ 🐑 | [fl]ock | /flɒk/ | đàn (cừu, chim)
++ 🛶 | [fl]oat | /fləʊt/ | nổi
 ! fl đọc liền: flag = "flæg", không phải "phờ-lác".
 > A {fly} sat on the {flat} {flag}. = Một con ruồi đậu trên lá cờ phẳng.
 
@@ -280,6 +482,13 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - ✨ | [gl]itter | /ˈɡlɪtə(r)/ | kim tuyến
 - 🧴 | [gl]ue | /ɡluː/ | keo dán
 - 😊 | [gl]ad | /ɡlæd/ | vui mừng
++ 🥛 | [gl]ass | /ɡlɑːs/ | cái cốc
++ 👓 | [gl]asses | /ˈɡlɑːsɪz/ | kính mắt
++ 🌟 | [gl]ow | /ɡləʊ/ | phát sáng
++ 🛩️ | [gl]ider | /ˈɡlaɪdə(r)/ | tàu lượn
++ 🏔️ | [gl]acier | /ˈɡlæsiə(r)/ | sông băng
++ ⛸️ | [gl]ide | /ɡlaɪd/ | lướt đi
++ 👀 | [gl]ance | /ɡlɑːns/ | liếc nhìn
 ! gl đọc liền: glad = "glæd", cổ rung ở cả hai âm.
 > I am {glad} to have a {glove}. = Tôi vui vì có một chiếc găng tay.
 
@@ -290,5 +499,13 @@ Lỗi hay gặp của người Việt: chèn "ờ" vào giữa hai phụ âm. H�
 - 🟣 | [pl]um | /plʌm/ | quả mận
 - ➕ | [pl]us | /plʌs/ | cộng
 - 🎮 | [pl]ay | /pleɪ/ | chơi
++ 🪐 | [pl]anet | /ˈplænɪt/ | hành tinh
++ 🪴 | [pl]ant | /plɑːnt/ | cây trồng
++ 🏞️ | [pl]ayground | /ˈpleɪɡraʊnd/ | sân chơi
++ 🙏 | [pl]ease | /pliːz/ | làm ơn
++ 🩹 | [pl]aster | /ˈplɑːstə(r)/ | băng dán
++ 📋 | [pl]an | /plæn/ | kế hoạch
++ 👧 | [pl]ait | /plæt/ | bím tóc
++ 🤾 | [pl]ayer | /ˈpleɪə(r)/ | người chơi
 ! pl đọc liền: plum = "plăm", không phải "pờ-lăm".
 > A {plum} fell on my {plate} - {plop}! = Quả mận rơi xuống đĩa của tôi – bõm!

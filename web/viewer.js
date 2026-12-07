@@ -1,110 +1,121 @@
-// Sách lật trang: mỗi .leaf là một trang A5 (148×210 mm), thư viện page-flip lo hiệu ứng lật.
-// Trang được dàn ở kích thước gốc rồi thu/phóng bằng transform theo cỡ trang thật (--s).
+// Sách trên web: mỗi .leaf là một trang A5 (148 mm rộng); trang bài học dài hơn A5 nên cả trang cuộn dọc.
+// Hiện 1 trang (điện thoại) hoặc 2 trang cạnh nhau (màn hình rộng); mọi nút điều hướng nằm ở thanh trên cùng.
 (() => {
   const PW = (148 / 25.4) * 96;
-  const PH = (210 / 25.4) * 96;
-  const RATIO = PW / PH;
+  const RATIO = 148 / 210;
+  const MIN_PW = 360; // trang không nhỏ hơn mức này chỉ vì màn hình thấp (xoay ngang): cuộn thay vì thu nhỏ
+  const bar = document.querySelector('.bar');
   const stage = document.getElementById('stage');
   const book = document.getElementById('book');
-  const leaves = book.querySelectorAll('.leaf');
+  const leaves = [...book.querySelectorAll('.leaf')];
   const n = leaves.length;
   const pg = document.getElementById('pg');
   const jump = document.getElementById('jump');
+  const prevBtn = document.getElementById('prev');
+  const nextBtn = document.getElementById('next');
+  const { prev: prevVol, next: nextVol } = document.body.dataset;
 
-  // ── kích thước: tự tính để sách vừa khít vùng hiển thị (không bị thanh điều khiển che) ──
+  // ── kích thước: trang khổ A5 vừa khít chiều cao màn hình; 2 trang khi mỗi trang không nhỏ đi quá nhiều ──
+  let land = false;
   const fit = () => {
     const cs = getComputedStyle(stage);
     const aw = stage.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const ah = stage.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
-    const one = Math.min(aw, ah * RATIO);
-    const two = Math.min(aw / 2, ah * RATIO);
-    const land = two >= one * 0.8; // 2 trang khi mỗi trang không nhỏ đi quá nhiều
-    const pw = Math.floor(land ? two : one);
-    return { land, pw, ph: Math.floor(pw / RATIO) };
-  };
-  const applySize = (f) => {
-    book.style.width = `${f.land ? 2 * f.pw : f.pw}px`;
-    book.style.height = `${f.ph}px`;
-  };
-  const mode = fit();
-  applySize(mode);
-  // đăng ký TRƯỚC page-flip để kích thước sách cập nhật trước khi thư viện tính lại
-  window.addEventListener('resize', () => {
-    const f = fit();
-    if (f.land !== mode.land) location.reload(); // đổi 1 trang ↔ 2 trang (xoay máy): dựng lại, giữ #trang-N
-    else applySize(f);
-  });
-
-  const fromHash = () => {
-    const m = location.hash.match(/trang-(\d+)/);
-    return m ? Math.min(n, Math.max(1, +m[1])) - 1 : null;
+    const ah = window.innerHeight - bar.offsetHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const h = Math.max(ah * RATIO, MIN_PW);
+    const one = Math.min(aw, h);
+    const two = Math.min(aw / 2, h);
+    land = two >= one * 0.8;
+    book.style.setProperty('--s', Math.floor(land ? two : one) / PW);
   };
 
-  const pf = new St.PageFlip(book, {
-    width: PW,
-    height: PH,
-    size: 'stretch',
-    // page-flip chọn chế độ 1 trang khi khung < 2 × minWidth
-    minWidth: mode.land ? 1 : 100000,
-    maxWidth: 100000,
-    minHeight: 1,
-    maxHeight: 100000,
-    autoSize: false,
-    showCover: true,
-    usePortrait: true,
-    mobileScrollSupport: false,
-    maxShadowOpacity: 0.35,
-    flippingTime: 650,
-    startPage: fromHash() ?? 0,
-  });
+  // ── trang đang mở ──
+  let cur = -1;
+  // bìa đứng riêng, sau đó là các cặp (1,2), (3,4)… như sách mở
+  const first = (i) => (land && i > 0 ? i - ((i + 1) % 2) : i);
+  const shown = (i) => (land && i > 0 && i + 1 < n ? [i, i + 1] : [i]);
 
-  const scale = () => {
-    const r = pf.getBoundsRect();
-    if (r && r.pageWidth) book.style.setProperty('--s', r.pageWidth / PW);
-  };
-
-  const show = (i) => {
-    const land = pf.getOrientation() === 'landscape';
-    if (land && i > 0 && i < n - 1) {
-      const left = i % 2 ? i : i - 1; // bìa đứng riêng, sau đó là các cặp (1,2), (3,4)…
-      pg.textContent = `Trang ${left + 1}–${Math.min(left + 2, n)} / ${n}`;
-    } else {
-      pg.textContent = `Trang ${i + 1} / ${n}`;
+  const show = (i, dir = 0) => {
+    i = first(Math.min(n - 1, Math.max(0, i)));
+    const vis = shown(i);
+    leaves.forEach((lf, k) => {
+      lf.hidden = !vis.includes(k);
+      lf.classList.toggle('spread', vis.length === 2);
+    });
+    book.classList.remove('turn-next', 'turn-prev');
+    if (dir) {
+      void book.offsetWidth; // chạy lại hiệu ứng
+      book.classList.add(dir > 0 ? 'turn-next' : 'turn-prev');
     }
+    const last = vis[vis.length - 1];
+    pg.textContent = vis.length === 2 ? `Trang ${i + 1}–${last + 1} / ${n}` : `Trang ${i + 1} / ${n}`;
+    prevBtn.disabled = i === 0 && !prevVol;
+    nextBtn.disabled = last === n - 1 && !nextVol;
     history.replaceState(null, '', `#trang-${i + 1}`);
     let sel = 0; // mục cuối cùng không vượt quá trang đang mở
-    const last = i + 1 + (land && i % 2 ? 1 : 0);
-    for (let k = 0; k < jump.options.length; k++) if (+jump.options[k].value <= last) sel = k;
+    for (let k = 0; k < jump.options.length; k++) if (+jump.options[k].value <= last + 1) sel = k;
     jump.selectedIndex = sel;
+    if (i !== cur && cur !== -1) window.scrollTo(0, 0);
+    cur = i;
   };
 
-  pf.on('init', (e) => {
-    scale();
-    show(e.data.page);
+  const step = (d) => {
+    if (d > 0) {
+      const last = shown(cur).at(-1);
+      if (last < n - 1) show(last + 1, 1);
+      else if (nextVol) location.href = nextVol;
+    } else if (cur > 0) show(first(cur - 1), -1);
+    else if (prevVol) location.href = prevVol;
+  };
+
+  const fromHash = () => {
+    if (location.hash === '#cuoi') return n - 1;
+    const m = location.hash.match(/trang-(\d+)/);
+    return m ? +m[1] - 1 : null;
+  };
+
+  fit();
+  show(fromHash() ?? 0);
+  window.addEventListener('resize', () => {
+    const was = land;
+    fit();
+    if (land !== was) show(cur); // đổi 1 trang ↔ 2 trang (xoay máy)
   });
-  pf.on('flip', (e) => show(e.data));
-  pf.loadFromHTML(leaves);
-  window.addEventListener('resize', () => requestAnimationFrame(scale));
 
   // ── điều hướng ──
-  for (const id of ['prev', 'mprev']) document.getElementById(id)?.addEventListener('click', () => pf.flipPrev());
-  for (const id of ['next', 'mnext']) document.getElementById(id)?.addEventListener('click', () => pf.flipNext());
-  jump.addEventListener('change', () => pf.flip(+jump.value - 1));
+  prevBtn.addEventListener('click', () => step(-1));
+  nextBtn.addEventListener('click', () => step(1));
+  jump.addEventListener('change', () => {
+    const i = +jump.value - 1;
+    show(i, Math.sign(i - cur));
+  });
   // mục lục và chip bài học là liên kết #trang-N
   window.addEventListener('hashchange', () => {
     const i = fromHash();
-    if (i !== null && i !== pf.getCurrentPageIndex()) pf.flip(i);
+    if (i !== null) show(i, Math.sign(i - cur));
   });
   document.addEventListener('keydown', (e) => {
-    if (e.target.closest('select')) return;
+    if (e.target.closest('select') || e.altKey || e.ctrlKey || e.metaKey) return;
     if (e.target.closest('.say') && (e.key === 'Enter' || e.key === ' ')) {
       e.preventDefault();
       say(e.target.closest('.say'));
-    } else if (e.key === 'ArrowRight' || e.key === 'PageDown') pf.flipNext();
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') pf.flipPrev();
-    else if (e.key === 'Home') pf.flip(0);
-    else if (e.key === 'End') pf.flip(n - 1);
+    } else if (e.key === 'ArrowRight') step(1);
+    else if (e.key === 'ArrowLeft') step(-1);
   });
+  // vuốt ngang để sang trang; vuốt dọc để cuộn như bình thường
+  let touch = null;
+  stage.addEventListener('touchstart', (e) => {
+    touch = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() } : null;
+  }, { passive: true });
+  stage.addEventListener('touchend', (e) => {
+    if (!touch || e.touches.length) return;
+    const dx = e.changedTouches[0].clientX - touch.x;
+    const dy = e.changedTouches[0].clientY - touch.y;
+    const quick = Date.now() - touch.t < 800;
+    touch = null;
+    if (quick && Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy) && (window.visualViewport?.scale ?? 1) <= 1.01) {
+      step(dx < 0 ? 1 : -1);
+    }
+  }, { passive: true });
 
   // ── phát âm (giọng Jenny): bấm vào ô từ / câu "Đọc thử" có data-say ──
   // Dùng Web Audio thay cho <audio>: Safari không phát được <audio> lấy từ bộ nhớ offline (service worker).
@@ -156,8 +167,7 @@
       if (playing === el) stop();
     });
   };
-  // trang có thể là bản sao do page-flip tạo ra, nên bắt sự kiện ở document
-  document.addEventListener('click', (e) => {
+  book.addEventListener('click', (e) => {
     const el = e.target.closest('.say');
     if (el) {
       e.preventDefault();

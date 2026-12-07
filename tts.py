@@ -27,7 +27,7 @@ def items(lessons) -> dict[str, str]:
     """slug → câu chữ cần đọc (mọi từ và câu đọc thử)."""
     out: dict[str, str] = {}
     for l in lessons:
-        for t in [*(spoken(w.word) for w in l.words), *([spoken(l.sentence)] if l.sentence else [])]:
+        for t in [*(spoken(w.word) for w in l.words + l.more), *([spoken(l.sentence)] if l.sentence else [])]:
             out[slug(t)] = t
     return out
 

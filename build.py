@@ -5,7 +5,7 @@ Bốn phiên bản dùng chung dữ liệu:
   mau   bản màu, 2 quyển → out/*.pdf                      (style.css)
   in    bản in tiết kiệm mực, 2 quyển → out/*.pdf         (+ style_lon.css + style_in.css)
   2mat  bản in 2 mặt, 6 tập ≤ 26 tờ, lề đối xứng → out/   (+ style_lon.css + style_in.css + style_2mat.css)
-  web   sách lật trang, 6 tập → docs/ (GitHub Pages)      (+ style_lon.css, web/viewer.*)
+  web   sách trên web, 6 tập, 12–16 từ mỗi bài → docs/ (GitHub Pages)  (+ style_lon.css + style_web.css, web/viewer.*)
 
 Cách dùng:  python3 build.py            # dựng mọi phiên bản
             python3 build.py 2mat web   # chỉ một/vài phiên bản: mau | in | 2mat | web
@@ -32,6 +32,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 DATA_FILES = ["q1_p1.txt", "q1_p2.txt", "q1_p34.txt", "q1_p5.txt", "q2_p67.txt", "q2_p89.txt", "q2_p10_13.txt"]
 COLORS = {"green", "orange", "pink", "purple", "blue", "teal", "red"}
+WEB_WORDS = (12, 16)  # số từ mỗi bài trên bản web (6 từ in + từ thêm)
 
 # Mỗi sách (quyển/tập) = một dãy phần liên tiếp, đánh số theo @part trong dữ liệu.
 QUYEN = [
@@ -62,8 +63,8 @@ EDITIONS = {
     # như bản "in" nhưng in 2 mặt: lề gáy đối xứng (trang chẵn lề phải rộng), số trang chẵn, mỗi tập ≤ 26 tờ
     "2mat": {"css": ["style.css", "style_lon.css", "style_in.css", "style_2mat.css"], "body": "ed-lon ed-in ed-2mat",
              "suffix": "_In_2_Mat", "toc_rows": 22, "volumes": TAP, "duplex": True, "max_pages": 52},
-    # sách lật trang trên web (GitHub Pages, thư mục docs/): màu + chữ lớn, 6 tập
-    "web": {"css": ["style.css", "style_lon.css"], "body": "ed-lon ed-web", "suffix": "_Web",
+    # sách trên web (GitHub Pages, thư mục docs/): màu + chữ lớn, 6 tập, bài học thêm từ "+ " (12–16 từ, trang cuộn)
+    "web": {"css": ["style.css", "style_lon.css", "style_web.css"], "body": "ed-lon ed-web", "suffix": "_Web",
             "toc_rows": 22, "volumes": TAP, "web": True},
 }
 
@@ -84,7 +85,8 @@ class Lesson:
     nickname: str
     how: str
     emoji: str
-    words: list[Word] = field(default_factory=list)
+    words: list[Word] = field(default_factory=list)  # 6 từ cho mọi bản (dòng "- ")
+    more: list[Word] = field(default_factory=list)   # từ thêm chỉ cho bản web (dòng "+ ")
     tip: str = ""
     sentence: str = ""
     translation: str = ""
@@ -167,6 +169,8 @@ def parse(path: Path) -> list[Part]:
             raise DataError(f"{where}: dòng ngoài bài: {s!r}")
         elif s.startswith("- "):
             lesson.words.append(Word(*fields(s[2:], 4, where)))
+        elif s.startswith("+ "):
+            lesson.more.append(Word(*fields(s[2:], 4, where)))
         elif s.startswith("!"):
             lesson.tip = s[1:].strip()
         elif s.startswith(">"):
@@ -178,8 +182,16 @@ def parse(path: Path) -> list[Part]:
         raise DataError(f"{path.name}: thiếu @end cho {block.title!r}")
     for part in parts:
         for it in part.items:
-            if isinstance(it, Lesson) and len(it.words) != 6:
-                raise DataError(f"{it.src}: bài {it.title!r} có {len(it.words)} từ (cần 6)")
+            if isinstance(it, Lesson):
+                if len(it.words) != 6:
+                    raise DataError(f"{it.src}: bài {it.title!r} có {len(it.words)} từ in (dòng '- ', cần 6)")
+                total = it.words + it.more
+                if not WEB_WORDS[0] <= len(total) <= WEB_WORDS[1]:
+                    raise DataError(f"{it.src}: bài {it.title!r} có {len(total)} từ cho bản web "
+                                    f"(dòng '- ' + '+ ', cần {WEB_WORDS[0]}–{WEB_WORDS[1]})")
+                seen = [tts.spoken(w.word).lower() for w in total]
+                if dup := sorted({w for w in seen if seen.count(w) > 1}):
+                    raise DataError(f"{it.src}: bài {it.title!r} có từ lặp: {', '.join(dup)}")
             if isinstance(it, Table) and not 1 <= len(it.rows) <= 14:
                 raise DataError(f"{path.name}: bảng {it.title!r} có {len(it.rows)} dòng")
     return parts
@@ -220,11 +232,11 @@ def page(cls: str, color: str, body: str, num: int | None, pid: str) -> str:
     return f'<section class="page {cls} c-{color}" id="{pid}">{body}{foot}</section>'
 
 
-def render_lesson(l: Lesson, part: Part, num: int) -> str:
+def render_lesson(l: Lesson, part: Part, num: int, words: list[Word]) -> str:
     rows = "".join(
         f'<div class="row">{emo(w.emoji)}<div class="w">{hl(w.word)}</div>'
         f'<div class="ipa">{E(w.ipa)}</div><div class="mean">{E(w.meaning)}</div></div>'
-        for w in l.words
+        for w in words
     )
     tip = f'<div class="tip"><b>💡 Mẹo nhỏ:</b> {hl(l.tip)}</div>' if l.tip else ""
     read = (
@@ -376,11 +388,18 @@ def load_parts() -> list[Part]:
     """Đọc toàn bộ dữ liệu, đánh số bài liên tục cho cả bộ."""
     parts = [p for f in DATA_FILES for p in parse(DATA / f)]
     n = 1
+    ipa: dict[str, tuple[str, str]] = {}  # file phát âm → (IPA, nơi gặp đầu tiên)
     for p in parts:
         for it in p.items:
             if isinstance(it, Lesson):
                 it.num = n
                 n += 1
+                # cùng chữ viết thì dùng chung một file phát âm, nên không được có hai cách đọc
+                for w in it.words + it.more:
+                    first = ipa.setdefault(tts.slug(tts.spoken(w.word)), (w.ipa, it.src))
+                    if first[0] != w.ipa:
+                        raise DataError(f"{it.src}: {tts.spoken(w.word)!r} đọc {w.ipa} nhưng {first[1]} đọc {first[0]} "
+                                        "(chung một file phát âm, hãy đổi từ)")
     return parts
 
 
@@ -389,6 +408,10 @@ def build_volume(vol: dict, ed: dict, all_parts: list[Part]) -> tuple[str, list[
     if [p.num for p in parts] != vol["parts"]:
         raise DataError(f"{vol['name']}: không tìm thấy đủ các phần {vol['parts']}")
     lessons = [it for p in parts for it in p.items if isinstance(it, Lesson)]
+    web = ed.get("web", False)
+
+    def lesson_words(l: Lesson) -> list[Word]:
+        return l.words + l.more if web else l.words
 
     # bố cục trang: bìa, hướng dẫn, mục lục, nội dung
     toc_entries: list[tuple[str, str, str, int]] = []
@@ -414,7 +437,7 @@ def build_volume(vol: dict, ed: dict, all_parts: list[Part]) -> tuple[str, list[
         if kind == "cover":
             pages_html.append(render_part_cover(p, pno))
         elif isinstance(obj, Lesson):
-            pages_html.append(render_lesson(obj, p, pno))
+            pages_html.append(render_lesson(obj, p, pno, lesson_words(obj)))
         elif isinstance(obj, Rule):
             pages_html.append(render_rule(obj, p, pno))
         else:
@@ -425,7 +448,7 @@ def build_volume(vol: dict, ed: dict, all_parts: list[Part]) -> tuple[str, list[
         pno += 1
     toc = render_toc(toc_entries, 3, vol["color"], ed["toc_rows"])
     assert len(toc) == toc_pages_n
-    n_words = sum(len(l.words) for l in lessons)
+    n_words = sum(len(lesson_words(l)) for l in lessons)
     allpages = [render_cover(vol, len(lessons), n_words), page("guide", vol["color"], GUIDE, 2, "p2"), *toc, *pages_html]
     if ed.get("duplex"):
         if len(allpages) % 2:
@@ -478,8 +501,9 @@ def plain(s: str) -> str:
 
 
 def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: list[dict]) -> str:
-    """Một tập dạng sách lật: mỗi trang A5 nằm trong một .leaf cho thư viện page-flip."""
-    # mục lục / chip bài học thành liên kết #trang-N (page-flip chỉ chuyển tiếp click của thẻ <a>)
+    """Một tập trên web: mỗi trang A5 nằm trong một .leaf, viewer.js hiện 1 trang (hoặc 2 trang trên màn hình rộng)
+    và cho cuộn dọc khi trang dài (bài học 12–16 từ); mọi nút điều hướng nằm ở thanh trên cùng."""
+    # mục lục / chip bài học thành liên kết #trang-N
     lesson_page = {int(m.group(1)): n for kind, a, _, n in toc
                    if kind == "row" and (m := re.match(r"<b>Bài (\d+)</b>", a))}
     body = "".join(pages)
@@ -504,10 +528,9 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
     body = re.sub(r'<div class="row">(<span class="emo">.*?</span><div class="w">(.*?)</div>'
                   r'<div class="ipa">.*?</div><div class="mean">.*?</div>)</div>', say_row, body)
     body = re.sub(r'<div class="en">(.*?)</div>', say_sent, body)
-    has_audio = 'class="row say"' in body
     leaves = re.findall(r'<section class="page .*?</section>', body, re.S)
     assert len(leaves) == len(pages)
-    leaves_html = "".join(f'<div class="leaf">{lf}</div>' for lf in leaves)
+    leaves_html = "".join(f'<div class="leaf"{"" if i == 0 else " hidden"}>{lf}</div>' for i, lf in enumerate(leaves))
     opts, group = ['<option value="1">Bìa</option>', '<option value="3">Mục lục</option>'], False
     for kind, a, _, n in toc:
         if kind == "part":
@@ -517,33 +540,29 @@ def web_page(vol: dict, ed: dict, pages: list[str], toc: list, idx: int, vols: l
         else:
             opts.append(f'<option value="{n}">{E(plain(a))}</option>')
     opts.append("</optgroup>")
-    prev_l = f'<a class="vol" href="tap-{idx}.html">← {E(vols[idx - 1]["label"])}</a>' if idx > 0 else '<span class="vol"></span>'
-    next_l = (f'<a class="vol" href="tap-{idx + 2}.html">{E(vols[idx + 1]["label"])} →</a>'
-              if idx + 1 < len(vols) else '<span class="vol"></span>')
+    prev_url = f"tap-{idx}.html#cuoi" if idx > 0 else ""
+    next_url = f"tap-{idx + 2}.html" if idx + 1 < len(vols) else ""
+    prev_l = f'<a class="vol" href="{prev_url}">← {E(vols[idx - 1]["label"])}</a>' if prev_url else ""
+    next_l = f'<a class="vol" href="{next_url}">{E(vols[idx + 1]["label"])} →</a>' if next_url else ""
     css = "".join(f'<link rel="stylesheet" href="assets/{c}">' for c in [*ed["css"], "viewer.css"])
     return f"""<!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{E(vol['label'])} · {E(vol['subtitle'])} – {SITE}</title>
-<meta name="description" content="Đánh vần tiếng Anh (Phonics) – {E(vol['label'])}: {E(vol['subtitle'])}. Mỗi trang một âm, nhiều ví dụ.">
+<meta name="description" content="Đánh vần tiếng Anh (Phonics) – {E(vol['label'])}: {E(vol['subtitle'])}. Mỗi trang một âm, 12–16 ví dụ.">
 <link rel="icon" href="assets/favicon.svg">{PWA_HEAD}{css}</head>
-<body class="{ed['body']} viewer c-{vol['color']}"{' data-audio="1"' if has_audio else ''}>
+<body class="{ed['body']} viewer c-{vol['color']}" data-prev="{prev_url}" data-next="{next_url}">
 <header class="bar">
   <a class="home" href="./" title="Trang chủ">&lt; Home</a>
   <div class="vtitle"><b>{E(vol['label'])}</b><span> · {E(vol['subtitle'])}</span></div>
-  <button class="mnav" id="mprev" aria-label="Trang trước">◀</button>
+  {prev_l}
+  <button class="nav" id="prev" title="Trang trước (←)" aria-label="Trang trước">◀</button>
   <select id="jump" aria-label="Chuyển đến bài">{''.join(opts)}</select>
-  <button class="mnav" id="mnext" aria-label="Trang sau">▶</button>
+  <span id="pg"></span>
+  <button class="nav" id="next" title="Trang sau (→)" aria-label="Trang sau">▶</button>
+  {next_l}
 </header>
 <main id="stage"><div id="book">{leaves_html}</div></main>
-<nav class="ctrl">
-  {prev_l}
-  <button id="prev" title="Trang trước (←)" aria-label="Trang trước">◀</button>
-  <span id="pg"></span>
-  <button id="next" title="Trang sau (→)" aria-label="Trang sau">▶</button>
-  {next_l}
-</nav>
-<script src="assets/page-flip.browser.js"></script>
 <script src="assets/viewer.js"></script>
 {SW_REG}{ANALYTICS}
 </body></html>"""
@@ -570,15 +589,15 @@ def web_index(ed: dict, cards: list[dict]) -> str:
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{SITE} – Đánh vần tiếng Anh, mỗi trang một âm</title>
-<meta name="description" content="Sách Phonics đánh vần tiếng Anh cho trẻ em Việt Nam: 161 bài, mỗi trang một âm, phiên âm IPA, lật trang như sách thật.">
+<meta name="description" content="Sách Phonics đánh vần tiếng Anh cho trẻ em Việt Nam: 161 bài, mỗi trang một âm, 12–16 ví dụ có hình, phiên âm IPA và phát âm.">
 <link rel="icon" href="assets/favicon.svg">{PWA_HEAD}
 <link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/viewer.css"></head>
 <body class="home-page">
 <header class="hero">
   <div class="hemo">🐱 🐶 🦁 🐸 🐝</div>
   <h1>{SITE}</h1>
-  <p class="lead">Đánh vần tiếng Anh – <b>mỗi trang một âm</b>, nhiều ví dụ, có phiên âm IPA.<br>
-  Chọn một tập để mở sách, rồi lật từng trang như sách thật.</p>
+  <p class="lead">Đánh vần tiếng Anh – <b>mỗi trang một âm</b>, 12–16 ví dụ có hình, phiên âm IPA và phát âm.<br>
+  Chọn một tập để mở sách.</p>
 </header>
 <main class="vols">{items}</main>
 <section class="prints">
@@ -588,7 +607,7 @@ def web_index(ed: dict, cards: list[dict]) -> str:
   <div class="pdfs">{''.join(pdfs)}</div>
 </section>
 <footer class="foot">
-  <p>Mẹo: bấm vào mép trang hoặc dùng phím ← → để lật; vuốt trên điện thoại. Bấm vào ô từ 🔊 để nghe đọc.</p>
+  <p>Mẹo: dùng nút ◀ ▶ trên cùng, phím ← → hoặc vuốt ngang trên điện thoại để sang trang; kéo lên xuống để xem hết các từ. Bấm vào ô từ 🔊 để nghe đọc.</p>
   <p id="offline" class="offline"></p>
   <p>Biên soạn theo phương pháp Progressive Phonics · Mã nguồn trên <a href="{REPO_URL}">GitHub</a>.</p>
 </footer>
@@ -670,8 +689,8 @@ def dropped_emoji() -> list[str]:
     """Một số emoji mới của Apple bị Chrome bỏ khi in PDF: in thử lưới emoji rồi tìm ô trống."""
     import pymupdf  # pip install pymupdf
 
-    used = sorted({e for f in DATA_FILES for p in parse(DATA / f)
-                   for it in p.items if isinstance(it, Lesson) for e in [it.emoji, *(w.emoji for w in it.words)]})
+    used = sorted({e for f in DATA_FILES for p in parse(DATA / f) for it in p.items if isinstance(it, Lesson)
+                   for e in [it.emoji, *(w.emoji for w in it.words + it.more)]})
     cells = "".join(f'<div class="c">{E(e)}</div>' for e in used)
     rows = math.ceil(len(used) / 10)
     hp, pdf = BUILD / "emoji_test.html", BUILD / "emoji_test.pdf"

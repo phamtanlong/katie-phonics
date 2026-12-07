@@ -20,6 +20,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 📞 | c[all] | /kɔːl/ | gọi
 - 🍂 | f[all] | /fɔːl/ | ngã, rơi
 - 🐜 | sm[all] | /smɔːl/ | nhỏ bé
++ 🏛️ | h[all] | /hɔːl/ | hội trường
++ 🏬 | m[all] | /mɔːl/ | trung tâm mua sắm
++ 🏪 | st[all] | /stɔːl/ | quầy hàng
++ 🏀 | basketb[all] | /ˈbɑːskɪtbɔːl/ | bóng rổ
++ ❄️ | snowb[all] | /ˈsnəʊbɔːl/ | quả cầu tuyết
++ 🏞️ | waterf[all] | /ˈwɔːtəfɔːl/ | thác nước
++ 💯 | [all] | /ɔːl/ | tất cả
++ 🥅 | footb[all] | /ˈfʊtbɔːl/ | bóng đá
 ! "all" một mình cũng là từ: all = tất cả. Không đọc "an" kiểu tiếng Việt, phải đọc rõ /l/.
 > The {small} cat hit the {ball} at the {wall}. = Con mèo nhỏ đá quả bóng vào tường.
 
@@ -30,6 +38,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🚶 | w[al]k | /wɔːk/ | đi bộ
 - 🖍️ | ch[al]k | /tʃɔːk/ | phấn
 - 🌽 | st[al]k | /stɔːk/ | thân cây
++ ✋ | h[al]t | /hɔːlt/ | dừng lại
++ 🔁 | [al]so | /ˈɔːlsəʊ/ | cũng
++ ♾️ | [al]ways | /ˈɔːlweɪz/ | luôn luôn
++ 🛣️ | sidew[al]k | /ˈsaɪdwɔːk/ | vỉa hè
++ 🌱 | beanst[al]k | /ˈbiːnstɔːk/ | cây đậu thần
++ ❌ | f[al]se | /fɔːls/ | sai
++ 🌰 | w[al]nut | /ˈwɔːlnʌt/ | quả óc chó
++ 🤏 | [al]most | /ˈɔːlməʊst/ | gần như
 ! Trong talk, walk, chalk, stalk chữ l không đọc. Trong salt, bald vẫn đọc /l/.
 > Let's {walk} and {talk}. = Chúng ta hãy vừa đi bộ vừa trò chuyện.
 
@@ -40,6 +56,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🤲 | h[old] | /həʊld/ | cầm, giữ
 - 📄 | f[old] | /fəʊld/ | gấp lại
 - 🗨️ | t[old] | /təʊld/ | đã kể
++ 🦸 | b[old] | /bəʊld/ | dũng cảm
++ 💰 | s[old] | /səʊld/ | đã bán
++ 🙈 | blindf[old] | /ˈblaɪndfəʊld/ | khăn bịt mắt
++ 🐠 | g[old]fish | /ˈɡəʊldfɪʃ/ | cá vàng
++ 📁 | f[old]er | /ˈfəʊldə(r)/ | bìa hồ sơ
++ 👵 | [old]er | /ˈəʊldə(r)/ | già hơn
++ 🌼 | marig[old] | /ˈmærɪɡəʊld/ | hoa cúc vạn thọ
++ 🗺️ | unf[old] | /ʌnˈfəʊld/ | mở ra
 ! Trước "ld", chữ o gọi tên mình /əʊ/ dù không có E câm.
 > The {old} man {told} me about the {gold}. = Ông già kể cho tôi về vàng.
 
@@ -50,6 +74,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🔍 | f[i]nd | /faɪnd/ | tìm thấy
 - 🤗 | k[i]nd | /kaɪnd/ | tốt bụng
 - 🧠 | m[i]nd | /maɪnd/ | tâm trí
++ 🦯 | bl[i]nd | /blaɪnd/ | bị mù
++ 🔙 | beh[i]nd | /bɪˈhaɪnd/ | phía sau
++ ⏰ | rem[i]nd | /rɪˈmaɪnd/ | nhắc nhở
++ 😠 | unk[i]nd | /ʌnˈkaɪnd/ | không tử tế
++ 💝 | k[i]ndness | /ˈkaɪndnəs/ | lòng tốt
++ 🧸 | ch[i]ldhood | /ˈtʃaɪldhʊd/ | tuổi thơ
++ 🐈 | w[i]ldcat | /ˈwaɪldkæt/ | mèo rừng
++ ⏪ | rew[i]nd | /ˌriːˈwaɪnd/ | tua lại
 ! Ngoại lệ: wind (gió) /wɪnd/ đọc i ngắn; children /ˈtʃɪldrən/ cũng i ngắn.
 > The {kind} {child} can {find} the {wild} cat. = Đứa trẻ tốt bụng tìm được con mèo hoang.
 
@@ -60,6 +92,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🫸 | p[u]sh | /pʊʃ/ | đẩy
 - 📥 | p[u]t | /pʊt/ | đặt, để
 - 🌳 | b[u]sh | /bʊʃ/ | bụi cây
++ 🍮 | p[u]dding | /ˈpʊdɪŋ/ | bánh pudding
++ 🍬 | s[u]gar | /ˈʃʊɡə(r)/ | đường
++ 🛋️ | c[u]shion | /ˈkʊʃn/ | gối tựa
++ 🥩 | b[u]tcher | /ˈbʊtʃə(r)/ | người bán thịt
++ 🐸 | b[u]llfrog | /ˈbʊlfrɒɡ/ | ếch bò
++ 🤲 | handf[u]l | /ˈhændfʊl/ | một nắm
++ 🐕 | b[u]lldog | /ˈbʊldɒɡ/ | chó bun
++ 🐦 | c[u]ckoo | /ˈkʊkuː/ | chim cu cu
 ! Sau p, b, f chữ u thường đọc /ʊ/. So sánh: put /pʊt/ nhưng but /bʌt/.
 > The {bull} can {push} and {pull}. = Con bò đực có thể đẩy và kéo.
 
@@ -70,6 +110,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🦢 | s[wa]n | /swɒn/ | thiên nga
 - 🐝 | [wa]sp | /wɒsp/ | ong bắp cày
 - 🔄 | s[wa]p | /swɒp/ | đổi chỗ
++ 🕰️ | [wa]s | /wɒz/ | đã là
++ 👛 | [wa]llet | /ˈwɒlɪt/ | cái ví
++ 🪄 | [wa]nd | /wɒnd/ | đũa phép
++ 🧇 | [wa]ffle | /ˈwɒfl/ | bánh quế
++ 🐊 | s[wa]mp | /swɒmp/ | đầm lầy
++ 🪰 | s[wa]t | /swɒt/ | đập (ruồi)
++ 🦘 | [wa]llaby | /ˈwɒləbi/ | chuột túi nhỏ
++ 🐦 | s[wa]llow | /ˈswɒləʊ/ | chim én
 ! W phù thuỷ: sau w (và qu) chữ a đọc như o: what, squash. Trước r lại đọc /ɔː/: warm, war.
 > I {want} to {wash} my {watch}. = Tôi muốn rửa chiếc đồng hồ.
 
@@ -80,6 +128,15 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 💃 | dan[c]er | /ˈdɑːnsə(r)/ | vũ công
 - 😊 | fa[c]e | /feɪs/ | khuôn mặt
 - 🍚 | ri[c]e | /raɪs/ | cơm, gạo
++ 🧊 | i[c]e | /aɪs/ | nước đá
++ 🐭 | mi[c]e | /maɪs/ | lũ chuột
++ 🧃 | jui[c]e | /dʒuːs/ | nước ép
++ 🥣 | [c]ereal | /ˈsɪəriəl/ | ngũ cốc
++ 🎪 | [c]ircus | /ˈsɜːkəs/ | rạp xiếc
++ 🏁 | ra[c]e | /reɪs/ | cuộc đua
++ 🚲 | [c]ycle | /ˈsaɪkl/ | đạp xe
++ 🏷️ | pri[c]e | /praɪs/ | giá tiền
++ 🥬 | [c]elery | /ˈseləri/ | cần tây
 ! Ce, ci, cy → /s/. Ca, co, cu → /k/: cat, cot, cup.
 > The {dancer} drew a {circle} with a {pencil}. = Cô vũ công vẽ một hình tròn bằng bút chì.
 
@@ -90,6 +147,15 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 👼 | an[g]el | /ˈeɪndʒl/ | thiên thần
 - 🦜 | ca[g]e | /keɪdʒ/ | cái lồng
 - 🍊 | oran[g]e | /ˈɒrɪndʒ/ | quả cam
++ 🏋️ | [g]ym | /dʒɪm/ | phòng tập
++ 🕊️ | [g]entle | /ˈdʒentl/ | dịu dàng
++ 🍪 | [g]in[g]er | /ˈdʒɪndʒə(r)/ | gừng
++ 📄 | pa[g]e | /peɪdʒ/ | trang sách
++ 🎭 | sta[g]e | /steɪdʒ/ | sân khấu
++ 🐘 | lar[g]e | /lɑːdʒ/ | to lớn
++ 🦕 | hu[g]e | /hjuːdʒ/ | khổng lồ
++ 🦒 | [g]iraffe | /dʒəˈrɑːf/ | hươu cao cổ
++ ⚡ | ener[g]y | /ˈenədʒi/ | năng lượng
 ! Ngoại lệ đọc /ɡ/: get, give, girl, gift. Không chắc thì thử cả hai cách.
 > The {giant} has a {magic} {orange}. = Người khổng lồ có một quả cam thần kỳ.
 
@@ -100,6 +166,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🌹 | ro[s]e | /rəʊz/ | hoa hồng
 - 🧀 | chee[s]e | /tʃiːz/ | phô mai
 - 🐶 | dog[s] | /dɒɡz/ | những con chó
++ 🏠 | vi[s]it | /ˈvɪzɪt/ | thăm
++ 🎁 | pre[s]ent | /ˈpreznt/ | món quà
++ 🐝 | bee[s] | /biːz/ | những con ong
++ 🧸 | toy[s] | /tɔɪz/ | đồ chơi
++ 👀 | eye[s] | /aɪz/ | đôi mắt
++ 🔊 | noi[s]e | /nɔɪz/ | tiếng ồn
++ 👫 | cou[s]in | /ˈkʌzn/ | anh chị em họ
++ 🏛️ | mu[s]eum | /mjuˈziːəm/ | bảo tàng
 ! Is, his, has, was đều đọc /z/. Nhưng bus, yes, cats đọc /s/.
 > A {rose} is on {his} {nose}. = Một bông hồng ở trên mũi cậu ấy.
 
@@ -124,6 +198,15 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🐯 | tig[er] | /ˈtaɪɡə(r)/ | con hổ
 - 💧 | wat[er] | /ˈwɔːtə(r)/ | nước
 - ✉️ | lett[er] | /ˈletə(r)/ | lá thư
++ ❄️ | wint[er] | /ˈwɪntə(r)/ | mùa đông
++ 🧈 | butt[er] | /ˈbʌtə(r)/ | bơ
++ 👨 | fath[er] | /ˈfɑːðə(r)/ | bố
++ 🔢 | numb[er] | /ˈnʌmbə(r)/ | con số
++ 🕷️ | spid[er] | /ˈspaɪdə(r)/ | con nhện
++ 🪜 | ladd[er] | /ˈlædə(r)/ | cái thang
++ 🌸 | flow[er] | /ˈflaʊə(r)/ | bông hoa
++ 👩‍🏫 | teach[er] | /ˈtiːtʃə(r)/ | giáo viên
++ ☀️ | summ[er] | /ˈsʌmə(r)/ | mùa hè
 ! Âm nhấn rơi vào âm tiết đầu; "er" cuối chỉ lướt nhẹ: TI-gơ.
 > My {sister} and {brother} drink {water}. = Chị và anh tôi uống nước.
 
@@ -134,6 +217,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🐢 | turt[le] | /ˈtɜːtl/ | con rùa
 - 🟣 | purp[le] | /ˈpɜːpl/ | màu tím
 - 🍼 | bott[le] | /ˈbɒtl/ | cái chai
++ 🤏 | litt[le] | /ˈlɪtl/ | nhỏ bé
++ 🌴 | jung[le] | /ˈdʒʌŋɡl/ | rừng rậm
++ 🪲 | beet[le] | /ˈbiːtl/ | bọ cánh cứng
++ 🦅 | eag[le] | /ˈiːɡl/ | đại bàng
++ 💦 | pudd[le] | /ˈpʌdl/ | vũng nước
++ 👪 | peop[le] | /ˈpiːpl/ | mọi người
++ 🥒 | pick[le] | /ˈpɪkl/ | dưa chua
++ 🪡 | need[le] | /ˈniːdl/ | cái kim
 ! Tách âm tiết trước phụ âm đứng ngay trước "le": ta-ble, can-dle, ap-ple.
 > A {purple} {apple} is on the {table}. = Một quả táo tím ở trên bàn.
 
@@ -144,6 +235,15 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - ♨️ | ov[en] | /ˈʌvn/ | lò nướng
 - 🏅 | gold[en] | /ˈɡəʊldən/ | bằng vàng
 - 1️⃣ | elev[en] | /ɪˈlevn/ | số mười một
++ 🪵 | wood[en] | /ˈwʊdn/ | bằng gỗ
++ 🙈 | hidd[en] | /ˈhɪdn/ | bị giấu
++ 🧤 | mitt[en] | /ˈmɪtn/ | găng tay
++ 👂 | list[en] | /ˈlɪsn/ | lắng nghe
++ 📖 | op[en] | /ˈəʊpən/ | mở
++ 👧 | childr[en] | /ˈtʃɪldrən/ | trẻ em
++ 🥚 | doz[en] | /ˈdʌzn/ | một tá
++ 🧊 | froz[en] | /ˈfrəʊzn/ | đông lạnh
++ 💔 | brok[en] | /ˈbrəʊkən/ | bị vỡ
 ! Chicken đọc /ˈtʃɪkɪn/: "en" ở đây gần "in".
 > {Seven} {kittens} play in the {garden}. = Bảy chú mèo con chơi trong vườn.
 
@@ -154,6 +254,15 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🌠 | wish[ed] | /wɪʃt/ | đã ước
 - 👀 | look[ed] | /lʊkt/ | đã nhìn
 - 🙌 | help[ed] | /helpt/ | đã giúp
++ 🚶 | walk[ed] | /wɔːkt/ | đã đi bộ
++ 🧳 | pack[ed] | /pækt/ | đã đóng gói
++ 🪥 | brush[ed] | /brʌʃt/ | đã chải
++ 😘 | kiss[ed] | /kɪst/ | đã hôn
++ 😂 | laugh[ed] | /lɑːft/ | đã cười
++ 🍳 | cook[ed] | /kʊkt/ | đã nấu
++ 👆 | touch[ed] | /tʌtʃt/ | đã chạm
++ 👗 | dress[ed] | /drest/ | đã mặc đồ
++ 🛑 | stopp[ed] | /stɒpt/ | đã dừng
 ! Jumped chỉ có 1 âm tiết: "jămpt", không đọc "jăm-pét".
 > The frog {jumped} and {looked} at me. = Con ếch nhảy lên và nhìn tôi.
 
@@ -164,6 +273,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🎮 | play[ed] | /pleɪd/ | đã chơi
 - 🧹 | clean[ed] | /kliːnd/ | đã lau dọn
 - 📞 | call[ed] | /kɔːld/ | đã gọi
++ 🧗 | climb[ed] | /klaɪmd/ | đã leo
++ 😢 | cri[ed] | /kraɪd/ | đã khóc
++ 😊 | smil[ed] | /smaɪld/ | đã cười
++ 🌧️ | rain[ed] | /reɪnd/ | trời đã mưa
++ ❄️ | snow[ed] | /snəʊd/ | tuyết đã rơi
++ 🥛 | fill[ed] | /fɪld/ | đã đổ đầy
++ 🏃 | jogg[ed] | /dʒɒɡd/ | đã chạy bộ
++ 🔄 | turn[ed] | /tɜːnd/ | đã quay
 ! Vẫn chỉ 1 âm tiết: played = "plâyd". Đặt tay lên cổ: thấy rung là /d/.
 > Mum {called} and I {hugged} her. = Mẹ gọi và tôi ôm mẹ.
 
@@ -174,6 +291,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🏋️ | lift[ed] | /ˈlɪftɪd/ | đã nâng
 - 🎨 | paint[ed] | /ˈpeɪntɪd/ | đã sơn, vẽ
 - 🌱 | plant[ed] | /ˈplɑːntɪd/ | đã trồng
++ ➕ | add[ed] | /ˈædɪd/ | đã cộng
++ 🛬 | land[ed] | /ˈlændɪd/ | đã hạ cánh
++ 🏠 | visit[ed] | /ˈvɪzɪtɪd/ | đã thăm
++ ⏳ | wait[ed] | /ˈweɪtɪd/ | đã chờ
++ 🔢 | count[ed] | /ˈkaʊntɪd/ | đã đếm
++ 🍦 | melt[ed] | /ˈmeltɪd/ | đã tan chảy
++ 📣 | shout[ed] | /ˈʃaʊtɪd/ | đã hét
++ 🎈 | float[ed] | /ˈfləʊtɪd/ | đã trôi nổi
 ! Thêm 1 âm tiết: want → want-ed, plant → plant-ed.
 > We {planted} a tree and {painted} the fence. = Chúng tôi trồng cây và sơn hàng rào.
 
@@ -184,6 +309,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🏊 | swimm[ing] | /ˈswɪmɪŋ/ | đang bơi
 - 😴 | sleep[ing] | /ˈsliːpɪŋ/ | đang ngủ
 - 🍔 | eat[ing] | /ˈiːtɪŋ/ | đang ăn
++ 📚 | read[ing] | /ˈriːdɪŋ/ | đang đọc
++ 🖍️ | draw[ing] | /ˈdrɔːɪŋ/ | đang vẽ
++ 🍳 | cook[ing] | /ˈkʊkɪŋ/ | đang nấu
++ 💃 | danc[ing] | /ˈdɑːnsɪŋ/ | đang nhảy múa
++ ✈️ | fly[ing] | /ˈflaɪɪŋ/ | đang bay
++ ⚽ | play[ing] | /ˈpleɪɪŋ/ | đang chơi
++ 🪑 | sitt[ing] | /ˈsɪtɪŋ/ | đang ngồi
++ 😂 | laugh[ing] | /ˈlɑːfɪŋ/ | đang cười
 ! Một nguyên âm ngắn + một phụ âm cuối → nhân đôi phụ âm: run → running, swim → swimming.
 > The cat is {sleeping}; the dog is {running}. = Con mèo đang ngủ, con chó đang chạy.
 
@@ -194,6 +327,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🎬 | ac[tion] | /ˈækʃn/ | hành động
 - ➕ | addi[tion] | /əˈdɪʃn/ | phép cộng
 - 🏳️ | na[tion] | /ˈneɪʃn/ | quốc gia
++ 🏖️ | vaca[tion] | /vəˈkeɪʃn/ | kỳ nghỉ
++ 🏃 | mo[tion] | /ˈməʊʃn/ | chuyển động
++ 🧭 | direc[tion] | /dəˈrekʃn/ | phương hướng
++ 🗂️ | collec[tion] | /kəˈlekʃn/ | bộ sưu tập
++ 🍕 | frac[tion] | /ˈfrækʃn/ | phân số
++ 💡 | inven[tion] | /ɪnˈvenʃn/ | phát minh
++ 🌋 | erup[tion] | /ɪˈrʌpʃn/ | núi lửa phun
++ ✔️ | solu[tion] | /səˈluːʃn/ | lời giải
 ! Âm nhấn luôn rơi vào âm tiết ngay trước "tion": sta-tion, ad-di-tion.
 > The witch has a {potion} at the {station}. = Mụ phù thuỷ có lọ thuốc ở nhà ga.
 
@@ -204,6 +345,14 @@ Có những chữ cái làm chữ đứng cạnh đổi âm. Hãy nhớ các "ph
 - 🥣 | mix[ture] | /ˈmɪkstʃə(r)/ | hỗn hợp
 - 👾 | crea[ture] | /ˈkriːtʃə(r)/ | sinh vật
 - 🗺️ | adven[ture] | /ədˈventʃə(r)/ | cuộc phiêu lưu
++ 🛋️ | furni[ture] | /ˈfɜːnɪtʃə(r)/ | đồ đạc
++ 🎣 | cap[ture] | /ˈkæptʃə(r)/ | bắt giữ
++ 🐄 | pas[ture] | /ˈpɑːstʃə(r)/ | đồng cỏ
++ 🧶 | tex[ture] | /ˈtekstʃə(r)/ | kết cấu
++ 🗿 | sculp[ture] | /ˈskʌlptʃə(r)/ | bức tượng
++ ✍️ | signa[ture] | /ˈsɪɡnətʃə(r)/ | chữ ký
++ 🦅 | vul[ture] | /ˈvʌltʃə(r)/ | chim kền kền
++ 🏗️ | struc[ture] | /ˈstrʌktʃə(r)/ | công trình
 ! Không đọc "tua": picture = "píc-chơ".
 > I drew a {picture} of a {creature}. = Tôi vẽ một bức tranh về một sinh vật.
 
@@ -238,6 +387,16 @@ Với những từ này, đừng đánh vần từng chữ. Hãy: nhìn cả t�
 - 🍪 | s[o]me | /sʌm/ | một vài
 - ✅ | d[o]ne | /dʌn/ | xong
 - 1️⃣ | [o]ne | /wʌn/ | số một
++ 👦 | s[o]n | /sʌn/ | con trai
++ 👩 | m[o]ther | /ˈmʌðə(r)/ | mẹ
++ 💵 | m[o]ney | /ˈmʌni/ | tiền
++ 🐒 | m[o]nkey | /ˈmʌŋki/ | con khỉ
++ 🍯 | h[o]ney | /ˈhʌni/ | mật ong
++ ♨️ | [o]ven | /ˈʌvn/ | lò nướng
++ 🕊️ | d[o]ve | /dʌv/ | chim bồ câu
++ 📅 | M[o]nday | /ˈmʌndeɪ/ | thứ Hai
++ 🏆 | w[o]n | /wʌn/ | đã thắng
++ 🎨 | c[o]lour | /ˈkʌlə(r)/ | màu sắc
 ! Cũng đọc /ʌ/: once, son, won, from, mother. One đọc giống won /wʌn/.
 > {Come} and get {some} cake. I {love} it! = Đến lấy ít bánh đi. Tớ thích lắm!
 
@@ -248,6 +407,14 @@ Với những từ này, đừng đánh vần từng chữ. Hãy: nhìn cả t�
 - ❓ | wh[o] | /huː/ | ai
 - 🚚 | m[o]ve | /muːv/ | di chuyển
 - 😞 | l[o]se | /luːz/ | thua, mất
++ 👟 | sh[o]e | /ʃuː/ | chiếc giày
++ 🛶 | can[o]e | /kəˈnuː/ | xuồng
++ 🎬 | m[o]vie | /ˈmuːvi/ | bộ phim
++ 🧐 | wh[o]se | /huːz/ | của ai
++ 📈 | impr[o]ve | /ɪmˈpruːv/ | tiến bộ
++ 🗑️ | rem[o]ve | /rɪˈmuːv/ | bỏ đi
++ 🔨 | d[o]ing | /ˈduːɪŋ/ | đang làm
++ 📦 | m[o]ving | /ˈmuːvɪŋ/ | đang chuyển
 ! Two: chữ w câm. Who: chữ w câm. To, two, too đọc giống nhau /tuː/.
 > {Who} wants {to} {move} the {two} boxes? = Ai muốn chuyển hai cái hộp?
 
@@ -258,6 +425,16 @@ Với những từ này, đừng đánh vần từng chữ. Hãy: nhìn cả t�
 - 🤷 | [a]ny | /ˈeni/ | bất kỳ
 - 🔢 | m[a]ny | /ˈmeni/ | nhiều
 - 🍞 | br[ea]d | /bred/ | bánh mì
++ 💬 | s[ay]s | /sez/ | nói
++ 🆚 | ag[ai]nst | /əˈɡenst/ | chống lại
++ 👤 | h[ea]d | /hed/ | cái đầu
++ 🥞 | br[ea]kfast | /ˈbrekfəst/ | bữa sáng
++ 🌦️ | w[ea]ther | /ˈweðə(r)/ | thời tiết
++ 🪶 | f[ea]ther | /ˈfeðə(r)/ | lông vũ
++ 🧥 | sw[ea]ter | /ˈswetə(r)/ | áo len
++ ✅ | r[ea]dy | /ˈredi/ | sẵn sàng
++ 🏋️ | h[ea]vy | /ˈhevi/ | nặng
++ 😊 | fr[ie]ndly | /ˈfrendli/ | thân thiện
 ! Theo luật, said phải là "sây-d" nhưng thực tế đọc /sed/. Many, any: a đọc như e.
 > My {friend} {said} it {again}. = Bạn tôi lại nói điều đó lần nữa.
 
@@ -268,6 +445,14 @@ Với những từ này, đừng đánh vần từng chữ. Hãy: nhìn cả t�
 - 👍 | g[oo]d | /ɡʊd/ | tốt
 - 🪵 | w[oo]d | /wʊd/ | gỗ
 - 🧥 | h[oo]d | /hʊd/ | mũ trùm
++ 🧍 | st[oo]d | /stʊd/ | đã đứng
++ 🙅 | sh[oul]dn't | /ˈʃʊdnt/ | không nên
++ 🌲 | w[oo]dland | /ˈwʊdlənd/ | rừng cây
++ 💡 | underst[oo]d | /ˌʌndəˈstʊd/ | đã hiểu
++ 😣 | c[oul]dn't | /ˈkʊdnt/ | không thể
++ 🔥 | firew[oo]d | /ˈfaɪəwʊd/ | củi
++ 👋 | g[oo]dbye | /ˌɡʊdˈbaɪ/ | tạm biệt
++ 🐦 | w[oo]dpecker | /ˈwʊdpekə(r)/ | chim gõ kiến
 ! Would, could, should vần với good, wood, hood. Would và wood đọc giống nhau.
 > You {could} get {wood}. That {would} be {good}! = Cậu có thể đi lấy gỗ. Thế thì tốt quá!
 
@@ -278,6 +463,14 @@ Với những từ này, đừng đánh vần từng chữ. Hãy: nhìn cả t�
 - 🗺️ | wh[ere] | /weə(r)/ | ở đâu
 - 📍 | h[ere] | /hɪə(r)/ | ở đây
 - 💯 | s[ure] | /ʃɔː(r)/ | chắc chắn
++ 🌍 | anywh[ere] | /ˈeniweə(r)/ | bất cứ đâu
++ 🌎 | everywh[ere] | /ˈevriweə(r)/ | khắp nơi
++ 🚫 | nowh[ere] | /ˈnəʊweə(r)/ | không nơi nào
++ 📌 | somewh[ere] | /ˈsʌmweə(r)/ | đâu đó
++ 🧭 | elsewh[ere] | /ˌelsˈweə(r)/ | nơi khác
++ 🙅 | [are]n't | /ɑːnt/ | không phải là
++ ❎ | w[ere]n't | /wɜːnt/ | đã không là
++ 👌 | s[ure]ly | /ˈʃɔːli/ | chắc chắn rồi
 ! Theo luật E câm, are phải là "e-ơ" nhưng đọc /ɑː/. Sure: chữ s đọc /ʃ/.
 > {Where} {are} you? I am {here}! = Cậu ở đâu? Tớ ở đây!
 
@@ -288,6 +481,14 @@ Với những từ này, đừng đánh vần từng chữ. Hãy: nhìn cả t�
 - ☝️ | [o]nl[y] | /ˈəʊnli/ | chỉ
 - 🐝 | b[u]s[y] | /ˈbɪzi/ | bận rộn
 - 🧍 | bod[y] | /ˈbɒdi/ | cơ thể
++ 👭 | w[o]m[e]n | /ˈwɪmɪn/ | phụ nữ
++ 🔤 | [E]nglish | /ˈɪŋɡlɪʃ/ | tiếng Anh
++ ⏱️ | min[u]te | /ˈmɪnɪt/ | phút
++ 👶 | bab[y] | /ˈbeɪbi/ | em bé
++ 👨‍👩‍👧 | famil[y] | /ˈfæməli/ | gia đình
++ 😀 | happ[y] | /ˈhæpi/ | vui vẻ
++ 🍬 | cand[y] | /ˈkændi/ | kẹo
++ 🐰 | bunn[y] | /ˈbʌni/ | con thỏ
 ! Pretty: e đọc /ɪ/. Busy: u đọc /ɪ/, s đọc /z/. Every chỉ 2 âm tiết: ev-ry. Only: o gọi tên.
 > {Every} bee is {very} {busy}. = Con ong nào cũng rất bận rộn.
 

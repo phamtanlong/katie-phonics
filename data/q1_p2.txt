@@ -18,6 +18,15 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🦇 | b[at] | /bæt/ | con dơi
 - 🧶 | m[at] | /mæt/ | tấm thảm
 - 🧘 | s[at] | /sæt/ | đã ngồi
++ 🐷 | f[at] | /fæt/ | béo
++ 👋 | p[at] | /pæt/ | vỗ nhẹ
++ 💬 | ch[at] | /tʃæt/ | trò chuyện
++ 📄 | fl[at] | /flæt/ | phẳng
++ 👉 | th[at] | /ðæt/ | cái đó
++ 🚪 | doorm[at] | /ˈdɔːmæt/ | thảm chùi chân
++ 🐈 | bobc[at] | /ˈbɒbkæt/ | mèo rừng
++ 🤸 | acrob[at] | /ˈækrəbæt/ | người nhào lộn
++ 🐨 | womb[at] | /ˈwɒmbæt/ | gấu túi mũi trần
 ! "at" đứng một mình cũng là một từ: look at = nhìn vào.
 > The {cat} {sat} on the {mat}. = Con mèo ngồi trên tấm thảm.
 
@@ -28,6 +37,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🍳 | p[an] | /pæn/ | cái chảo
 - 🚐 | v[an] | /væn/ | xe tải nhỏ
 - 🏃 | r[an] | /ræn/ | đã chạy
++ 🏖️ | t[an] | /tæn/ | rám nắng
++ 📋 | pl[an] | /plæn/ | kế hoạch
++ 🗾 | Jap[an] | /dʒəˈpæn/ | nước Nhật
++ 🏕️ | carav[an] | /ˈkærəvæn/ | xe nhà lưu động
++ ⛄ | snowm[an] | /ˈsnəʊmæn/ | người tuyết
++ 🏁 | beg[an] | /bɪˈɡæn/ | đã bắt đầu
++ 🧹 | dustp[an] | /ˈdʌstpæn/ | cái hót rác
++ 👵 | N[an] | /næn/ | bà
 ! "can" còn có nghĩa là "có thể": I can run = Tôi có thể chạy.
 > The {man} {ran} to the {van}. = Người đàn ông chạy đến chiếc xe tải.
 
@@ -38,6 +55,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 👎 | b[ad] | /bæd/ | xấu, tệ
 - 📝 | p[ad] | /pæd/ | tập giấy
 - 🤲 | h[ad] | /hæd/ | đã có
++ 👦 | l[ad] | /læd/ | chàng trai
++ 😊 | gl[ad] | /ɡlæd/ | vui mừng
++ 👴 | grandd[ad] | /ˈɡrændæd/ | ông
++ 🗒️ | notep[ad] | /ˈnəʊtpæd/ | sổ tay
++ 🚀 | launchp[ad] | /ˈlɔːntʃpæd/ | bệ phóng
++ 🖱️ | mouse p[ad] | /ˈmaʊs pæd/ | bàn di chuột
++ 🐸 | t[ad]pole | /ˈtædpəʊl/ | con nòng nọc
++ 🔢 | keyp[ad] | /ˈkiːpæd/ | bàn phím số
 ! Đọc rõ "d" cuối: bad /bæd/ khác bat /bæt/.
 > {Dad} is not {sad}. = Bố không buồn.
 
@@ -48,6 +73,15 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🍠 | y[am] | /jæm/ | khoai mỡ
 - 🏞️ | d[am] | /dæm/ | con đập
 - 👦 | S[am] | /sæm/ | tên Sam
++ 🐚 | cl[am] | /klæm/ | con nghêu
++ 🚋 | tr[am] | /træm/ | tàu điện
++ 🚪 | sl[am] | /slæm/ | đóng sầm
++ 🏊 | sw[am] | /swæm/ | đã bơi
++ ⚖️ | gr[am] | /ɡræm/ | gam
++ 🐹 | h[am]ster | /ˈhæmstə(r)/ | chuột hamster
++ 📝 | ex[am] | /ɪɡˈzæm/ | bài thi
++ 👶 | pr[am] | /præm/ | xe nôi
++ 🐑 | l[am]b | /læm/ | cừu non
 ! "am" đứng một mình là một từ: I am Sam = Tôi là Sam.
 > {Sam} has {ham} and {jam}. = Sam có thịt giăm bông và mứt.
 
@@ -58,6 +92,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🚰 | t[ap] | /tæp/ | vòi nước
 - 🐈 | l[ap] | /læp/ | lòng (đùi)
 - ↔️ | g[ap] | /ɡæp/ | khoảng trống
++ 👏 | cl[ap] | /klæp/ | vỗ tay
++ 🪤 | tr[ap] | /træp/ | cái bẫy
++ 🦅 | fl[ap] | /flæp/ | vỗ cánh
++ 🎁 | wr[ap] | /ræp/ | gói quà
++ 🎒 | str[ap] | /stræp/ | dây đeo
++ 🌳 | s[ap] | /sæp/ | nhựa cây
++ 🎤 | r[ap] | /ræp/ | nhạc rap
++ 📸 | sn[ap] | /snæp/ | chụp nhanh
 ! Nhớ khép môi ở cuối từ: cap /kæp/ khác cat /kæt/.
 > The cat had a {nap} on my {lap}. = Con mèo ngủ một giấc trong lòng tôi.
 
@@ -68,6 +110,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🐕 | w[ag] | /wæɡ/ | vẫy (đuôi)
 - 🚩 | fl[ag] | /flæɡ/ | lá cờ
 - 👵 | n[ag] | /næɡ/ | cằn nhằn
++ 🛷 | dr[ag] | /dræɡ/ | kéo lê
++ 🦌 | st[ag] | /stæɡ/ | hươu đực
++ ⚡ | zigz[ag] | /ˈzɪɡzæɡ/ | hình chữ chi
++ 😂 | g[ag] | /ɡæɡ/ | trò đùa
++ 👛 | handb[ag] | /ˈhændbæɡ/ | túi xách
++ 🍵 | teab[ag] | /ˈtiːbæɡ/ | túi trà
++ 🎒 | schoolb[ag] | /ˈskuːlbæɡ/ | cặp sách
++ 🛋️ | beanb[ag] | /ˈbiːnbæɡ/ | ghế lười
 ! Đọc rõ "g" cuối: bag /bæɡ/ khác back /bæk/.
 > The dog can {wag} at the {bag}. = Con chó vẫy đuôi với cái túi.
 
@@ -78,6 +128,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🖊️ | p[en] | /pen/ | cái bút
 - 🕳️ | d[en] | /den/ | hang thú
 - 💴 | y[en] | /jen/ | đồng yên
++ 👦 | B[en] | /ben/ | tên Ben
++ ❓ | wh[en] | /wen/ | khi nào
++ 👉 | th[en] | /ðen/ | sau đó
++ 🐦 | wr[en] | /ren/ | chim hồng tước
++ 🐖 | pigp[en] | /ˈpɪɡpen/ | chuồng lợn
++ 👶 | playp[en] | /ˈpleɪpen/ | quây cũi
++ ✏️ | p[en]cil | /ˈpensl/ | bút chì
++ 🦷 | d[en]tist | /ˈdentɪst/ | nha sĩ
 ! "men" là số nhiều của "man": one man, ten men.
 > {Ten} {men} had a {hen}. = Mười người đàn ông có một con gà mái.
 
@@ -88,6 +146,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🧸 | T[ed] | /ted/ | tên Ted
 - 🍼 | f[ed] | /fed/ | đã cho ăn
 - 💡 | l[ed] | /led/ | đã dẫn đường
++ 🛖 | sh[ed] | /ʃed/ | nhà kho
++ 💒 | w[ed] | /wed/ | cưới
++ 🏎️ | sp[ed] | /sped/ | đã phóng nhanh
++ 👨 | Fr[ed] | /fred/ | tên Fred
++ 🪜 | bunk b[ed] | /ˈbʌŋk bed/ | giường tầng
++ 🌷 | flowerb[ed] | /ˈflaʊəbed/ | luống hoa
++ 🌊 | seab[ed] | /ˈsiːbed/ | đáy biển
++ 🛋️ | sofa b[ed] | /ˌsəʊfə ˈbed/ | giường sofa
 ! Chữ "bed" trông như cái giường: b là đầu giường, d là cuối giường.
 > {Ted} has a {red} {bed}. = Ted có một cái giường màu đỏ.
 
@@ -98,6 +164,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 💧 | w[et] | /wet/ | ướt
 - ✈️ | j[et] | /dʒet/ | máy bay phản lực
 - 🤲 | g[et] | /ɡet/ | lấy, nhận
++ 🧩 | s[et] | /set/ | bộ
++ 🙌 | l[et] | /let/ | để cho
++ ⏳ | y[et] | /jet/ | chưa
++ 👋 | m[et] | /met/ | đã gặp
++ 🌇 | suns[et] | /ˈsʌnset/ | hoàng hôn
++ 😟 | ups[et] | /ʌpˈset/ | buồn bực
++ 🌐 | Intern[et] | /ˈɪntənet/ | mạng Internet
++ 🫖 | tea s[et] | /ˈtiː set/ | bộ ấm trà
 ! Các từ "get, let, yet" cũng cùng họ vần et.
 > My {pet} is {wet}. = Thú cưng của tôi bị ướt.
 
@@ -108,6 +182,13 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🛢️ | k[eg] | /keɡ/ | thùng nhỏ
 - 🙏 | b[eg] | /beɡ/ | van xin
 - 👧 | M[eg] | /meɡ/ | tên Meg
++ 🌰 | nutm[eg] | /ˈnʌtmeɡ/ | hạt nhục đậu khấu
++ 👨 | Gr[eg] | /ɡreɡ/ | tên Greg
++ 🍆 | [egg]plant | /ˈeɡplɑːnt/ | cà tím
++ 🐣 | [egg]shell | /ˈeɡʃel/ | vỏ trứng
++ ⛺ | tent p[eg] | /ˈtent peɡ/ | cọc lều
++ 👖 | l[eg]gings | /ˈleɡɪŋz/ | quần bó
++ 🍳 | [egg]cup | /ˈeɡkʌp/ | cốc đựng trứng
 ! "egg" viết hai chữ g nhưng chỉ đọc một âm /ɡ/.
 > {Meg} has an {egg} on her {leg}. = Meg có quả trứng trên chân.
 
@@ -118,6 +199,16 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🥫 | t[in] | /tɪn/ | hộp thiếc
 - 🏆 | w[in] | /wɪn/ | chiến thắng
 - 📥 | [in] | /ɪn/ | bên trong
++ 🧔 | ch[in] | /tʃɪn/ | cái cằm
++ ✋ | sk[in] | /skɪn/ | làn da
++ 👯 | tw[in] | /twɪn/ | sinh đôi
++ 🌀 | sp[in] | /spɪn/ | quay tròn
++ 😁 | gr[in] | /ɡrɪn/ | cười toe
++ 🐬 | dolph[in] | /ˈdɒlfɪn/ | cá heo
++ 🏠 | cab[in] | /ˈkæbɪn/ | căn nhà gỗ
++ 🎻 | viol[in] | /ˌvaɪəˈlɪn/ | đàn vi-ô-lông
++ 🐧 | pengu[in] | /ˈpeŋɡwɪn/ | chim cánh cụt
++ 🧁 | muff[in] | /ˈmʌfɪn/ | bánh nướng nhỏ
 ! "in" đứng một mình là một từ: in the bin = trong thùng rác.
 > Put the {pin} {in} the {tin}. = Bỏ cái ghim vào hộp thiếc.
 
@@ -128,6 +219,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🤏 | b[it] | /bɪt/ | miếng nhỏ
 - 👕 | f[it] | /fɪt/ | vừa vặn
 - 👉 | [it] | /ɪt/ | nó
++ 🧤 | m[itt] | /mɪt/ | găng tay
++ 🧶 | kn[it] | /nɪt/ | đan len
++ 🕯️ | l[it] | /lɪt/ | đã thắp
++ 🕳️ | p[it] | /pɪt/ | cái hố
++ 🐰 | rabb[it] | /ˈræbɪt/ | con thỏ
++ 🏔️ | summ[it] | /ˈsʌmɪt/ | đỉnh núi
++ 🪐 | orb[it] | /ˈɔːbɪt/ | quỹ đạo
++ 🏡 | vis[it] | /ˈvɪzɪt/ | đi thăm
 ! Đừng kéo dài thành "iiit": sit /sɪt/ khác seat /siːt/.
 > {Sit} on {it}. = Ngồi lên nó đi.
 
@@ -138,6 +237,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🙈 | h[id] | /hɪd/ | đã trốn
 - ✅ | d[id] | /dɪd/ | đã làm
 - 🛝 | sl[id] | /slɪd/ | đã trượt
++ 🚗 | sk[id] | /skɪd/ | trượt bánh
++ 🔲 | gr[id] | /ɡrɪd/ | lưới ô vuông
++ 👦 | S[id] | /sɪd/ | tên Sid
++ 🔺 | pyram[id] | /ˈpɪrəmɪd/ | kim tự tháp
++ 🌸 | orch[id] | /ˈɔːkɪd/ | hoa lan
++ 💧 | liqu[id] | /ˈlɪkwɪd/ | chất lỏng
++ 💦 | hum[id] | /ˈhjuːmɪd/ | ẩm ướt
++ 😳 | tim[id] | /ˈtɪmɪd/ | nhút nhát
 ! "hid" là quá khứ của "hide", "did" là quá khứ của "do".
 > The {kid} {hid} the {lid}. = Đứa trẻ giấu cái nắp.
 
@@ -148,6 +255,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🐘 | b[ig] | /bɪɡ/ | to lớn
 - 🍈 | f[ig] | /fɪɡ/ | quả sung
 - 🌿 | tw[ig] | /twɪɡ/ | cành con
++ 💃 | j[ig] | /dʒɪɡ/ | điệu nhảy
++ 🌱 | spr[ig] | /sprɪɡ/ | nhánh cây nhỏ
++ 👧 | p[ig]tail | /ˈpɪɡteɪl/ | tóc đuôi sam
++ 🐹 | guinea p[ig] | /ˈɡɪni pɪɡ/ | chuột lang
++ 🐖 | p[ig]let | /ˈpɪɡlət/ | lợn con
++ 🪱 | w[ig]gle | /ˈwɪɡl/ | ngọ nguậy
++ 😆 | g[ig]gle | /ˈɡɪɡl/ | cười khúc khích
++ 🚜 | d[ig]ger | /ˈdɪɡə(r)/ | máy xúc
 ! Đọc rõ "g" cuối: pig /pɪɡ/ khác pick /pɪk/.
 > The {big} {pig} has a {wig}. = Con lợn to đội bộ tóc giả.
 
@@ -158,6 +273,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🕺 | h[ip] | /hɪp/ | hông
 - 🥣 | d[ip] | /dɪp/ | chấm, nhúng
 - 🥤 | s[ip] | /sɪp/ | nhấp một ngụm
++ 🚢 | sh[ip] | /ʃɪp/ | con tàu
++ 🍟 | ch[ip] | /tʃɪp/ | khoai tây chiên
++ 💧 | dr[ip] | /drɪp/ | nhỏ giọt
++ 🔄 | fl[ip] | /flɪp/ | lật
++ 🧳 | tr[ip] | /trɪp/ | chuyến đi
++ 📎 | cl[ip] | /klɪp/ | cái kẹp
++ 🌷 | tul[ip] | /ˈtjuːlɪp/ | hoa tulip
++ 🤸 | sk[ip] | /skɪp/ | nhảy chân sáo
 ! Nhớ khép môi ở cuối từ: lip /lɪp/ khác lit /lɪt/.
 > {Sip} it, then {dip} it. = Nhấp một ngụm, rồi nhúng nó.
 
@@ -168,6 +291,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 6️⃣ | s[ix] | /sɪks/ | số sáu
 - 🔧 | f[ix] | /fɪks/ | sửa chữa
 - 🥄 | m[ix] | /mɪks/ | trộn
++ 🏊 | sw[im] | /swɪm/ | bơi
++ 👒 | br[im] | /brɪm/ | vành mũ
++ ✂️ | tr[im] | /trɪm/ | cắt tỉa
++ 🧒 | T[im] | /tɪm/ | tên Tim
++ 🥣 | m[ix]er | /ˈmɪksə(r)/ | máy trộn
++ 🕐 | s[ix]ty | /ˈsɪksti/ | số sáu mươi
++ 🖼️ | p[ix]el | /ˈpɪksl/ | điểm ảnh
++ 🔢 | s[ix]teen | /ˌsɪksˈtiːn/ | số mười sáu
 ! Chữ x ở cuối từ đọc hai âm liền nhau /ks/: six = s-i-ks.
 > {Fix} it for {him}. {Mix} {six} eggs. = Sửa nó cho anh ấy. Trộn sáu quả trứng.
 
@@ -178,6 +309,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 👶 | c[ot] | /kɒt/ | giường cũi
 - 🚫 | n[ot] | /nɒt/ | không
 - 🔢 | l[ot] | /lɒt/ | nhiều
++ 🎁 | g[ot] | /ɡɒt/ | đã nhận
++ 🐆 | sp[ot] | /spɒt/ | vết đốm
++ 🪢 | kn[ot] | /nɒt/ | nút thắt
++ 🐴 | tr[ot] | /trɒt/ | chạy nước kiệu
++ 🤖 | rob[ot] | /ˈrəʊbɒt/ | người máy
++ 🫖 | teap[ot] | /ˈtiːpɒt/ | ấm trà
++ 🌭 | h[ot] dog | /ˈhɒt dɒɡ/ | bánh mì xúc xích
++ 🍑 | apric[ot] | /ˈeɪprɪkɒt/ | quả mơ
 ! "a lot" = rất nhiều: I like it a lot.
 > The {pot} is {hot}. = Cái nồi đang nóng.
 
@@ -188,6 +327,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🎈 | p[op] | /pɒp/ | nổ bốp
 - 👮 | c[op] | /kɒp/ | cảnh sát
 - 🛑 | st[op] | /stɒp/ | dừng lại
++ 💦 | dr[op] | /drɒp/ | giọt nước
++ 🏪 | sh[op] | /ʃɒp/ | cửa hàng
++ 🪓 | ch[op] | /tʃɒp/ | chặt
++ 🍭 | lollip[op] | /ˈlɒlipɒp/ | kẹo mút
++ 💻 | lapt[op] | /ˈlæptɒp/ | máy tính xách tay
++ 🏠 | rooft[op] | /ˈruːftɒp/ | mái nhà
++ ⛰️ | hillt[op] | /ˈhɪltɒp/ | đỉnh đồi
++ 🚏 | bus st[op] | /ˈbʌs stɒp/ | trạm xe buýt
 ! Thêm s vào trước top được stop; thêm s vào trước pot được spot.
 > {Hop} to the {top}, then {stop}! = Nhảy lên đỉnh rồi dừng lại!
 
@@ -198,6 +345,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🏃 | j[og] | /dʒɒɡ/ | chạy bộ
 - 🌫️ | f[og] | /fɒɡ/ | sương mù
 - 🐖 | h[og] | /hɒɡ/ | con lợn
++ 👞 | cl[og] | /klɒɡ/ | guốc gỗ
++ ⚙️ | c[og] | /kɒɡ/ | bánh răng
++ 🌾 | b[og] | /bɒɡ/ | đầm lầy
++ 🦔 | hedgeh[og] | /ˈhedʒhɒɡ/ | con nhím
++ 🐕 | bulld[og] | /ˈbʊldɒɡ/ | chó bun
++ 🐿️ | groundh[og] | /ˈɡraʊndhɒɡ/ | sóc đất
++ 🐗 | warth[og] | /ˈwɔːthɒɡ/ | lợn bướu
++ 🐑 | sheepd[og] | /ˈʃiːpdɒɡ/ | chó chăn cừu
 ! Đọc rõ "g" cuối: dog /dɒɡ/ khác dock /dɒk/.
 > The {dog} and the {frog} sit on a {log}. = Con chó và con ếch ngồi trên khúc gỗ.
 
@@ -208,6 +363,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 📦 | b[ox] | /bɒks/ | cái hộp
 - 🦊 | f[ox] | /fɒks/ | con cáo
 - 🐂 | [ox] | /ɒks/ | con bò đực
++ 🚪 | kn[ob] | /nɒb/ | núm cửa
++ 👨 | B[ob] | /bɒb/ | tên Bob
++ 🦞 | l[ob]ster | /ˈlɒbstə(r)/ | tôm hùm
++ 🕸️ | c[ob]web | /ˈkɒbweb/ | mạng nhện
++ 🍱 | lunchb[ox] | /ˈlʌntʃbɒks/ | hộp cơm
++ 📫 | mailb[ox] | /ˈmeɪlbɒks/ | hộp thư
++ 🏖️ | sandb[ox] | /ˈsændbɒks/ | hố cát
++ 🧰 | toolb[ox] | /ˈtuːlbɒks/ | hộp đồ nghề
 ! "ox" đứng một mình là một từ; thêm chữ đầu được box, fox.
 > The {fox} is in the {box}. = Con cáo ở trong cái hộp.
 
@@ -218,6 +381,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🧶 | r[ug] | /rʌɡ/ | tấm thảm nhỏ
 - ☕ | m[ug] | /mʌɡ/ | cốc có quai
 - 💪 | t[ug] | /tʌɡ/ | kéo mạnh
++ 🐌 | sl[ug] | /slʌɡ/ | con sên
++ 🔌 | pl[ug] | /plʌɡ/ | phích cắm
++ 🐕 | p[ug] | /pʌɡ/ | chó pug
++ 🤷 | shr[ug] | /ʃrʌɡ/ | nhún vai
++ 🛌 | sn[ug] | /snʌɡ/ | ấm áp
++ ⛏️ | d[ug] | /dʌɡ/ | đã đào
++ 🐞 | ladyb[ug] | /ˈleɪdibʌɡ/ | bọ rùa
++ 👂 | earpl[ug] | /ˈɪəplʌɡ/ | nút bịt tai
 ! Chữ u trong vần ngắn đọc gần như "ă" tiếng Việt, không đọc "u".
 > A {bug} on a {rug} gets a {hug}. = Con bọ trên tấm thảm được ôm.
 
@@ -228,6 +399,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🍞 | b[un] | /bʌn/ | bánh mì tròn
 - 🔫 | g[un] | /ɡʌn/ | khẩu súng
 - 🧕 | n[un] | /nʌn/ | nữ tu
++ 🐰 | b[un]ny | /ˈbʌni/ | con thỏ
++ 🌻 | s[un]flower | /ˈsʌnflaʊə(r)/ | hoa hướng dương
++ 😂 | f[un]ny | /ˈfʌni/ | buồn cười
++ ⬇️ | [un]der | /ˈʌndə(r)/ | bên dưới
++ 💯 | h[un]dred | /ˈhʌndrəd/ | một trăm
++ 🥪 | l[un]ch | /lʌntʃ/ | bữa trưa
++ 🌀 | sp[un] | /spʌn/ | đã quay
++ 🍨 | s[un]dae | /ˈsʌndeɪ/ | kem ly
 ! Đọc "sun" là /sʌn/ gần như "săn", không phải "sun".
 > It is {fun} to {run} in the {sun}. = Chạy dưới nắng thật vui.
 
@@ -238,6 +417,13 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🔀 | b[ut] | /bʌt/ | nhưng
 - 🐕 | m[utt] | /mʌt/ | chó lai
 - 🚪 | sh[ut] | /ʃʌt/ | đóng lại
++ 🌰 | waln[ut] | /ˈwɔːlnʌt/ | quả óc chó
++ 🥥 | cocon[ut] | /ˈkəʊkənʌt/ | quả dừa
++ 🍩 | don[ut] | /ˈdəʊnʌt/ | bánh vòng
++ 💇 | hairc[ut] | /ˈheəkʌt/ | cắt tóc
++ 🧈 | b[ut]ter | /ˈbʌtə(r)/ | bơ
++ 🔘 | b[ut]ton | /ˈbʌtn/ | cái cúc áo
++ 🦋 | b[ut]terfly | /ˈbʌtəflaɪ/ | con bướm
 ! "mutt" viết hai chữ t nhưng chỉ đọc một âm /t/.
 > {Cut} the {nut} in the {hut}. = Cắt hạt trong túp lều.
 
@@ -248,6 +434,14 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🚢 | s[ub] | /sʌb/ | tàu ngầm
 - ⚽ | cl[ub] | /klʌb/ | câu lạc bộ
 - 🍺 | p[ub] | /pʌb/ | quán rượu
++ 🌳 | shr[ub] | /ʃrʌb/ | bụi cây
++ 🐛 | gr[ub] | /ɡrʌb/ | ấu trùng
++ 🪣 | scr[ub] | /skrʌb/ | cọ rửa
++ 🚿 | batht[ub] | /ˈbɑːθtʌb/ | bồn tắm lớn
++ 🧼 | b[ub]ble | /ˈbʌbl/ | bong bóng
++ 👶 | ch[ub]by | /ˈtʃʌbi/ | mũm mĩm
++ 🗑️ | r[ub]bish | /ˈrʌbɪʃ/ | rác
++ 🚇 | s[ub]way | /ˈsʌbweɪ/ | tàu điện ngầm
 ! Đọc rõ "b" cuối: cub /kʌb/ khác cup /kʌp/.
 > The {cub} is in the {tub}. = Chú gấu con ở trong bồn tắm.
 
@@ -258,6 +452,15 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - 🥁 | dr[um] | /drʌm/ | cái trống
 - 🫐 | pl[um] | /plʌm/ | quả mận
 - ➕ | s[um] | /sʌm/ | phép cộng
++ 👩 | m[um] | /mʌm/ | mẹ
++ 👍 | th[um]b | /θʌm/ | ngón tay cái
++ 🍞 | cr[um]b | /krʌm/ | vụn bánh
++ 🎸 | str[um] | /strʌm/ | gảy đàn
++ 🤰 | t[um]my | /ˈtʌmi/ | cái bụng
++ 🦘 | j[um]p | /dʒʌmp/ | nhảy
++ 🐝 | b[um]blebee | /ˈbʌmblbiː/ | ong nghệ
++ 🎃 | p[um]pkin | /ˈpʌmpkɪn/ | quả bí ngô
++ 🥟 | d[um]pling | /ˈdʌmplɪŋ/ | bánh bao
 ! "Yum yum!" là tiếng kêu khi ăn thấy ngon.
 > {Yum}! I like {gum} and {plum}. = Ngon quá! Tôi thích kẹo cao su và mận.
 
@@ -268,5 +471,15 @@ Ghép âm từ trái sang phải, đọc từng âm rồi nối liền thành t�
 - ➕ | pl[us] | /plʌs/ | cộng
 - 🟤 | m[ud] | /mʌd/ | bùn
 - 🌷 | b[ud] | /bʌd/ | nụ hoa
++ ⬆️ | [up] | /ʌp/ | lên trên
++ 🍵 | teac[up] | /ˈtiːkʌp/ | tách trà
++ 🧁 | c[up]cake | /ˈkʌpkeɪk/ | bánh cupcake
++ 😮 | hicc[up] | /ˈhɪkʌp/ | nấc cụt
++ 👫 | [us] | /ʌs/ | chúng tôi
++ 🚐 | minib[us] | /ˈmɪnibʌs/ | xe buýt nhỏ
++ 🐺 | h[us]ky | /ˈhʌski/ | chó husky
++ 🥔 | sp[ud] | /spʌd/ | củ khoai tây
++ 🌧️ | p[ud]dle | /ˈpʌdl/ | vũng nước
++ 🌹 | roseb[ud] | /ˈrəʊzbʌd/ | nụ hồng
 ! "up" (lên trên) và "us" (chúng tôi) đứng một mình cũng là từ.
 > The {pup} is in the {mud} by the {bus}. = Chó con ở trong bùn cạnh xe buýt.

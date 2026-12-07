@@ -1,0 +1,11 @@
+/* Bản web — nạp SAU style.css + style_lon.css, dùng với body.ed-web.
+   Màn hình không cần lề in: khung trang sát mép hơn để chữ to hơn.
+   Trang bài học có 12–16 từ: trang dài ra theo nội dung (người đọc cuộn dọc), các trang khác giữ khổ A5. */
+
+body.ed-web .card { inset: 4mm 4mm 10mm 4mm; }
+body.ed-web .pno { bottom: 1.5mm; }
+
+body.ed-web .page.lesson { height: auto; min-height: 210mm; padding: 4mm 4mm 10mm; }
+body.ed-web .lesson .card { position: relative; inset: auto; min-height: calc(210mm - 14mm); }
+/* 2 cột, mỗi hàng cao theo nội dung (không còn chia đều 3 hàng của khổ A5) */
+body.ed-web .lesson .words { flex: 0 0 auto; grid-template-rows: none; grid-auto-rows: minmax(30mm, auto); }
